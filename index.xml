@@ -1,5 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>OneImaging: Cloud Systems Administrator</title><link>https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator</link><description>Headquarters: 
+<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Terac: Offensive Cybersecurity Engineers: Build RL Environments for AI Evaluation</title><link>https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation</link><description>Headquarters: United States
+    URL: https://terac.com
+
+
+What We're ResearchingWe're hiring offensive cybersecurity experts for a long-term paid project focused on AI evaluation. Our goal is to build and harden reinforcement learning environments that test the limits of frontier AI models. This work directly contributes to understanding and mitigating advanced security risks in emerging technologies.How It WorksYou will work remotely on an hourly basis to design and implement complex cybersecurity benchmarks. Your tasks will involve creating robust reinforcement learning environments tailored for offensive security scenarios. You will continuously harden these environments to ensure they provide rigorous evaluations for AI systems. The project requires ongoing collaboration and iterative development to keep pace with new vulnerabilities.Who This Is ForWe welcome offensive cybersecurity engineers, penetration testers, and security researchers with strong technical backgrounds. Ideal candidates have hands-on experience building secure environments or developing security benchmarks. Familiarity with reinforcement learning or AI evaluation frameworks is highly valued but not strictly required.What You'll DoDesign and build offensive cybersecurity reinforcement learning environmentsHarden existing benchmarks to withstand advanced AI interactionsDevelop rigorous evaluation criteria for frontier AI modelsCollaborate on a long-term hourly basis to iterate on security scenariosWho Should ApplyProfessional experience in offensive cybersecurity or penetration testingStrong background in building or hardening technical environmentsComfortable working on long-term hourly remote projectsInterest in AI safety and model evaluationCompensation$150 per hour&amp;nbsp;Ready to participate?Start your paid interview now&amp;nbsp;About TeracTerac is building the world's largest pool of vetted human experts for AI. Researchers, AI labs, and product teams use Terac to recruit, screen, and pay study participants across industries, languages, and skill sets.&amp;nbsp;Learn more at terac.com or on YouTube at @jointerac.
+
+To apply: https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation</description><pubDate>Mon, 09 Nov 2026 09:06:52 +0000</pubDate></item><item><title>Exa: Support Engineer, PAYGO</title><link>https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo</link><description>Headquarters: 
+    URL: https://exa.ai/
+
+
+About ExaWe raised a $250M Series C to build the search engine for AIs. Led by a16z, with existing investors Benchmark, Lightspeed, and YC doubling down, the round brings Exa's valuation to $2.2 billion.Exa is building a search engine for the AI era. Our Search API currently powers Agents, Fortune 500s, and AI labs as we transform an industry that hasn't been disrupted since the 90s. We're a largely SF-based team of ~100 from Harvard, MIT, Meta, Google Research, ex-founders, and dropouts alike. We are rapidly building the most intelligent search engine in history. We're high agency, low-ego, and united by the feeling that this is one of the last problems worth getting right.About the RoleThousands of developers and companies use Exa on pay-as-you-go. As the Support Engineer for PAYGO, you own all of their inbound questions: getting started, search quality, billing, errors, integrations, and real bugs. The volume is high and every day is different.It's one of the fastest ways to learn Exa end to end. You'll work with our AI support tools, the docs, Product and Engineering, and you'll see what developers build with Exa before anyone else does. Some of the people writing in are tomorrow's biggest customers, and you'll be the one who spots them.In this role, you will:Own the PAYGO queue: answer what the AI first line can't, quickly and clearlyDebug with customers: reproduce issues with the API, read their code and send working fixesTriage well: production issues and unhappy customers first, everything else in orderEscalate with full context: bugs to Engineering, product gaps to Product, and anything you can't resolve to the Support leaderSpot growth: flag PAYGO accounts that look like future enterprise customers to SalesImprove the AI first line: fix the docs, help center and agent workflows so the same question doesn't need a human twiceSpot patterns across tickets and turn them into product feedbackRequirementsProgramming experience: you can read unfamiliar code, call an API and debug a failing requestClear, short writing. Customers can act on your answers without coming backYou learn fast and keep quality high when the volume is highGood judgment on what to answer yourself and what to escalateComfort working AI-first, with AI tools and agents as part of your daily workflowEarly-career candidates are welcomeYou might excel if you...Have worked in support, developer relations or a customer-facing technical role at a developer-tools, API or AI companyHave built side projects with LLMs, RAG or agentsEnjoy being the person who finally figures out what's going onWant to grow into an FDE or Solutions Architect role over timeCare deeply about the problem of organizing the world's knowledge and making it accessible to machinesThis is a remote role based in the US. We're happy to sponsor international candidates (e.g., STEM OPT, OPT, H1B, O1, E3). In addition to premium healthcare benefits (medical, dental, vision), we also offer fertility benefits and a monthly wellness stipend to all of our employees.Exa is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, creed, color, religion, sex, sexual orientation, gender identity or expression, national origin, disability, age, veteran status, marital status, pregnancy or related conditions, criminal histories consistent with applicable law, or any other basis protected by applicable law.
+
+To apply: https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo</description><pubDate>Sun, 08 Nov 2026 17:00:43 +0000</pubDate></item><item><title>OneImaging: Cloud Systems Administrator</title><link>https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator</link><description>Headquarters: 
     URL: https://oneimaging.com
 
 
@@ -1004,192 +1016,4 @@ To apply: https://weworkremotely.com/remote-jobs/jumio-principal-enterprise-arch
 
 Shopify developers love to freelance with Storetasker.Endless, quality clients: from well known DTC brands to top agencies.&amp;nbsp;Fully remote, flexible: work as much or as little as you want, wherever you want.&amp;nbsp;A talented and helpful community: it's freelance (with a team).Earn $100-$200 per hour: pick your clients, and send your own quotes or retainers.&amp;nbsp;We've connected our community of Shopify developers to over 32,000 e-commerce brands. From new brands pre-launch, to some of the most successful Shopify Plus sites, to top creative agencies. Clients include: Alpha Industries, Boll &amp;amp; Branch, Superfluid, Jack Henry, Plenaire, and Fulton among many more. Why Storetasker?Endless clients &amp;amp; project opportunities: you’ll see between 5 - 50 new opportunities per day and can pick any lead you want.&amp;nbsp;You’ll earn more: some experts are making $250k+ per year.&amp;nbsp;A high quality community: we carefully select about 5% of those who apply.&amp;nbsp;Remote: work from anywhere, anytime.&amp;nbsp;Flexible: take on as many clients as you want.No external ratings: you’re already a professional. No need to prove it.&amp;nbsp;Great Software: that makes it easy to manage more clients and increase billable hours.Support when you need it: we offer project support 7 days per week.&amp;nbsp;Community (not competition): you pick your clients, projects, and never compete against other Experts in the community.&amp;nbsp;Learn more and join! It’s confidential, and takes less than 5 minutes. Here's who we're looking for:Ambitious part time and full-time freelancers and boutique agencies.Who have 3+ years of Shopify experience, and 5+ years of web development experience.&amp;nbsp;And who have managed projects, deadlines, and communication successfully.&amp;nbsp;Especially people with some of these skills:Front-end or full-stack Shopify developmentHeadless e-commerce developmentConversion rate optimizationE-commerce expertise and strategySEO&amp;nbsp;Site SpeedBuilder and/or ShogunIt takes just a few minutes to join.Here's what a few current members have to say:"Storetasker has changed my life - I'm not only making more, but I'm getting quality leads, a diverse slate of projects, and access to an amazing group of developers. Plus, I love the HQ team!" - Adan, United States, Storetasker Expert since March 2020"Storetasker has connected me with clients that would never have been possible without them. That combined with an incredible support network and community makes joining an amazing opportunity for any developer”" - Mark, England, Storetasker Expert since 2019"Storetasker has allowed me to live out my dreams as an independent developer - to move to Toronto and continue doing what I love: solving interesting problems and helping apparel companies grow." - Siah, Canada, Storetasker Expert since 2017Our Mission: We're a company built by ex-freelancers who know the ins and outs of being an independent entrepreneur. We've experienced first-hand the shortcomings of other freelance platforms and the pain-points of being fully independent. Our mission is to empower e-commerce entrepreneurs by giving them the experts, insights, and resources to succeed.&amp;nbsp; Questions? Reach out at experts@storetasker.com.
 
-To apply: https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3</description><pubDate>Mon, 13 May 2024 03:14:30 +0000</pubDate></item><item><title>Salesloft: HR Enablement Lead</title><link>https://weworkremotely.com/remote-jobs/salesloft-hr-enablement-lead</link><description>Headquarters: United States, Remote
-
-
-Job Title: HR Enablement Lead
-Job Location: United States, Remote&amp;nbsp;
-This is a fully remote opportunity and can be worked from any location in the United States.
-ABOUT THE COMPANY:
-Salesloft is building the next era of enterprise revenue — one where teams make confident decisions powered by AI and real signals. By combining our scale, insights, and AI innovation, we're building the industry's first Predictive Revenue System, enabling humans and AI to work together to make smarter decisions and drive consistent growth.
-With thousands of customers using our platforms every day, we have an unmatched view into how revenue is actually won — the Revenue Context that reveals what happens, when, and with what outcome. This gives us a unique opportunity to transform an entire category and set a new benchmark for how modern revenue teams operate.
-Join us to help transform how companies around the world run revenue — and build the platform that will guide leading revenue teams into the future.
-THE OPPORTUNITY:
-At Salesloft, as&amp;nbsp;our HR Enablement Lead, you will be a pivotal member of our high-performing People team. Reporting to [manager, confirm], you will own the creation of learning programs and lead high-impact enablement workshops from beginning to end, and you will help build a cohesive, seamless learning journey for our global workforce. You'll have designated programs that you own end to end, from conception through execution, with hands-on support from leadership as the team builds out its capabilities together.
-You'll work closely with our People Business Partners, our Associate People Business Partner, and an L&amp;amp;D coordinator who supports the learning platform and content production. Together you will ramp front-line managers faster, equip the People team with the playbooks and training it needs, and make learning part of how the business runs. This role moves beyond administrative operations to focus on strategic partnership and the integration of AI to empower our people.
-On a day-to-day basis, you will:
-
-Own program lifecycles. Oversee end-to-end program lifecycles, including planning, development, delivery, and assessment.
-Create and lead workshops. Design and facilitate creative, robust enablement workshops and learning solutions for employees at all levels.
-Partner with People Business Partners. Work directly with People Business Partners to identify and align on specific talent gaps, and build solutions that fit what each business needs.
-Ramp front-line managers. Build and run manager and leadership programs, working with the PBPs, so new and developing managers can coach, handle performance conversations, and lead with confidence.
-Own onboarding and new-hire enablement. Create a consistent, practical onboarding experience that gets new employees productive faster.
-Enable the People team. Build playbooks, training and job aids for PBPs and Shared Services on topics such as calibration, employee relations and change management.
-Shape the learning architecture. Help architect a system of learning that is cohesive and provides a seamless journey for employees at all levels.
-Innovate with AI. Experiment with and implement AI-powered tools to automate workflows, personalize curriculum creation, and continuously invest in AI for workforce enablement.
-Drive business execution. Develop tailored strategies to address performance gaps, with clear objectives, development plans, and accountability measures, and make sure all programming aligns with near-term and long-term goals.
-Run the learning platform. Own the LMS and content library, working with the L&amp;amp;D coordinator on administration, scheduling and production.
-Analyze and interpret. Use data to identify trends, monitor program completions and impact, and provide actionable insights that inform future learning strategy.
-
-WHAT WE ARE LOOKING FOR:
-We are seeking a strategic, results-driven partner who moves beyond operations to become a true consultant to the business. You are someone who understands how individual success drives company-wide goals and can build robust learning solutions that reflect the pragmatic needs of a fast-growing organization. You are comfortable embedding with the business and the People team. You build as well as plan: you ship programs, not just roadmaps, and you are equally at home designing a strategy and running the session. You care about proving that what you build works.
-THE SKILL SET:
-
-5+ years of combined experience in learning and development, enablement, organizational development, HR, or a related field, ideally in a technology-driven environment.
-Workshop facilitation: Proven ability to lead engaging enablement workshops across a variety of formats (live, in-person, or remote).
-Manager and onboarding programs: Experience designing and delivering manager development and onboarding programs.
-Instructional innovation: Proven ability to experiment with emerging learning technologies, creative modalities, and unconventional approaches that push beyond traditional training while applying adult learning principles.
-Strategic partnership: Skilled at building trust and credibility with senior leaders and cross-functional stakeholders.
-AI and technical aptitude: Experience leveraging AI to automate workflows, analyze insights, or create curriculum; aptitude for maintaining learning technology systems.
-Systems thinking: Strong business acumen to understand how learning initiatives impact the broader organization and culture.
-Program ownership: Strong project management skills with a demonstrated ability to work independently to see a program from concept to delivery.
-Hands-on execution: A track record of shipping programs and learning assets on a deadline, from design through delivery.
-Communication and influence: Effective communication skills to present findings and influence diverse audiences across many company levels.
-Instructional design: Strong foundation in instructional design methodologies and frameworks, with experience developing structured curriculum and learning objectives across diverse subject matters.
-Measurement: Experience measuring program impact and reporting results to leaders.
-
-At Salesloft, we are committed to creating an inclusive and supportive workplace where everyone belongs and can thrive. We focus on culture add, not culture fit, and believe our teams are made stronger by the unique perspectives, experiences, and identities each person brings.
-We are proud to be an Equal Opportunity Employer and provide employment opportunities to all employees and applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, pregnancy, or any other characteristic protected by law.
-If you're excited about this role even though your experience may not perfectly match every requirement, we encourage you to apply. We are actively hiring across multiple geographies and would love to welcome passionate, curious, and mission-driven individuals to our growing team. Explore our open roles and consider joining us!
-Please note that all official communication regarding job opportunities at Salesloft will come from an @salesloft.com email address. If you receive messages on LinkedIn or other job platforms claiming to be from Salesloft, they may not be legitimate. To verify the authenticity of any job-related communication, please visit our official&amp;nbsp;Careers Page.
-We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, notetaking, or summarizing responses. These tools assist our recruitment team but do not replace human judgment — all hiring decisions are made by people. If you would like more information about how your data is processed or prefer to opt out of any AI-assisted tools, please let your recruiter know. Opting out will not impact your experience or consideration.
-&amp;nbsp;
-#LI-REMOTEIt is Salesloft’s intent to pay all Lofters competitive wages and salaries that are motivational, fair and equitable.&amp;nbsp; The goal of Salesloft’s compensation program is to be transparent, attract potential employees, meet the needs of all current employees and encourage employees to stay with our organization.&amp;nbsp;&amp;nbsp;
-Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to skill set, depth of experience, certifications, and specific work location.
-The total compensation package for this position may also include performance bonus, benefits and/or other applicable incentive compensation plans.&amp;nbsp;Base Pay Range$85,000—$110,000 USD
-
-To apply: https://weworkremotely.com/remote-jobs/salesloft-hr-enablement-lead</description><pubDate>Thu, 29 Oct 2026 07:30:57 +0000</pubDate></item><item><title>Legion: Senior Integration Engineer</title><link>https://weworkremotely.com/remote-jobs/legion-senior-integration-engineer</link><description>Headquarters: Remote, Mexico
-
-
-Senior Integration Engineer
-Remote, Mexico
-JOB OVERVIEW
-Are you passionate about building large-scale applications leveraging public cloud services and integration design patterns? As an Integration Engineer, you will work on developing and maintaining Integration &amp;amp; Automation Solutions for Legion WFM customers.
-&amp;nbsp;
-RESPONSIBILITIES AND DUTIES
-Integration Engineers provide leadership, facilitate analysis and design tasks, and support multiple Legion teams in developing an enterprise's solution architecture. Job responsibilities are grouped across four key areas: Technical Integrations, Customer-Centric Consulting, Legion Product Expertise, and a Commitment to One Another.
-Please note this role involves participation in on-call rotation.
-Technical Integrations
-
-Design and implement scalable integration architectures connecting Legion with HR, POS, Payroll, and other enterprise systems.
-Design, Build, and Test integrations using Workato
-Develop secure and efficient REST APIs within Legion's API-driven ecosystem.
-Ensure high-performance, reliable integrations using modern cloud platforms.
-Engage with architects and engineers for design collaboration and code reviews.
-Improve development practices and stay ahead of agile software engineering trends.
-
-Legion Product Expertise
-
-Gain and maintain deep knowledge of Legion's product and integration ecosystem.
-Identify, report, and prioritize product bugs and enhancements.
-Work with core engineering and production engineering teams to improve backend reliability and troubleshoot production issues
-Stay updated on new releases and enhancements to drive product adoption.
-Write secure, enterprise-grade integration code using leading platforms and technologies.
-Write well-designed, testable, efficient code
-Contribute to all phases of the development lifecycle
-Conduct peer code reviews to ensure code quality and maintainability.
-
-Team Collaboration &amp;amp; Mentorship
-
-Share expertise and mentor junior engineers, fostering a culture of knowledge-sharing.
-Contribute to best practices for integration and internal technical documentation.
-Support process improvements and advocate for scalable, sustainable integrations.
-Commit to high-quality work, setting personal and team objectives aligned with organizational goals.
-Standard shift working hours: 0900-1800
-This role involves participation in on-call rotation.
-This role may require work outside of normal business hours.
-
-REQUIRED SKILLS AND QUALIFICATIONS
-
-7+ years of business/information/solution/technical architecture experience
-Graduate of a university with a Bachelor's or Master's degree in a relevant STEM field, including Information Systems, Engineering, Computer Science, or another relevant degree
-Must be able to work as a team player, yet can work independently.
-Analytical, results-driven, and have a solution-oriented approach
-Possess exceptional interpersonal and English communication skills, including verbal, written presentation, and listening.
-3+ years of experience with event-driven Architecture and Microservices
-Demonstrated deep technical expertise in Integration technologies and protocols such as HTTP, HTTPS, FTP, SFTP, SOAP, REST, JMS, JDBC
-Experience using Linux/Unix environments
-Demonstrate proficiency with Core Java.
-Experience with Relational Databases, SQL and JDBC (one of Oracle, PostgreSQL, SQL Server, etc.)
-2+ years of experience using AWS technologies such as AWS CDK, Cloud formation, S3, ECS, EKS, and EC2
-Demonstrate experience with test-driven development.
-Strong experience with Java/RESTful web services
-Exposure to agile software development leveraging toolsets (e.g., Jira, GitHub, Jenkins)
-Demonstrate knowledge and experience with CI/CD processes and tools.
-Proven track record of using problem-solving / root-cause analysis
-
-PREFERRED QUALIFICATIONS AND ATTRIBUTES
-
-The ideal candidate has workforce management integration experience
-Preferred experience in the design and implementation of scalable integration solutions with integration platforms such as Workato, SAP BTP Integration Suite, Dell Boomi, Jitterbit, SnapLogic&amp;nbsp;
-Proactive and able to command respect through intelligence, hard work, and persistence
-Technical consulting experience.
-Experience of working with Docker and other isolation technologies.
-Experience working with external applications integrations end-to-end such as Workday, SAP, etc.
-
-COMPENSATION &amp;amp; BENEFITS
-At Legion, we offer competitive compensation and benefits packages to all employees. As a fully remote employer, pay for positions is determined using local, national, and industry-specific survey data.&amp;nbsp;
-We strive to make competitive offers allowing employees room for future growth. Salaries will be based on the applicant’s location, level of experience, education, and specialized knowledge and skills. Additionally, we consider the external market rate, the amount we have budgeted internally, and internal equity within the company for the same position.&amp;nbsp;
-Benefits include, but are not limited to:&amp;nbsp;
-
-Health Benefits
-Paid Time Off and Paid Holidays
-Parental Leave&amp;nbsp;
-Equity&amp;nbsp;
-Monthly Wellness Reimbursement
-Monthly Lunch on Legion
-
-ABOUT LEGION
-Join Legion's mission to turn hourly jobs into good jobs. We're a remote, mission-driven team seeking exceptional talent to propel this vision. Embrace a culture that's collaborative, fast-paced, and entrepreneurial. With us, you'll grow your skills, work closely with experienced executives, and contribute significantly to our mission. Legion Technologies delivers the industry’s most innovative workforce management platform. It enables businesses to maximize labor efficiency and employee engagement simultaneously. The award-winning, AI-driven Legion WFM platform is intelligent, automated, and employee-centric. It’s proven to deliver 13x ROI through schedule optimization, reduced attrition, increased productivity, and increased operational efficiency. Legion delivers cutting-edge technology in an easy-to-use platform and mobile app that employees love.&amp;nbsp;
-If you're ready to make an impact and grow your career, Legion is where you belong. Join us in making hourly work rewarding and fulfilling.
-BACKGROUND AND OPPORTUNITY&amp;nbsp;
-There are almost 75 million hourly workers in the United States, representing more than half of the entire workforce. Historically, managing hourly employees has been difficult due to high attrition (average of 60%) and high replacement costs (average of $3,200 per employee in retail). The ongoing labor shortage and competition from the gig economy make it more difficult to attract and retain hourly employees. The top reasons hourly employees leave their jobs are a lack of schedule empowerment, poor communication with employers, and an inability to get paid early. Gen Z and the millennial workforce demand gig-like flexibility, modern technology, and compelling work options. Legion’s mission is to turn hourly jobs into good jobs, serving the hourly workers who make up the majority of the US workforce. We believe in empowering employees and helping employers be efficient and innovative by enabling intelligent automation powered by Legion’s Workforce Management platform to optimize labor efficiency and enhance the employee experience simultaneously. Legion WFM was built for the cloud with AI at the core and designed to handle the complexity of modern businesses and meet the needs of today’s hourly employees.&amp;nbsp; Our team is comprised of dedicated individuals from all backgrounds and experiences, globally distributed across all time zones.
-For more information, visit https://legion.co&amp;nbsp;
-EQUAL EMPLOYMENT OPPORTUNITY
-Legion Technologies is proud to be an equal-opportunity employer and is committed to maintaining a diverse and inclusive work environment. All qualified applicants will be considered for employment without regard to race, color, religion, sex, age, disability, marital status, familial status, sexual orientation, pregnancy, genetic information, gender identity, gender expression, national origin, ancestry, citizenship status, veteran status, and any other legally protected status under federal, state, or local anti-discrimination laws.
-DISABILITY ACCOMMODATION
-For individuals with disabilities who need additional assistance at any point in the application and interview process, please email recruiting@legion.co&amp;nbsp;
-We have noticed a rise in recruiting impersonations across the industry, where scammers attempt to access candidates' personal and financial information through fake interviews and offers. All Legion recruiting email communications will always come from the @legion.co domain. Any outreach claiming to be from Legion via other sources should be ignored. If you are uncertain whether you have been contacted by an official Legion employee, reach out to recruiting@legion.co
-&amp;nbsp;Legion is an equal opportunity employer. All applicants will be considered for employment without attention to race, religion, color, sex, sexual orientation, gender identity, age, national origin, veteran, disability status, or any other basis covered by appropriate law.
-How We Determine What We Pay
-As a global employer, Legion determines pay for positions using local, national, and industry-specific survey data. We evaluate external equity and the cost of labor/prevailing wage index in the relative marketplace for jobs directly comparable to jobs within our company. Our posted salary range is based on national data and may be refined for a candidate's region/town/cost of living. For new hires, we strive to make competitive offers allowing the new employee room for future growth. Salaries will be based on the applicant’s location, level of experience, education, and specialized knowledge and skills. Additionally, we consider the external market rate, the amount we have budgeted internally, and internal equity within the company for the same position. An employee/candidate with a stronger skill set will receive higher pay.
-Job Applicant Privacy Policy
-This Job Applicant Privacy Policy (“Policy”) describes how Legion Technologies, Inc. (“Legion”, “we”, “us” and “our”) collects, uses, and discloses “personal information” as defined under California law from and about job applicants who are residents of California.
-This Policy does not apply to our handling of data gathered about you in your role as a user of our consumer-facing services. When you interact with us as in that role, the&amp;nbsp;Legion Privacy Policy&amp;nbsp;applies.
-
-
-
-Types of Personal Information We Handle
-We collect, store, and use various types of personal information through the application and recruitment process. We collect such information either directly from you or (where applicable) from another person or entity, such as an employment agency or consultancy, background check provider, or other referral sources. This information includes:
-
-Identification and contact information, and related identifiers&amp;nbsp;such as full name, date and place of birth, citizenship and permanent residence, home and business addresses, telephone numbers, email addresses, and such information about your beneficiaries or emergency contacts.
-Professional or employment-related information,&amp;nbsp;including:
-
-Recruitment, employment, or engagement information&amp;nbsp;such as application forms and information included in a resume, cover letter, or otherwise provided through any application or engagement process; and copies of identification documents, such as driver’s licenses, passports, and visas; and background screening results and references.
-Career information&amp;nbsp;such as job titles; work history; work dates and work locations; information about skills, qualifications, experience, publications, speaking engagements, and preferences; and professional memberships
-
-
-Education Information&amp;nbsp;such as institutions attended, degrees, certifications, training courses, publications, and transcript information.
-Legally protected classification information&amp;nbsp;such as race, sex/gender, religious/ philosophical beliefs, gender identity/expression, sexual orientation, marital status, military service, nationality, ethnicity, request for family care leave, political opinions, and criminal history.
-Other information&amp;nbsp;such as any information you voluntarily choose to provide in connection with your job application.
-
-
-
-How We Use Personal Information
-We collect, use, share, and store personal information from job applicants for our and our service providers’ business and operational purposes in the recruitment process such as: processing your application, tracking your application through the recruitment process, contacting references with your authorization, conducting background checks you authorize, and making hiring decisions. We will also use job applicant information for internal analysis purposes to understand the applicants who apply and to improve our recruitment process. We may sometimes need to use applicant information for legal purposes, such as in connection with any challenges made to our hiring decisions.
-
-
-With Whom We Share Personal Information
-We will disclose job applicant personal information to the following types of entities or in the following circumstances (where applicable):
-
-Internally: to other Legion personnel involved in the recruiting and hiring process.
-Vendors: such as technology service providers, travel management providers, human resources suppliers, background check companies, and employment agencies or recruiters, where applicable.
-Legal Compliance: when required to do so by law, regulation, or court order or in response to a request for assistance by the police or other law enforcement agency.
-Litigation Purposes: to seek legal advice from our external lawyers or in connection with litigation with a third party.
-Business Transaction Purposes: in connection with the sale, purchase, or merger.
-
-
-How to Contact Us About this Policy&amp;nbsp;– If you have any questions about this Policy, please contact privacy@legion.co.
-
-
-To apply: https://weworkremotely.com/remote-jobs/legion-senior-integration-engineer</description><pubDate>Thu, 29 Oct 2026 07:30:52 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3</description><pubDate>Mon, 13 May 2024 03:14:30 +0000</pubDate></item></channel></rss>
