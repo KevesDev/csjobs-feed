@@ -1,5 +1,52 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Toptal: CAD scripting Expert</title><link>https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert</link><description>Headquarters: 
+<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Lemon.io: Senior Magento Developer</title><link>https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer</link><description>Headquarters: New York, NY
+    URL: https://lemon.io
+
+
+Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.
+New roles for Senior Magento Engineers come in all the time, and several are open right now.
+Two ways to work with clients
+
+Contract: most roles are contract-based. You join the client’s team and work as part of it.
+Direct hire: some clients hire engineers full-time, and we support you through the process.
+
+Because companies trust our vetting, applying through Lemon.io is often a shortcut. You get to the client faster than going through their full hiring process on your own.
+What you get
+
+Competitive rate, based on your seniority and skills
+We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences.
+Flexible schedule. Work async or with a small overlap with the team’s hours.
+No micromanagement, no screen trackers
+Direct work with clients, most of them with technical backgrounds
+Ongoing support from your application through every project, plus a community of engineers from 75+ countries
+
+Who we’re looking for
+Senior Magento Developer with:
+
+3+ years of commercial experience with Magento/Adobe Creative Suite
+3+ years of commercial experience with PHP
+
+&amp;nbsp;
+
+You own problems end-to-end: you spot the issue, design and build the solution, and ship it to production
+You can show the business impact of your work with concrete results (e.g., faster processing, lower costs, more users, fewer incidents)
+Advanced English: you discuss business tasks, explain your decisions, raise issues early, and present yourself and your results well on client calls
+You work full-time remotely and deliver without supervision
+You onboard quickly and start shipping in your first weeks
+
+How it works
+
+Apply and complete your profile
+Verify your role
+Once approved, we match you with a project. Typical time to first project: 3 weeks
+
+Ready? Apply and join the Lemon.io community.
+NOT YOUR TECH STACK?
+We're placing Senior Developers (4+ yrs commercial experience) across AI Agent Architecture, AI Automation Architecture, AI Engineering, Site Reliability Engineering, Platform Engineering, Enterprise Software Engineering,&amp;nbsp;React &amp;amp; Python, React &amp;amp; Golang, Golang, React &amp;amp; Java, React &amp;amp; Ruby, Ruby, PHP &amp;amp; Vue, Vue &amp;amp; Node.js, React &amp;amp; .NET, Android &amp;amp; iOS, iOS &amp;amp; Swift, Flutter &amp;amp; Firebase, Solutions Engineer, Blockchain (Ethereum/Ethers.js/Wagmi/Viem/Solana), Angular &amp;amp; Node.js, Vue &amp;amp; .NET, Python &amp;amp; Vue, DevOps, MLOps, Data Science, Angular &amp;amp; PHP, Angular &amp;amp; .NET, Symfony &amp;amp; React, Symfony &amp;amp; Vue, Symfony &amp;amp; Angular, Python, Symfony &amp;amp; JavaScript &amp;amp; Next.js &amp;amp; TypeScript, Data Analysis, React &amp;amp; PHP, Data Engineering, Project Management, Product Management, QA Automation, QA Manual, Embedded Software Engineering, React Native &amp;amp; Node, React Native &amp;amp; React, React Native &amp;amp; Ruby, React Native &amp;amp; Python, WordPress, Android, Angular, Python &amp;amp; Node, React &amp;amp; Node.js, Node &amp;amp; TypeScript, Java &amp;amp; Spring, Svelte &amp;amp; Python, Svelte &amp;amp; Node.js, Svelte &amp;amp; TypeScript, Rust, Shopify &amp;amp; JavaScript, Vue &amp;amp; Nuxt, PHP &amp;amp; Laravel, UI/UX Design, Animation, Graphic Design, React &amp;amp; Node &amp;amp; React Native, .NET &amp;amp; C#, Electron, Scala, C++, Unreal Engine &amp;amp; C++, Python &amp;amp; LLM, Unity, or Machine Learning Engineering and more. Reach out and we'll match you.
+We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire.
+We work with developers from 75+ countries across Europe, Latin America, North America (the U.S. and Canada), selected countries in Asia (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (including Morocco and South Africa).
+
+To apply: https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer</description><pubDate>Wed, 11 Nov 2026 16:41:48 +0000</pubDate></item><item><title>Toptal: CAD scripting Expert</title><link>https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert</link><description>Headquarters: 
 
 
 OverviewWe are building evaluation benchmarks that test whether AI agents can complete real professional work from start to finish. We are hiring expert mechanical design and CAD automation engineers to turn real, paid CAD tasks from their own work into expert-level Terminal-Bench challenges. Each task includes the files and systems it runs on, a working solution and a check that proves the result is correct.***THIS IS A TASK BASED COMPENSATION MODEL. PLEASE CHECK THE APPLICATION QUESTIONS FOR MORE DETAILS.***Responsibilities• Design expert-level Terminal-Bench tasks by turning real, paid mechanical CAD work from your own experience into challenges an AI agent must solve end to end.• Define each task precisely, including the files, systems and environment it runs on, so an AI agent can attempt it without ambiguity or hidden assumptions.• Write a working reference solution using scripted CAD, such as FreeCAD or CadQuery Python, that rebuilds parametric parts correctly after parameters change.• Build automated checks and tests that prove the result is objectively correct, covering geometry, dimensions, tolerances and file outputs such as STEP or IGES.• Calibrate difficulty so each task takes an expert about 60-75 minutes to solve, and explain how a real-world mistake would be caught by the checks.• Iterate on tasks based on reviewer feedback, documenting the design intent, tools, data and rules used so others can reproduce and validate your work.Skills/Experience• 3+ years designing real mechanical parts that were manufactured or shipped, doing the hands-on work yourself (not only studying, selling, managing or teaching it)• Hands-on CAD work within the last 3 years, with the ability to name the systems, tools, data and rules you used• Builds or modifies designs through scripts (FreeCAD or CadQuery Python, OpenSCAD, Onshape FeatureScript), not only through GUI work• Reads engineering drawings, tolerances and GD&amp;amp;T, and can explain how a design mistake would be caught• Technical fluency with Python or another language and the command line, plus files such as CSV/JSON, APIs or databases• Availability to start around early November 2026 and take on tasks on a flexible, task-based scheduleNice-to-have• Parametric design-intent experience• Open-source hardware contributions or projects• Docker and Git experience• Experience writing automated tests• Experience with SolidWorks, Fusion or Onshape APIs and STEP/IGES workflowsProcess• Task-based vetting: you complete a vetting task instead of an interview• Paid per task, with each task taking about 60-75 minutes to solve• Flexible, task-based work cadence, with an expected start around early November 2026
@@ -921,98 +968,4 @@ Country Hiring Guidelines: GitLab hires new team members in countries around the
 Privacy Policy: Please review our Recruitment Privacy Policy. Your privacy is important to us.
 GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also&amp;nbsp;GitLab’s EEO Policy&amp;nbsp;and&amp;nbsp;EEO is the Law. If you have a disability or special need that requires&amp;nbsp;accommodation, please let us know during the&amp;nbsp;recruiting process.
 
-To apply: https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph</description><pubDate>Sat, 31 Oct 2026 07:31:02 +0000</pubDate></item><item><title>Jumio: Principal Enterprise Architect</title><link>https://weworkremotely.com/remote-jobs/jumio-principal-enterprise-architect</link><description>Headquarters: India (remote)
-
-
-Enterprise Architect - Cloud &amp;amp; AI
-Role Overview
-Jumio is not just processing transactions; we are pioneering the future of identity intelligence. To lead this transformation, you serve as a visionary AI Adoption Catalyst and Systems Architect, redefining our technical landscape. In this role, you aren’t a traditional gatekeeper—you are a Developer Advocate and mission-driven leader. You take end-to-end ownership of our architecture, positioning machine learning and GenAI at the heart of our DNA. Leveraging your deep expertise in AWS and cloud-native engineering, you provide the engine that empowers our developers to innovate at lightning speed, ensuring our multi-tenant SaaS platform remains the global benchmark for performance and scale.
-This is a mandate for a technical doer who thrives on the front lines. Building on our strong, scalable cloud foundation, you will actively champion the adoption of GenAI tools across the software development lifecycle while driving continuous architectural improvement, evolution, and operational cost optimization. Your proven experience in AWS is the toolkit you use to clear architectural roadblocks and optimize performance, enabling engineering teams to move with unprecedented velocity.
-As a strategic technical leader who stays close to the code, you inspire an AI-First culture. You bridge the gap between visionary enterprise design and pragmatic execution, driving cross-departmental impact while fostering self-service capabilities and cloud efficiency to ensure that as Jumio grows, our technology scales predictably and elegantly.
-Key Responsibilities
-End-to-End System Architecture &amp;amp; Optimization
-
-Own the technical vision for scalable, high-performance, cost-efficient systems.
-Define modern architecture patterns that enable growth, high TPS, and seamless scaling.
-Architect and optimize multi-tenant SaaS platforms, ensuring configurability and performance.
-Design self-service capabilities to reduce engineering overhead (e.g., self-service workflow designer, self-service rules engine, self-service reporting).
-Lead cloud cost efficiency initiatives, optimizing infrastructure, model execution, and compute resources.
-Collaborate closely with AWS Support and Solution Architects to optimize infrastructure and leverage cutting-edge cloud capabilities.
-
-Data &amp;amp; AI Infrastructure
-
-Architect high-scale, distributed data processing pipelines for batch and real-time workloads.
-Optimize data storage, retrieval, and processing layers to enhance system performance and reduce cost.
-Enable data self-service for analytics, ML, and real-time business use cases.
-Ensure data governance, security, and compliance across all systems.
-
-Technical Leadership &amp;amp; Hands-on Architecture
-
-Guide engineering teams on architectural best practices and pragmatic execution.
-Coach teams on scalable microservices, event-driven architectures, and cloud-native patterns.
-Practice "Architecting by Example" through technical prototyping and proof-of-concepts to validate architectural decisions.
-
-GenAI Acceleration &amp;amp; Architectural Advocacy
-
-You serve as the AI Adoption Catalyst and engineering champion, actively partnering with developers and business units to integrate LLMs and agentic workflows that securely hyper-automate the development lifecycle.
-You clear roadblocks and deploy agile architectural guardrails that empower teams to experiment rapidly with automated AI tools, building a self-service AI culture while maintaining rigorous cost-performance optimization.
-Your leadership evolves architectural governance into a collaborative platform for ensuring system-wide coherence, security, and world-class scalability.
-
-Architectural Governance &amp;amp; ARC Leadership
-
-Lead the Jumio Architecture Review Council (ARC) to drive cross-functional alignment and the evolution of our technical landscape.
-Establish and enforce architectural standards, ensuring consistency, security, and scalability across all product teams.
-Facilitate cross-team architectural reviews to identify technical debt, drive alignment, and ensure strategic coherence.
-Serve as the primary decision-maker for complex architectural trade-offs, balancing immediate delivery needs with long-term system health.
-Mentor engineering leadership on architectural best practices and standardized decision-making processes.
-
-&amp;nbsp;
-Who You Are
-
-Strategic Visionary—you connect long-term business goals with robust technical roadmaps.
-Ultra-technical—you design, build, and optimize systems with a hands-on approach.
-System-First Thinker—you prioritize architecture, efficiency, and scale in every decision.
-Cloud-Native Expert—you utilize your deep AWS knowledge to optimize costs while improving system performance.
-Pragmatic Decision Maker—your impact-driven solutions ensure technical excellence without sacrificing speed.
-Builder’s Mentality—you thrive on automation, self-service, and reducing engineering toil through GenAI adoption.
-Growth-Oriented Mentor—you teach, coach, and elevate the engineering teams through architectural advocacy.
-
-Must-Have Skills &amp;amp; Experience
-
-12+ years of hands-on experience in system architecture, data engineering, cloud engineering, or technical leadership roles.
-Experience with multi-tenant architectures and designing frameworks for configurable SaaS platforms.
-Deep, hands-on expertise in AWS (e.g., EKS, IAM, Lambda, networking) is required; professional experience with GCP is a strong plus.
-Strong experience with distributed systems, microservices, event-driven architectures, and caching strategies.
-Hands-on knowledge of AI/ML model execution—understanding model inference performance, cost trade-offs, and optimization strategies.
-Proficiency in high-scale transactional systems.
-Experience with infrastructure automation (Terraform, CI/CD, Kubernetes, Docker).
-Strong coding skills (Expert in Java, Strong in Python,&amp;nbsp; Knowledgeable in JavaScript/TypeScript &amp;amp; Kotlin).
-Strong experience leading architectural review processes and fostering engineering standards.
-Proven expertise in integrating GenAI and ML methodologies into the software development lifecycle.
-Proven ability in strategic stakeholder management and complex financial/TCO (Total Cost of Ownership) analysis for enterprise technology.
-
-Nice-to-Have Skills
-
-Experience with high-volume, real-time data processing and distributed streaming architectures.
-Experience building petabyte-scale distributed data platforms.
-Familiarity with fraud prevention, identity verification, or authentication technologies.
-
-Why Join Us?
-
-Impact at scale—we process millions of transactions and solve real-world security and identity challenges.
-Modern technical foundation with room to innovate—leverage our established, scalable cloud architecture while actively driving continuous modernization, operational cost optimization, and solving complex technical challenges.
-Hands-on architecture leadership—you won’t be stuck in meetings; you’ll drive execution.
-Work alongside top engineers and AI/ML experts, pushing the limits of what’s possible.
-Competitive compensation and high ownership—your work will define how Jumio scales.
-
-&amp;nbsp;Jumio Values:
-IDEAL: Integrity, Diversity, Empowerment, Accountability, Leading Innovation 
-Equal Opportunities: 
-Jumio is a collaboration of people with different ideas, strengths, interests and cultures. We welcome applications and colleagues from all backgrounds and of all statuses.
-About Jumio:
-Jumio is a B2B technology company dedicated to eradicating online identity fraud, money laundering and other financial crimes to help make the internet safer. We leverage AI, biometrics, machine learning, liveness detection and automation to create solutions that are trusted by leading brands worldwide and respected by industry thought leaders.&amp;nbsp;
-Jumio is the leading provider of online identity verification, eKYC and AML solutions. With a global footprint, we’re expanding the team to meet strong client demand across a range of industries including Financial Services, Travel, Sharing Economy, Fintech, Gaming, and others.
-Applicant Data Privacy 
-We will only use your personal information in connection with Jumio’s application, recruitment, and hiring processes, as described in Jumio’s Applicant Privacy Notice. If you have any questions or comments, please send an email to privacy@jumio.com.
-
-To apply: https://weworkremotely.com/remote-jobs/jumio-principal-enterprise-architect</description><pubDate>Fri, 30 Oct 2026 07:31:21 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph</description><pubDate>Sat, 31 Oct 2026 07:31:02 +0000</pubDate></item></channel></rss>
