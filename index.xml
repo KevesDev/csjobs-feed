@@ -1,5 +1,168 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>ProArch: Data Platform Architect</title><link>https://weworkremotely.com/remote-jobs/proarch-data-platform-architect</link><description>Headquarters: India
+<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Sezzle: Senior Data Engineer, Credit Reporting</title><link>https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting</link><description>Headquarters: Turkey
+    URL: https://sezzle.com
+
+
+The salary range for this role is&amp;nbsp;$4,500 - $6,000&amp;nbsp;per month (Gross in USD)
+About Sezzle:
+With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!
+About the Role:&amp;nbsp;
+We are seeking a talented and motivated, best-in-class Senior Data Engineer. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. This position will own the data pipelines, transformations, and reporting processes that support accurate, complete, and timely furnishing of customer account information to credit bureaus.
+This role presents an opportunity to work in a fast-paced, high growth environment while taking hands-on ownership of a critical customer-facing data function. You will dig into account data and code, debug SQL and Python workflows, and carry issues from investigation through verified resolution. You will partner with Customer Service to resolve technical dispute escalations, with Compliance to apply approved reporting requirements, and with Engineering when a fix is needed in production services or the consumer app. We are looking for an independent problem solver who can manage recurring reporting operations while improving the systems behind them.What You’ll Do:&amp;nbsp;
+
+Own recurring credit bureau furnishing operations, including data preparation,&amp;nbsp;validation, submissions, bureau feedback, exception resolution, and&amp;nbsp;reconciliation &amp;nbsp;
+Build, maintain, and debug SQL transformations, Python scripts, and data&amp;nbsp;pipelines that produce credit reporting data
+Trace discrepancies from account activity and source records through&amp;nbsp;transformation logic to furnished outputs; identify root causes and implement&amp;nbsp;lasting fixes &amp;nbsp;
+Investigate escalations from Customer Service, explain what happened to&amp;nbsp;account data and what should be reported under approved policies, and&amp;nbsp;provide evidence to support their dispute responses &amp;nbsp;
+Identify all accounts affected by reporting defects, implement corrections and &amp;nbsp;controlled reprocessing, and verify the resulting reporting outcomes &amp;nbsp;
+Develop automated tests, reconciliations, monitoring, and alerts to catch inaccurate, incomplete, duplicate, or unexpected reporting before submission &amp;nbsp;
+Partner with Engineering on defects in production services or the consumer&amp;nbsp;app, providing reproducible examples, affected-account analysis, and clear&amp;nbsp;requirements; validate fixes through the reporting pipeline &amp;nbsp;
+Work with Compliance to translate approved reporting requirements into&amp;nbsp;technical rules and escalate ambiguous reporting scenarios &amp;nbsp;
+Document reporting logic, data lineage, procedures, and incident resolutions so the process is repeatable and can be supported by others &amp;nbsp;
+
+What We Look For:&amp;nbsp;
+
+Degree in computer science, engineering, data science, or a related quantitative discipline
+5+ years of relevant experience in data engineering or software engineering, including hands-on ownership of production data pipelines and operational workflows
+Advanced SQL skills, including complex joins, account-level reconciliation, data profiling, and troubleshooting transformation logic
+Strong Python skills, including the ability to read unfamiliar code, debug existing scripts, and implement maintainable fixes
+Demonstrated ability to independently investigate ambiguous problems, prioritize recurring operations and incidents, and carry issues through to verified resolution&amp;nbsp;
+Experience with version control, code review, automated testing, monitoring, and safe deployment and reprocessing of data workflows
+Excellent problem-solving skills, with a track record of tracing data defects across systems and preventing recurrence
+Strong business judgment and communication skills; able to explain technical findings to Customer Service and Compliance and work effectively with Engineering&amp;nbsp;
+Fluent in English
+Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.
+
+Preferred Knowledge and Skills:
+
+
+Experience with credit reporting dispute workflows, e-OSCAR, Metro 2 format, and investigating escalations from customer support teams
+
+
+Experience with dbt, Redshift, PostgreSQL, AWS, and workflow scheduling or orchestration tools
+
+
+
+Experience in consumer lending, servicing, payments, financial services, banking, fintech, or BNPL
+
+
+The Tech You’ll Work With:
+
+Python
+Redshift, PostgreSQL
+Data build tool (dbt)&amp;nbsp;
+WS, G Suite, Mac
+Coding agents Claude, ChatGPT
+
+Interview Process:
+
+Application submitted (you are here)
+Wonderlic test (30-40 min)
+Interview with recruiters (30 min)
+Online coding assessment focused on SQL, Python, and debugging
+Verbal case study interview. Walk through a credit reporting discrepancy, trace the data and code, and explain how you would correct and prevent the issue.
+Verbal behavioral interview. Share examples of independently resolving data incidents, improving reliability, and partnering with Engineering and Customer Service.
+Offer
+
+About You:&amp;nbsp;
+
+You have relentlessly high standards - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.
+You’re not bound by convention - your success—and much of the fun—lies in developing new ways to do things
+You need action - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.
+You earn trust - you listen attentively, speak candidly, and treat others respectfully.
+You have backbone; disagree, then commit - you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.
+You deliver results - you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.
+
+What Makes Working at Sezzle Awesome?&amp;nbsp;
+At Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.
+#Li-remote #Full-time
+
+To apply: https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting</description><pubDate>Wed, 11 Nov 2026 17:01:11 +0000</pubDate></item><item><title>University of the People: Adjunct Instructor - Multiple Disciplines</title><link>https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines</link><description>Headquarters: Nigeria
+    URL: https://uopeople.edu
+
+
+INTRODUCTION:&amp;nbsp;University of the People (UoPeople) is the first non-profit, tuition-free, American, accredited, 100% online university. Today, UoPeople has over 270,000 students enrolled from more than 200 countries and territories, including 50,000 students who are refugees. UoPeople is accredited by the WASC Senior College and University Commission (WSCUC).We believe that higher education is a basic human right and that it can transform not only the lives of students, but also their families' lives, their communities, their nations, and, by extension, the world. See President Reshef’s TED talk when he announced the founding of the University. [ TED talk ]&amp;nbsp;UoPeople is an innovative university, and we welcome team members who bring creativity and innovation to their roles. We’re a fast-paced organization with remote teams all around the globe. If you’re a self-starter who wants to succeed alongside a passionate team, we’d love to hear from you!&amp;nbsp;UoPeople is supported by the generosity of individuals and foundations, including the Gates, Hewlett, Ford Foundations, Fondation Hoffmann, and others. The University has been covered by the New York Times, BBC, NPR, Times Higher Education, US News and World Report, and more. President Reshef’s TED Talk and Nas Daily interview about the University have 30 million views combined.&amp;nbsp;Role:&amp;nbsp;Adjunct Instructor&amp;nbsp;Teaching Mode:Remote/OnlineCompensation:&amp;nbsp;The University will provide compensation to Adjunct Instructors at a rate of USD 250 per undergraduate course and USD 300 per graduate course, in recognition of their valuable contributions and commitment to advancing the University’s mission.&amp;nbsp;Position Description:&amp;nbsp;&amp;nbsp;University of the People (UoPeople) is currently seeking Adjunct Instructors to teach undergraduate and graduate level courses in following disciplines:Computer ScienceMathematics and StatisticsHistory and Art HistoryEconomicsPolitical ScienceLawSociologyYour service as an Adjunct Instructor will support UoPeople’s global mission to offer affordable, quality, online, degree-granting educational programs to any qualified student. UoPeople Adjunct Instructors must make a weekly commitment of about 15 hours to course-related activities, which consist of responding to student emails and messages, engaging with students in discussion forums, grading assignments and discussion forum posts. Each UoPeople course is nine weeks long and is taught fully online in the learning management system. Instructors must be able to teach in an online world and understand the needs of a very diverse student population.&amp;nbsp;&amp;nbsp;Essential Responsibilities:Devote approximately 15 hours per course per week.Maintain an instructor presence in the course with frequent check-ins and responsiveness to students.Communicate effectively with diverse student populations and an international administration.Teach course subject matter to ensure every student can master learning outcomes.Regularly check in with Academic Affairs and/or Office of Academic Operations administrators regarding any course issues.Monitor course grades and finalize grades by deadlines.Model sensitivity to a diverse student population, representing the full spectrum of cultural, political, socio-economic, and religious backgrounds.&amp;nbsp;Qualifications:Expertise in the subject area of the course.The minimum degree requirement is a master's degree in the discipline. A doctoral degree in the area is preferred.Online teaching experience preferred, but not necessary.Fluency in English.&amp;nbsp;&amp;nbsp;UoPeople is an equal opportunity employer and seeks applicants who share its values of quality, opportunity and access and who are representative of its diverse student body. More information about the institution can be found at https://www.uopeople.ed
+
+To apply: https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines</description><pubDate>Wed, 11 Nov 2026 17:01:10 +0000</pubDate></item><item><title>Changing Lives Productions LLC: Assistant Editor</title><link>https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor</link><description>Headquarters: India
+    URL: https://dharmannstudios.bamboohr.com/careers
+
+
+ABOUT CHANGING LIVES PRODUCTIONS:
+Changing Lives Productions is the in-house video production company of Dhar Mann Studios, the #1 creator of scripted positive content online. With over 163 million followers and 82+ billion views across YouTube, Facebook, Instagram, and TikTok, our videos receive more than 1 billion views each month.
+We produce several hours of original content weekly with messages of compassion, kindness, and altruism that resonate with viewers of all ages. Our stories tackle real-life challenges and deliver powerful life lessons that resonate with global audiences.
+Founded by Dhar Mann, named the “Moral Philosopher of YouTube” by The New York Times, a Time Top 100 Creator, and ranked #2 on Forbes’ 2025 Top Creators list—our founding principle is simple but ambitious: We’re not just telling stories. We’re changing lives.
+BIG PICTURE:
+We’re looking for an Assistant Editor who keeps our post-production pipeline organized and moving. You’ll collate and prep project files for our VFX and color teams, and manage the digital assets behind every episode we produce.
+This is a hands-on support role. You’ll make sure editors, VFX artists, and colorists get clean, complete, correctly structured files on time, and that every piece of footage, project file, and finished master is ingested, organized, backed up, and archived.
+Why this role matters
+We deliver several hours of original content every week. Missing media, broken links, or poorly prepped turnovers cost our VFX and color teams hours they don’t have.
+A well-run library, with clear naming, accurate metadata, and reliable archives, means faster turnarounds, easy re-versioning, and no lost work. You’ll be the person who makes handoffs between editorial, VFX, and color seamless.
+
+HOW YOU’LL SPEND YOUR TIME:Assistant editorial: file collation and handoffs
+
+Collating all project files, media, graphics, music, and SFX for each episode into a complete, correctly structured package
+Relinking offline media, consolidating projects, and making sure nothing is missing before a handoff
+Organizing project bins, sequences, and timelines so editors can pick up work without delays
+Syncing audio and video, and building stringouts or selects when requested
+Tracking each episode’s status and flagging missing assets or technical issues early
+
+VFX prep
+
+Preparing VFX turnovers: exporting plates with handles, reference clips, and EDL/XML files to spec
+Naming and numbering VFX shots consistently and logging them in the VFX tracker
+Packaging shot notes, reference frames, and editor instructions with each turnover
+Bringing returned VFX shots back into the timeline and checking them for sync, frame accuracy, and version
+
+Color prep
+
+Preparing locked cuts for color: simplifying timelines, flattening tracks, and removing unsupported effects
+Exporting XML/AAF/EDL files and reference videos for the colorist
+Confirming all source media is linked and accessible for the grade
+Conforming and patching graded media back into the edit, then QC’ing against the reference
+
+Digital asset management
+
+Ingesting and verifying camera footage, audio, graphics, and music using checksum-verified offloads
+Maintaining folder structures, file-naming conventions, and version control across raw footage, projects, and deliverables
+Logging and tagging assets with accurate, searchable metadata (series, episode, talent, shoot date, usage rights)
+Uploading all working files and backups to the server in the agreed path, so any editor can pick up a project
+Creating proxies, transcodes, and alternate versions (textless, clean, localized) as needed
+Exporting and QC’ing final masters to spec (resolution, codec, aspect ratio, captions, loudness)
+Archiving completed projects to long-term cloud and offline storage, and retrieving archived media on request
+Monitoring storage capacity and keeping drives and servers clean per retention guidelines
+Keeping asset trackers, delivery logs, and archive records up to date
+
+
+WHAT YOU HAVE:
+
+3–5+ years of experience as an assistant editor, media manager, or in post-production operations
+Strong proficiency in Adobe Premiere Pro, including Project Manager, consolidating and relinking media, and proxy workflows
+Hands-on experience preparing VFX turnovers and color handoffs (EDL, XML, AAF, plates with handles)
+Working knowledge of codecs, formats, frame rates, resolutions, and export settings, and the ability to spot technical issues during QC
+Exceptional organization and attention to detail, with the discipline to keep naming, folder structures, and metadata consistent under tight deadlines
+An understanding of backup and archival best practices (3-2-1 rule, checksum verification with tools like Hedge or ShotPut Pro, cloud and LTO storage)
+Proficiency with Google Sheets, Excel, or Airtable for tracking assets, turnovers, and deliveries
+Clear, proactive communication, especially when flagging missing files or delays
+
+
+Nice to have
+
+Familiarity with DaVinci Resolve and After Effects
+Experience with DAM/MAM and review platforms (Frame.io, Iconik, Air, CatDV, or similar) and shared storage (Google Drive, Dropbox, LucidLink)
+Basic understanding of music licensing, clearances, and usage rights
+Experience in a high-volume content studio or episodic workflow
+
+WHO OVERSEES YOU:
+The Assistant Editor reports to the Jr. Post Production Manager.
+WHO YOU OVERSEE:
+No direct reports at this time.
+WHERE IT ALL GOES DOWN:
+You’ll work remotely from home or a personal office and log hours in Dhar Mann Studios’ time-tracking software.
+WHEN THE MAGIC HAPPENS:
+The typical schedule is 40 hours per week. Specific hours and shift overlap with the US team will be discussed during interviews
+
+
+To apply: https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor</description><pubDate>Wed, 11 Nov 2026 17:01:06 +0000</pubDate></item><item><title>ProArch: Data Platform Architect</title><link>https://weworkremotely.com/remote-jobs/proarch-data-platform-architect</link><description>Headquarters: India
     URL: https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch
 
 
@@ -670,228 +833,4 @@ What You'll Get
 WelcomeHome values all of its employees and strives to provide a competitive compensation package. Benefits include health, vision and dental coverage, 401(k) matching, paid parental leave, and unlimited PTO.
 But, on top of that, you'll be surrounded by awesome people who care deeply about what they do and will do whatever it takes to help you succeed
 
-To apply: https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer</description><pubDate>Mon, 02 Nov 2026 15:51:54 +0000</pubDate></item><item><title>Knock: Lending Manager (Front End) - Remote</title><link>https://weworkremotely.com/remote-jobs/knock-lending-manager-front-end-remote</link><description>Headquarters: Remote
-
-
-Knock is redefining the home buying and selling experience, and we’re only getting started! We’re a passionate team of industry experts who knew there had to be a better, simpler way for people to navigate the journey between homes. That people-first mindset is core to how we operate, and why Knock has been honored as one of Inc.’s Best Workplaces six times in the past seven years.
-We bring that mindset into the work we do every day.&amp;nbsp; The Knock Bridge Loan™ empowers homebuyers to ‘buy before they sell’, by unlocking the equity in their current home, giving them greater convenience, certainty, and competitiveness.&amp;nbsp;
-Founded in 2015, Knock has grown into a trusted partner for thousands of homebuyers and a network of 60,000+ loan officers and agents across the country. Backed by top investors like Foundry Group, Trinity Capital, and the National Association of Realtors, we’ve built a reputation for innovation and trust, earning 900+ five-star Zillow and Trustpilot reviews and an A+ BBB rating.&amp;nbsp;
-Join our growing team and help shape the future of homebuying! To learn more, visit Knock.comLending Manager (Front End)
-About the role
-Knock is looking for an experienced mortgage leader to manage and grow our team of fully remote Loan Assistants. This is a 100% remote role, and you’ll lead a team distributed across the country. You enjoy building teams, finding efficiencies, and using technology to improve how work gets done. You’re approachable, open-minded, and adaptable. You know the work well enough to coach it and you’re willing to jump in and help. In this role you’ll own the Loan Assistant and post-closing pipelines, develop your team, and work with the Director of Lending Operations to make our processes better.
-What you’ll do:
-Lead and develop the team
-
-Manage, lead, and scale the remote Loan Assistant team. 
-Share weekly, monthly, quarterly, and annual team and company goals, and make sure the team meets and exceeds expectations.Hold team members accountable for their performance.
-Build camaraderie and teamwork in a virtual environment through team meetings and regular 1:1 check-ins.
-Run virtual training for new Loan Assistants and serve as the team’s go-to for escalations, questions, and exceptions.
-Mentor people inside and outside your team, and keep learning yourself.
-Document conversations in our HRIS and build a sense of ownership across the team.
-
-Own the pipeline
-
-Manage the bridge loan pipeline from setup through initial disclosure and submission, and through post-closing. 
-Coach the team and give feedback along the way.Balance workloads across the team to meet company SLAs.
-Support post-closing review. 
-Work loans that have findings with the team member responsible and get them resolved.
-Work closely with Sales, Underwriting, and Closing to give everyone timely, accurate service.
-Compile team scorecard data each quarter to track KPIs and quality.
-
-Improve how we work
-
-Help the Director of Lending Operations find gaps in process and policy across the Loan Assistant and post-closing functions. 
-Write or update procedures for review, training, and rollout, then follow up to make sure the changes stick.
-Set best practices and change the workflow when needed so the team runs efficiently and meets company KPIs.
-Take on ad hoc projects and step in wherever your team needs support.
-
-What you’ll bring
-
-At least 10 years of relevant mortgage experience, including 5 or more years directly managing a fully remote team
-Experience managing mortgage loan processing and/or post-closing teams
-A track record of coaching teams and helping them succeed
-Working knowledge of federal, state, and local mortgage regulatory compliance
-Strong written and virtual communication skills
-You keep a distributed team aligned, engaged, and accountable using tools like Slack and video meetings
-A strong focus on customer service. You go above and beyond to “wow” the people you serve.
-Close attention to detail. You check your work carefully and catch the small things, so your work is consistently accurate.
-A commitment to diverse, equitable, and inclusive practices that support Knock’s values of making an impact, learning, putting people first, being open, and being courageous
-High school diploma or equivalent experience
-
-Physical Requirements:
-
-Set up and constantly operate a computer
-Communicate and exchange accurate information to others via telephone or internet video applications
-
-The candidate must be able to perform the essential functions of the job, with or without reasonable accommodation.
-Our Compensation Philosophy: As a fully remote (U.S.-based) workforce, our goal is to ensure that all Knockstars are fairly compensated.&amp;nbsp; Please note that the salary range information that follows is a good faith estimate for this position provided pursuant to the Colorado Equal Pay for Equal Work Act for Colorado applicants. 
-The salary range estimate for this position is: $90,000 - $100,000 + company incentive plan (bonus) USD. 
-This job opening expires December 31, 2026.
-
-
-
-
- Offer &amp;amp; Employment Terms
-The actual offer, reflecting the total compensation package &amp;amp; benefits, will be at the company’s sole discretion, and determined by factors including but not limited to years of experience, job level, geographic location, and other relevant business considerations. The company also reserves the right to amend or modify this job description, employee perks, and benefits at any time. Employees eligible for bonus and/or commission will be provided details in the offer letter.
-Why Knock
- Purpose-Driven Work: Your contributions will improve the homeownership journey for thousands of individuals and families. Remote-First Flexibility: Work from anywhere in the U.S. with a flexible, people-first approach. Innovative Culture: Collaborate with curious, talented colleagues in a supportive, growth-oriented environment. To learn more about the culture at Knock, view our POPSICLE values. Commitment to Inclusion: We are dedicated to creating diverse teams and an inclusive, respectful culture where everyone belongs.
- Enjoying Life &amp;amp; Making an Impact
- Since our founding in 2015, Knock has and continues to offer a 100% remote work culture Top tier medical, dental, &amp;amp; vision benefits for full time employees starting on the first day of employment Flexible Paid Time Off for full time employees Paid parental leave for all full time employees:&amp;nbsp; &amp;nbsp; - 12 weeks paid parental leave for the birthing parent&amp;nbsp; &amp;nbsp; - 6 weeks paid parental leave for the non-birthing parent One thousand annually for professional development️ Life, AD&amp;amp;D and Disability insurance for full time employees 401K (noncontributory by Knock) for all employees $75 monthly allowance for health &amp;amp; wellness Up to $400 monthly for a co-working space for eligible employees $100 monthly allowance for home internet, mobile phone or other communication devices $2,500 referral bonus for eligible employees
-️ Equal Opportunity Employer
-Knock provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion, sex, gender, gender identity, gender expression, national origin, ancestry, age, physical or medical disability, medical condition, marital status, sexual orientation, genetic information, military and/or veteran status, or any other basis prohibited by applicable US federal, state, or local laws.
- Internal Applicants
-If you are a current employee, do not apply here - please navigate to our Internal Job Board in Greenhouse to apply to our open roles.
- Remote Culture &amp;amp; Company Mission
-We are proud to be a remote, distributed company with employees across 17 states and counting. This is an amazing opportunity to be an integral part of building a multi-billion dollar consumer brand in an industry that is long overdue for a new way of doing things. You will be working with a passionate team that is disrupting the status quo.
-Knock, and its subsidiaries, are committed to creating a diverse, inclusive, and equitable environment and are proud to be an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, gender, gender identity, gender expression, national origin, ancestry, age, physical or medical disability, medical condition, marital status, sexual orientation, genetic information, military and/or veteran status, or any other basis prohibited by applicable US federal, state, or local laws.
- Recruiter Policy
-Please no recruitment firm or agency inquiries — you will not receive a reply from us.
- Application Tip
-PDF is our preferred format for resumes and any other attachments. Thank you!
-#LI-Remote
-
-
-
-
-
-
-
-To apply: https://weworkremotely.com/remote-jobs/knock-lending-manager-front-end-remote</description><pubDate>Sun, 01 Nov 2026 07:31:04 +0000</pubDate></item><item><title>ZoomInfo Technologies LLC: Principal Product Management, Growth</title><link>https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth</link><description>Headquarters: Remote
-
-
-ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast.Principal Product Manager, Growth
-About ZoomInfo
-ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You'll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won't just contribute — you'll make things happen, fast.
-The Opportunity
-Own a Growth Portfolio and Set the Pattern the Rest of the Team Inherits
-ZoomInfo built the industry's most sophisticated GTM data platform. The next frontier is turning every visitor into revenue without waiting on a human handoff — a coherent self-serve journey that activates a non-customer in minutes, converts consumption into upgrade, and routes high-intent signals back to sales when a human will close more than they distract.
-You'll define the multi-quarter thesis on which channels compound, the operating rhythm the rest of the growth PM team inherits, and the ZoomInfo POV on how buyers discover us in an AI-first world.
-The impact is immediate and compounding. Every signup you activate, every credit you cause to be consumed, every transaction, every PQL you route, every "buy more" event you trigger is revenue — and every operating pattern you set multiplies across the growth PM group. We've adopted a consumption-first monetization model and a unified entry-point thesis across the company, and we run weekly: if your hypothesis can't be falsified inside a sprint, it isn't a hypothesis. This is a rare opportunity to own a P&amp;amp;L-shaped surface with full air cover to ship fast, learn in public, re-pivot when the data turns — and to define the growth PM craft as ZoomInfo scales it.
-What You'll Do
-Own the Portfolio End-to-End
-Take a portfolio-scope growth surface — and own it from first impression to revenue. Define the entry points, the activation milestones, the monetization moments, and the sales-assist signals across the channels that make up the portfolio. Drive the user experience across surfaces: landing, signup, in-product onboarding, empty states, upgrade modals, paywalls, lifecycle communication, and the agent-readable / LLM-discovery surfaces that are becoming primary. You own the funnel chart; you own the why behind every drop.
-Set the Multi-Quarter Growth Thesis
-Beyond weekly experiments, own 4-8 quarter bets on which channels compound and which retire. Publish a written POV on where PLG distribution is heading (LLM-first discovery, MCP-as-channel, agent-readable onboarding, partner-driven trials) and defend the sequencing to the exec team. Rebalance investment across the portfolio quarterly based on unit economics, not the loudest channel.
-Run Experimentation as the Operating Rhythm — and Set the Rhythm for the Team
-Ship 8-10 experiments per sprint. Pre-register the hypothesis, the metric, the success threshold, and — critically — the invalidation signal. Read results weekly, kill what doesn't work, double down on what does, and keep a written record so the team compounds learning instead of repeating it. Your rubric, your retro format, and your invalidation-signal standard become the template the rest of the Growth PM group inherits. Translate results into concrete changes: copy rewrites, schema tweaks, pricing changes, new flows, retired ones. Close the loop with engineering, design, and analytics inside the same week.
-Design Self-Serve as a First-Class Path
-Most users on your portfolio never speak to sales before they hit a "buy more" moment. Your in-product copy, paywall framing, empty states, activation paths, and upgrade triggers are the product. Apply growth-engineering rigor — credit economics, consumption pacing, signal routing, lifecycle messaging, intelligent gating — so the right offer lands in front of the right user at exactly the right moment. Hand high-intent users to sales with a clean signal; absorb low-intent users with a clean self-serve path.
-Diagnose the Funnel With Data, Not Vibes
-Data is your default tool, not a thing you ask analytics to do for you. You independently analyze the funnel, segment the cohort, find the leak, and propose the fix — then validate it with an experiment. You know when to trust a 5% lift and when to call it noise. Just as important: you know when to zoom out from a specific funnel drop to a portfolio-level rebalance, and can defend that call.
-Shape the Monetization Mechanic
-You'll design the credit economics of your portfolio: what's free, what's gated, what gets a "buy more" prompt, what triggers a PQL. You'll model the unit economics — credit cost, revenue per credit, upgrade rate, expansion rate — and you'll defend the pricing decisions in front of finance and sales leadership with the math.
-Orchestrate Across Sales, Marketing, and CS
-Self-serve doesn't mean alone. You'll route PQLs into the right hands (AE, SC, AM, or no one), partner with marketing on acquisition and lifecycle, and work with CS to understand why activated users churn before upgrade. You'll run the operating cadences that keep your portfolio aligned with the broader PLG portfolio without becoming a meeting machine.
-Multiply the Team
-Help hire and calibrate the Sr Growth PMs owning adjacent loops. Coach them into ownership. Your retro is their template; your experiment quality is their bar. Raise the craft of the whole Growth PM group as it scales.
-Stay Honest About What's Working
-Write retrospectives that name the wrong calls as cleanly as the right ones. Update your priors publicly when the data turns. Hold strong opinions weakly. The team that ships the most experiments isn't the team that's right the most — it's the team that updates the fastest.
-What You'll Bring
-
-8–12 years of product management experience, with 4+ years specifically in growth, PLG, or self-serve product roles
-Direct P&amp;amp;L ownership at portfolio scope — a loop or portfolio you've driven from &amp;lt;$X to &amp;gt;$Y with your name on the number, not a feature inside someone else's loop
-Experience presenting to CEO / CRO / CFO / board on growth mechanics — the credit-economics deck, the funnel narrative, the "kill this bet" moment
-Track record of hiring, mentoring, or calibrating other growth PMs — comfortable being the bar
-You're a builder. You ship landing pages, signup flows, and in-product experiments — not specs that sit in Jira. You sit with designers and engineers, write copy, and prototype with code.
-AI-fluent with a public POV. You understand that LLMs are becoming a primary discovery surface. You have opinions — publishable ones — about agent-readable flows, MCP-as-distribution, GEO/AEO, and how an AI agent's recommendation impacts a funnel.
-Marketing-fluent. You hold your own with SEO, paid acquisition, content, and lifecycle marketing teams as a peer, not a consumer.
-Demonstrated track record of running structured experimentation (A/B tests, multivariate, holdouts, pre/post) at sprint cadence — including at cohort sizes where 50/50 doesn't have power
-Strong analytics fluency — comfortable in Snowflake without analyst hand-holding
-Working knowledge of consumption-based pricing, credit economics, freemium mechanics, and PQL frameworks
-B2B SaaS background; data, GTM, or sales-tech domain experience is a plus but not required
-
-Who You Are
-Core Competencies
-Funnel Foundation. Expert-level understanding of full-funnel growth. You can reason about activation rates, time-to-value, retention curves, credit economics, upgrade triggers, and PQL signal quality with depth. You've owned a growth loop — or portfolio — in production. SQL and analytics fluency let you diagnose a funnel drop, prototype the fix, and validate it in the same week.
-Portfolio Thinking. You reason about ToF (or an equivalent surface) as a portfolio of channels with different unit economics, decay curves, and compounding dynamics — not a single funnel. You rebalance investment quarterly based on where marginal dollars return the most, and you can defend the rebalance to leadership with the math.
-Experimentation Discipline. You don't ship without a hypothesis. You pre-register the metric and the invalidation signal before the test runs. You read results honestly, kill losing variants without ego, and document learnings so the team compounds knowledge instead of relitigating settled questions. You know the difference between an experiment and a launch — and you can tell when each is the right move.
-Category POV. You have a public, defensible point of view on where PLG distribution is heading — agent-readable surfaces, MCP-as-channel, GEO/AEO, LLM-first onboarding — grounded in benchmarks from peer companies (Clay, Linear, Vercel, Cursor, Notion), not just internal data. That POV shows up in the roadmap.
-Distribution Mindset. Experience designing growth surfaces where sales teams, marketing teams, and self-serve users are simultaneously your customers. You measure success through revenue, consumption, and expansion velocity, not screens shipped. You understand growth economics: each additional entry point, freemium offer, or AI trial compounds in value through shared activation patterns, amortized acquisition costs, and recurring consumption network effects.
-Operational Velocity. You read the funnel daily, not quarterly. You prototype emerging mechanics — paywalls, in-app prompts, lifecycle sequences — to understand their practical constraints before committing engineering time. You hold strong opinions weakly, updating your design assumptions as evidence accumulates, publicly, even when the prior thesis was your own.
-Strategic Communication. You translate between funnel depth and business impact fluently. You can explain to the CEO why a credit pricing change is worth a quarter of work. You can communicate to engineers why a revenue constraint requires a "quiet release" in two weeks rather than a polished launch in three months. You influence without formal authority through forcing functions, falsifiable invalidation signals, and earned credibility.
-Talent Leverage. You coach Sr PMs into full ownership of their loops. Your retro is their template. Your experiment quality is their bar. You help hire the next PMs on the team, and you calibrate — you know what "great" looks like at Sr level and you can articulate the gap to someone who isn't there yet.
-Copy Instinct. Microcopy is part of your craft, not someone else's job. You can rewrite a paywall headline, an upgrade modal, an empty state, or an onboarding CTA on instinct — and defend the rewrite with PLG principles. You know when to ask content design for help and when to ship the rewrite yourself.
-The Environment
-Reporting, Pace &amp;amp; Impact
-Reporting &amp;amp; Collaboration. Report to the VP Product, PLG. Peer to the Sr Directors of Marketing, Sales Operations, and Customer Success on the growth contracts (PQL routing, demand-gen alignment, credit economics). Work shoulder-to-shoulder with the engineering and design leaders building the underlying surfaces, the GTM leaders routing PQLs into sales, and a peer PM group covering monetization, lifecycle, viral, onboarding, and analytics. Regular exposure to the CEO, CRO, CMO, and CFO — you own those conversations at your level.
-Pace &amp;amp; Problems. Fast-moving teams that understand the space. Weekly experimentation cadence layered under 4-quarter portfolio bets. Expect interesting problems: How do we win activation in a user's first 60 seconds? When should two trial flows become one? How do we expose enough value to convert without giving away the platform? How do we price a credit so that customers consume more, not less? When should a self-serve user be routed to sales — and when does that routing actually destroy revenue? How do buyers discover ZoomInfo when discovery goes through Claude and ChatGPT? Your decisions become operating patterns across the PLG organization.
-Impact. Own a portfolio-scope growth surface at a company that is already AI-first in product thinking and consumption-first in monetization. Your decisions compound. Every improvement to the funnel, the offer, or the activation experience multiplies across multiple products, every partner-driven self-serve channel ZoomInfo ships into, and every AI distribution surface we haven't yet imagined — and every operating pattern you set makes the next PM on the team better.
-What changed at a glance:
-
-Title + opening reframed from loop-scope → portfolio-scope, ToF-leaning but flexible
-Three new sections in What You'll Do: Set the Multi-Quarter Thesis, Represent PLG to Leadership, Multiply the Team
-Seniority bar: 4-7 yrs → 8-12 yrs; adds direct P&amp;amp;L ownership, exec/board presenting, hiring/mentoring
-Two new competencies: Portfolio Thinking, Category POV, Talent Leverage
-Reporting line: Sr Director → VP Product, PLG; peer to CRO/CMO/CFO direct reports
-Actual compensation offered will be based on factors such as the candidate’s work location, qualifications, skills, experience and/or training. Your recruiter can share more information about the specific salary range for your desired work location during the hiring process. We want our employees and their families to thrive.
-In addition to comprehensive benefits we offer holistic mind, body and lifestyle programs designed for overall well-being. Learn more about ZoomInfo benefits here.Below is the US base salary for this position. Additional compensation such as Bonus, Commission, Equity and other benefits may also apply.$151,900—$238,700 USDAbout us:&amp;nbsp;
-ZoomInfo (NASDAQ: GTM), the all-in-one AI GTM platform, enables sales, marketing, and customer success teams to execute their go-to-market strategy with confidence. Powered by the industry's most comprehensive B2B data, including more than 100 million companies, 500 million contacts, and billions of signals, ZoomInfo delivers the intelligence, automation, and integrations that modern revenue teams need to identify, engage, and convert their best buyers.
-ZoomInfo is committed to protecting your privacy when you apply for jobs with us. Please review our Job Applicant Privacy Notice for more details on how we handle your personal information.
-ZoomInfo may use a software-based assessment as part of the recruitment process. More information about this tool, including the results of the most recent bias audit, is available here.
-ZoomInfo is proud to be an equal opportunity employer, hiring based on qualifications, merit, and business needs, and does not discriminate based on protected status. We welcome all applicants and are committed to providing equal employment opportunities regardless of sex, race, age, color, national origin, sexual orientation, gender identity, marital status, disability status, religion, protected military or veteran status, medical condition, or any other characteristic protected by applicable law. We also consider qualified candidates with criminal histories in accordance with legal requirements.
-For Massachusetts Applicants: It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability. ZoomInfo does not administer lie detector tests to applicants in any location.
-
-To apply: https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth</description><pubDate>Sun, 01 Nov 2026 07:30:53 +0000</pubDate></item><item><title>Oportun: Senior ML Engineer (R14284)</title><link>https://weworkremotely.com/remote-jobs/oportun-senior-ml-engineer-r14284</link><description>Headquarters: Remote - India 
-
-
-Who We Are
-Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Oportun has provided more than $22.7 billion in responsible and affordable credit, saved its members more than $2.5 billion in interest and fees, and helped its members set aside an average of more than $1,800 annually.A Quick Note on the Role's Focus
-While the title is Senior ML Engineer, this opportunity is specifically focused on ML Platform Engineering rather than ML model development or data science.
-We're looking for engineers with strong software engineering fundamentals and hands-on experience building, scaling, and operating the platforms and infrastructure that enable machine learning in production. The emphasis is on ML infrastructure, MLOps, model serving, platform reliability, and production engineering, rather than primarily developing, training, or fine-tuning ML models.
-Location Note
-We’re excited to consider talent currently based in India, as well as candidates who are open to relocating to India for this opportunity. Please note that, as this is a "Remote–India" position, the role must be performed from within India.
-The Opportunity
-The Machine Learning Platform team builds the software foundations that enable data scientists and machine learning engineers to develop, validate, deploy, and operate models safely and efficiently in production. In this role, you’ll lead complex platform work from business context through production outcomes, combining hands-on engineering, architectural judgment, production ownership, and mentorship. In your first year, success means leading meaningful platform initiatives, improving reliability and developer experience, and becoming a trusted technical leader for the ML platform.
-At Oportun, we move fast and hold each other to a high bar. You’ll partner across Data Science, Product, Risk, Fraud, and Engineering to solve ambiguous problems and move the needle for members and the business.
-What You'll Do
-Your day-to-day
-
-You’ll lead the design, implementation, deployment, and operation of complex platform capabilities that support the machine-learning lifecycle.
-You’ll design scalable systems for model deployment and serving, feature computation, data validation, workflow orchestration, monitoring, and production support.
-You’ll build reusable platform components, standards, and automation while improving reliability, scalability, observability, and operational readiness across ML systems.
-You’ll partner with Data Science, Product, Risk, Fraud, and Engineering teams to translate ambiguous business needs into practical technical solutions.
-You’ll own significant technical initiatives end to end and lead complex production investigations—clarifying requirements, leading design, delivering safely, measuring results, and implementing durable fixes.
-You’ll raise engineering quality through thoughtful code and design reviews, mentor engineers through pairing and technical guidance, and contribute to platform technical strategy.
-You’ll look for ways to use AI tools thoughtfully to work smarter, reduce manual work, and make better decisions faster.
-
-Who You Are
-The right fit looks like this
-You do not need detailed implementation direction to be effective. Given an ambiguous problem and sufficient context, you can define the technical approach, explain trade-offs, align stakeholders, lead delivery, and own the outcome after launch.
-You’re comfortable navigating complexity and don’t wait for perfect information to move forward. You communicate clearly, give direct feedback, mentor others, and connect engineering work to member, business, and operational outcomes.
-What You Bring
-Skills &amp;amp; experience
-
-You’ll have 5+ years of professional software-engineering experience building and operating production systems, with strong programming skills in Python and deep knowledge of API design, distributed systems, service architecture, testing, and software-design fundamentals.
-You’ve demonstrated experience designing and operating reliable, scalable cloud-native services or data-intensive systems, with experience in ML platforms, model serving, feature engineering, data platforms, MLOps, or related systems.
-You bring practical experience with SQL, databases, caching, and tracing data or requests across multiple systems, plus familiarity with the ML lifecycle from feature engineering and model training through evaluation, deployment, serving, monitoring, and governance.
-You have experience with Docker, Kubernetes, CI/CD, Git-based workflows, and production observability, and you can evaluate technical alternatives and clearly communicate recommendations, trade-offs, risks, and dependencies.
-You’ve demonstrated the ability to mentor engineers, improve engineering practices, lead through technical influence, and connect engineering work to member, business, product, and operational outcomes.
-
-Nice to Have
-
-Experience with AWS, Databricks, MLflow, SageMaker, Spark/PySpark, Kafka, or streaming systems.
-Experience building feature platforms, model-serving systems, workflow-orchestration platforms, or internal developer platforms.
-Familiarity with monitoring model quality, data quality, feature coverage, latency, reliability, or cost efficiency, and experience working with sensitive data in a regulated or financial-services environment.
-Experience with Java or another backend language in addition to Python, and familiarity with AI tools such as ChatGPT or Copilot to improve personal productivity.
-
-Our AI Mindset
-We build with AI. We lead with judgment.
-AI isn't a feature here. It's how we work.
-We're excited about what AI makes possible, and we're looking for people who share that curiosity. You don't need to be an expert. You need to be open to experimenting, willing to learn, and able to apply new tools in ways that actually move the needle.
-In this role, you'll be encouraged to explore AI tools, find practical use cases for your function, and bring ideas for working smarter. We believe the best outcomes come when human judgment and AI capability work together.
-Why Oportun
-What's in it for you
-Oportun offers a competitive compensation and benefits package designed to support your physical, financial, and professional well-being. Benefits vary by country of employment.
-Some of the benefits available to eligible employees include:
-India Benefits:
-Medical, Dental &amp;amp; Vision Insurance
-Provident Fund
-Life &amp;amp; Accident Insurance
-Internet, Fuel, Meal &amp;amp; Telephone Allowances
-Eligibility and plan details vary by location and employment status. To learn more about Oportun and our benefits, visit oportun.com/careers&amp;nbsp;&amp;nbsp; #LI-REMOTE #LI-SS1We are proud to be an Equal Opportunity Employer and consider all qualified applicants for employment opportunities without regard to race, age, color, religion, gender, national origin, disability, sexual orientation, veteran status or any other category protected by the laws or regulations in the locations where we operate.
-&amp;nbsp;
-California applicants can find a copy of Oportun's CCPA Notice here:&amp;nbsp; https://oportun.com/privacy/california-privacy-notice/.
-&amp;nbsp;
-We will never request personal identifiable information (bank, credit card, etc.) before you are hired. We do not charge you for pre-employment fees such as background checks, training, or equipment. If you think you have been a victim of fraud by someone posing as us, please report your experience to the FBI’s Internet Crime Complaint Center (IC3).
-
-To apply: https://weworkremotely.com/remote-jobs/oportun-senior-ml-engineer-r14284</description><pubDate>Sun, 01 Nov 2026 07:30:35 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer</description><pubDate>Mon, 02 Nov 2026 15:51:54 +0000</pubDate></item></channel></rss>
