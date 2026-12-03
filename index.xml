@@ -1,5 +1,154 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Sezzle: Senior Data Engineer, Credit Reporting</title><link>https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting</link><description>Headquarters: Turkey
+<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Crazy Maple Studio: AI-Assisted Story Writer (1099 Contract)</title><link>https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract</link><description>Headquarters: Culver City, California, United States
+    URL: https://jobs.workable.com/company/kZSiaRVHB45MDzQ7znFJSV/jobs-at-crazy-maple-studio
+
+
+Crazy Maple Studio is a fast-growing company based in the Bay Area and Los Angeles, focusing on mobile gaming, reading, and streaming. We are proud to have a global team that drives our innovation and success across diverse markets.Our flagship platform, ReelShort, is the #1 vertical streaming app in the U.S., with over 8 million DAU, delivering bite-sized episodic content that keeps viewers hooked. Other standout products include Chapters, where users shape immersive stories across drama, fantasy, and romance, and My Fiction, a platform for consuming and creating serialized romance.We’re proud to be recognized as one of the Global Most Loved Workplaces 2025, reflecting our commitment to innovation, creativity, and an employee-first culture.Position Overview:As an AI-Assisted Story Writer, you will create short, high-hook, pay-per-chapter stories for mobile readers, working hand in hand with external AI and our in-house AI story system. Our system guides every story through a proven pipeline; your job is to steer that process with strong editorial judgment, push every story past "good enough," and turn out titles that readers pay to finish.This is an ROI-driven role. Every story you deliver goes into live testing, and its results (ad performance, reader conversion past the paywall, and return on ad spend) are the main measure of your success.&amp;nbsp;The ideal candidate is a commercial storyteller first: someone who instinctively understands hooks, cliffhangers, revenge payoffs, romance tension, and why a reader taps "unlock" on the next chapter. You are comfortable using AI as a creative partner, you know when to trust it and when to override it, and you are energized rather than intimidated by data.Key Responsibilities:Use AI story system to write complete short stories of roughly 20,000 words, from title and logline through final chapter, delivered on schedule.Develop stories from a wide range of source material, including one-line ideas, trending topics, web novels, user-generated content, and existing hit stories.Approve story direction at each checkpoint: genre track, core reader expectation, paywall placement, and chapter-by-chapter emotional pacing.Edit and polish AI drafts so the final prose is vivid, emotionally specific, consistent in voice, and free of generic or repetitive AI patterns.Write high-impact titles, loglines, opening hooks, and paywall moments designed to drive ad clicks and reader conversion.Review testing results for every story you deliver, utilize retest reports to diagnose what underperformed, and revise promising stories that fall short of targets.Track your own story performance and apply what you learn to each new title.Stay current on trending tropes, hit stories, and reader tastes across short fiction, web novels, and short-form video drama, and bring new story ideas to the team.How Success Is Measured:Test pass rate: the share of your stories that meet or beat performance benchmarks in live testing.Return on ad spend (ROAS): how efficiently your stories turn marketing spend into reader revenue.Reader conversion: how well your opening and paywall turn readers into paying readers.Output and turnaround: consistently delivering finished, test-ready stories on schedule.Revision impact: how much your rewrites improve the results of underperforming stories.
+Minimum of 2 years of writing experience in commercial fiction, such as serialized fiction, web novels, Wattpad, Kindle Vella, romance publishing, short drama scripts, or a similar medium.A portfolio that shows strong commercial instincts: fast-paced plotting, emotional payoffs, and hooks that keep readers turning pages.Strong command of romance, revenge, family drama, and suspense, including popular tropes and what readers expect from them.Hands-on experience using AI writing tools (ChatGPT, Claude, or similar) in a real writing workflow.&amp;nbsp;Excellent editing skills and the judgment to spot and fix flat, clichéd, or illogical AI output.Comfort with a results-driven environment where performance data shapes priorities and compensation.Ability to read and act on basic performance metrics (click-through rate, conversion, ROAS).Comfortable writing young adult and adult romance and drama, which may include sensitive and triggering content.Native or near-native English writing ability for English-speaking Western readers.Strong attention to detail, self-direction, and the ability to manage multiple stories at once under deadline.Flexibility to work across different time zones and communicate clearly in a remote team.Eagerness to learn and thrive in a fast-paced startup environment.Nice to Have:Experience writing for pay-per-chapter apps or short-form video drama platforms.A track record of stories or titles with measurable commercial results (reads, rankings, sales, or conversion).Experience writing ad copy, hooks, or marketing content for fiction.Bachelor's degree in Creative Writing, English, Journalism, Film, or a related field.
+Compensation: $3,000. This is an independent contractor (1099) position with an initial one-month term. Crazy Maple Studio, Inc. provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws.
+
+To apply: https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract</description><pubDate>Fri, 13 Nov 2026 15:58:18 +0000</pubDate></item><item><title>V4C.ai: Databricks QA Engineer</title><link>https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer</link><description>Headquarters: United States
+    URL: https://jobs.workable.com/company/kb5Wja5n4RGDc2pq5FujAz/jobs-at-v4c.ai
+
+
+About V4CV4C is a pure-play Databricks partner, and in under two years we have earned 850+ Databricks certifications across 325+ customers and been named Databricks' 2026 Partner of the Year (C&amp;amp;SI Emerging).As a Databricks QA Engineer on our data engineering team you will own the quality gate for enterprise data platforms, working directly with customers. You will work on live enterprise data platforms alongside one of the most heavily Databricks-certified delivery teams in the market.The RoleThis is a QA role for people who understand data engineering, not general software QA pointed at a data project. You will validate Lakehouse pipelines, which means reasoning about row counts, schema drift, late-arriving data, and silent transformation errors no UI will ever surface. Our approach is automation-first: suites in Python and PySpark, running in CI, blocking promotion when they fail. You own release sign-off, which makes you the last person between a customer and bad data in production.&amp;nbsp;ResponsibilitiesOwn test strategy and release sign-off on engagements, including documented test plans covering scope, risk, and coverageBuild and maintain automated test suites in Python and PySpark (pytest), integrated into CI pipelinesValidate data pipelines end to end: ingestion, Medallion layer transformations, Delta Lake tables, and ELT workflowsImplement data quality rules as code, including Lakeflow expectations and reusable validation frameworksRun regression validation after code changes and maintain CI quality gates that block merge or promotion on failurePartner with engineers to identify automation candidates and raise the coverage bar across the practice
+5+ years in QA automation or test engineering, including meaningful time testing data pipelines rather than applications aloneA data engineering background: you can read a pipeline, reason about a transformation, and write the SQL to verify itExpert-level SQLExperience with Medallion architecture, Delta Lake, and ELT-based data platformsExperience building automated suites that run in CI and gate deploymentDemonstrable hands-on experience working on Databricks or similar platformsPreferencesHealthcare or life sciences experience preferred but not requiredExisting Databricks certification(s)Hands-on experience with Unity Catalog, Lakeflow pipelines, or Databricks Asset BundlesExperience with Azure DevOps pipelines, or equivalent CI tooling (GitHub Actions, GitLab CI)Familiarity with contract-based data validation standards such as ODCSExperience using LLM agents or MCP-connected tooling to run validations, triage failures, or draft defect reportsConsulting or client-facing background
+Pay Rate: $70 – $80 per hour (1099 independent contractor).This is a contract engagement rather than a salaried employee role. Where a rate lands within the range depends on depth of data-pipeline testing experience and automation capability. Open to contractors anywhere in the United States.
+
+To apply: https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer</description><pubDate>Fri, 13 Nov 2026 15:58:13 +0000</pubDate></item><item><title>Boulevard: Staff Software Engineer, Ecosystem</title><link>https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem</link><description>Headquarters: United States
+    URL: https://joinblvd.com
+
+
+Who is Boulevard? 
+Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most.
+Before launching in 2016, our founders spent months interviewing salon managers and working behind front desks to understand their pain points so we could design a modern, user-friendly platform that meets the unique needs of their business. Our roots may be in hair salons, but we are built for the broader self-care industry, including many types of salons, spas, medspa, barbershops, and more. Our technology not only helps our customers survive but thrive. Take a look at&amp;nbsp;how we (and YOU) can make that happen.&amp;nbsp;
+We have an insatiable curiosity and embrace experimentation. We believe that simple solutions require the most sophistication, and we design each and every detail to maximize potential, power, and impact. Do our values match? Read through our story and what we value the most.
+Our team values and celebrates our diverse backgrounds. Being open about who we are and what we do allows us to do the best work of our lives. We believe in equal opportunity for all, and you should too.Come do the best work of your life at Boulevard.
+Boulevard customers are passionate about what they do. Their needs are nuanced and critical, and they rely on us to stand alongside them so they can focus on what they do best. As a Staff Software Engineer on the Ecosystem team, you’ll set the technical direction for Boulevard’s external developer platform and its app and integrations ecosystem, then work across teams to make it real.
+This is a green field opportunity. You’ll shape the API platform, the partner experience, and the foundations partners and customers depend on, including API security, identity and access, audit trails, and eventing infrastructure. It’s an individual contributor role with wide influence: you won’t manage people, you’ll lead through technical judgment, clear communication, and trust, working closely with Engineering, Product Management, Design, Partnerships, and Product Marketing. We’re small enough that your work is visible every day.
+What you’ll do here:
+
+Set the technical strategy for Boulevard’s API and app ecosystem, making sure it supports company goals and partner needs.
+Work across engineering teams to align on direction and drive the right implementation, without formal authority over those teams.
+Lead platform-level changes that cross team boundaries: gain agreement, plan the rollout, and see the work through.
+Find the gaps between what the platform provides and what business priorities require, and turn them into clear, scoped, prioritized proposals.
+Learn what partners and integrators need and bring those needs into the platform roadmap.
+Write and review design documents and architecture decisions, explaining trade-offs and risks to technical and non-technical audiences.
+Write code and ship high-impact work, setting the standard for quality, observability, and security.
+Mentor engineers through design reviews, code reviews, and coaching, and remove blockers so teammates can do their best work.
+Define and monitor system health metrics for the API platform, address technical debt before it affects reliability or performance, and help guide incidents from response to resolution and improvement.
+
+What you’ll need to thrive:
+
+Experience as a Staff-level or senior engineer who has led large, cross-team technical initiatives.
+Experience building and scaling external-facing API products. GraphQL experience is strongly preferred.
+Experience building and maintaining integrations with third-party APIs.
+Experience designing and operating systems at scale, including enterprise-grade systems.
+Strong proficiency in at least one programming language, such as Python, Java, Go, or Elixir. Elixir experience is a bonus, not a requirement.
+Influence without authority and sound technical judgment: you gain alignment through clear reasoning and trust, and you anticipate scale, maintenance, and operational cost.
+Business and partner awareness, and clear communication: you connect technical decisions to business priorities and partner needs, and adapt your message to your audience.
+A mentor’s mindset, ownership, and forward thinking: you help other engineers grow, move work forward when the path is unclear, state risks openly, and set long-term direction while delivering value in the short term.
+A plus: experience with multi-tenant SaaS platforms.
+
+How we’ll take care of you:
+At Boulevard, we work hard to structure compensation in a way that balances internal equity with local market competitiveness, and we're happy to share a good-faith estimate of the base salary range for this role. For U.S. based candidates, the anticipated base salary range is $193,900 - 225,000 per year. In addition to this base compensation, this role may be eligible to participate in a variable compensation program. Final compensation will vary based on a variety of factors which include but are not limited to applicable experience, location, and final leveling.How we take care of our team
+Our business is deeply immersed in an industry that’s centered around helping people feel their best, so we know that taking care of yourself isn’t selfish; it’s essential. That’s why our culture pairs high standards with genuine care. We don't glorify burnout or wear ‘always on’ as a badge of honor. Instead, we’ve created benefits designed to support you inside and outside of work, so you can bring your best self to both.
+Here’s how we support you:
+
+Competitive base pay and performance bonus eligibility because you deserve to be rewarded for your impact.
+Equity participation for all full-time employees because we believe the people helping build Boulevard should share in our long-term success.
+Comprehensive medical coverage with up to 100% employee premium coverage and 75% dependent coverage to help take care of you and your loved ones.
+An annual $1,200 HSA employer contribution for eligible plans to help support healthcare costs and future planning.
+100% covered dental, vision, life, and disability insurance, ensuring you stay healthy, protected, and ready for whatever life brings.
+12 weeks of fully paid U.S. parental leave supporting all new parents equally as they take the time to bond, adjust, and be present when welcoming a new family member.
+Flexible paid time off, plus 10 U.S. company holidays, where you are encouraged to rest, recharge, and take the time you need, guilt-free.&amp;nbsp;&amp;nbsp;
+Fully remote with support, including a $200 home office setup allowance and a $50 monthly WFH reimbursement so your workspace is set up for success.&amp;nbsp;
+$200 quarterly Boulevard Bucks to prioritize your well-being and stay connected to the industry we serve.
+And other perks like One Medical membership and Employee Assistant Program.
+
+To learn how Boulevard collects, uses, and protects personal information related to candidates and employees, please review our&amp;nbsp;Boulevard Employee &amp;amp; Personnel Privacy Notice.
+Boulevard Labs, Inc. is an Equal Opportunity Employer committed to hiring a diverse workforce and sustaining an inclusive culture. All employment decisions at Boulevard Labs, Inc. are based on business needs, job requirements, and individual qualifications, without regard to race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, gender, sexual orientation, gender identity or expression, veteran status, or any other status protected under federal, state, or local law.
+Outside Employment DisclosureBoulevard serves the beauty, wellness, and self-care industry, and many of our employees have access to our customers' business and client data. Because of that, we ask all candidates to disclose any concurrent employment, self-employment, ownership interest, or advisory role during the hiring process, including the company name and industry. Disclosure is a normal part of our process and is not by itself a barrier to being hired.&amp;nbsp;Employees in Tier 1 Restricted Roles may not hold concurrent employment, ownership, or an advisory role with a beauty, wellness, self-care, or med-spa business, or with a company that competes with Boulevard. If you currently hold such a role, you are still welcome to apply — please raise it early with your recruiter so we can talk it through.
+
+To apply: https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem</description><pubDate>Fri, 13 Nov 2026 15:58:11 +0000</pubDate></item><item><title>Sezzle: Data Engineer II, Credit Reporting</title><link>https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting</link><description>Headquarters: Turkey
+    URL: https://sezzle.com
+
+
+The salary range for this role is&amp;nbsp;$2,800 - $4,500&amp;nbsp;per month (Gross in USD)
+About Sezzle:
+With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!
+About the Role:&amp;nbsp;
+We are seeking a talented and motivated, best-in-class Data Engineer II. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. This position will own the data pipelines, transformations, and reporting processes that support accurate, complete, and timely furnishing of customer account information to credit bureaus.
+This role presents an opportunity to work in a fast-paced, high growth environment while taking hands-on ownership of a critical customer-facing data function. You will dig into account data and code, debug SQL and Python workflows, and carry issues from investigation through verified resolution. You will partner with Customer Service to resolve technical dispute escalations, with Compliance to apply approved reporting requirements, and with Engineering when a fix is needed in production services or the consumer app. We are looking for an independent problem solver who can manage recurring reporting operations while improving the systems behind them.What You’ll Do:&amp;nbsp;
+
+Own recurring credit bureau furnishing operations, including data preparation,&amp;nbsp;validation, submissions, bureau feedback, exception resolution, and&amp;nbsp;reconciliation &amp;nbsp;
+Build, maintain, and debug SQL transformations, Python scripts, and data&amp;nbsp;pipelines that produce credit reporting data
+Trace discrepancies from account activity and source records through&amp;nbsp;transformation logic to furnished outputs; identify root causes and implement&amp;nbsp;lasting fixes &amp;nbsp;
+Investigate escalations from Customer Service, explain what happened to&amp;nbsp;account data and what should be reported under approved policies, and&amp;nbsp;provide evidence to support their dispute responses &amp;nbsp;
+Identify all accounts affected by reporting defects, implement corrections and &amp;nbsp;controlled reprocessing, and verify the resulting reporting outcomes &amp;nbsp;
+Develop automated tests, reconciliations, monitoring, and alerts to catch inaccurate, incomplete, duplicate, or unexpected reporting before submission &amp;nbsp;
+Partner with Engineering on defects in production services or the consumer&amp;nbsp;app, providing reproducible examples, affected-account analysis, and clear&amp;nbsp;requirements; validate fixes through the reporting pipeline &amp;nbsp;
+Work with Compliance to translate approved reporting requirements into&amp;nbsp;technical rules and escalate ambiguous reporting scenarios &amp;nbsp;
+Document reporting logic, data lineage, procedures, and incident resolutions so the process is repeatable and can be supported by others &amp;nbsp;
+
+What We Look For:&amp;nbsp;
+
+Degree in computer science, engineering, data science, or a related quantitative discipline
+3+ years of relevant experience in data engineering or software engineering, including hands-on ownership of production data pipelines and operational workflows
+Advanced SQL skills, including complex joins, account-level reconciliation, data profiling, and troubleshooting transformation logic
+Strong Python skills, including the ability to read unfamiliar code, debug existing scripts, and implement maintainable fixes
+Demonstrated ability to independently investigate ambiguous problems, prioritize recurring operations and incidents, and carry issues through to verified resolution&amp;nbsp;
+Experience with version control, code review, automated testing, monitoring, and safe deployment and reprocessing of data workflows
+Excellent problem-solving skills, with a track record of tracing data defects across systems and preventing recurrence
+Strong business judgment and communication skills; able to explain technical findings to Customer Service and Compliance and work effectively with Engineering&amp;nbsp;
+Fluent in English
+Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.
+
+Preferred Knowledge and Skills:
+
+
+Experience with credit reporting dispute workflows, e-OSCAR, Metro 2 format, and investigating escalations from customer support teams
+
+
+Experience with dbt, Redshift, PostgreSQL, AWS, and workflow scheduling or orchestration tools
+
+
+
+Experience in consumer lending, servicing, payments, financial services, banking, fintech, or BNPL
+
+
+The Tech You’ll Work With:
+
+Python
+Redshift, PostgreSQL
+Data build tool (dbt)&amp;nbsp;
+WS, G Suite, Mac
+Coding agents Claude, ChatGPT
+
+Interview Process:
+
+Application submitted (you are here)
+Wonderlic test (30-40 min)
+Interview with recruiters (30 min)
+Online coding assessment focused on SQL, Python, and debugging
+Verbal case study interview. Walk through a credit reporting discrepancy, trace the data and code, and explain how you would correct and prevent the issue.
+Verbal behavioral interview. Share examples of independently resolving data incidents, improving reliability, and partnering with Engineering and Customer Service.
+Offer
+
+About You:&amp;nbsp;
+
+You have relentlessly high standards - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.
+You’re not bound by convention - your success—and much of the fun—lies in developing new ways to do things
+You need action - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.
+You earn trust - you listen attentively, speak candidly, and treat others respectfully.
+You have backbone; disagree, then commit - you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.
+You deliver results - you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.
+
+What Makes Working at Sezzle Awesome?&amp;nbsp;
+At Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.
+#Li-remote #Full-time
+
+To apply: https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting</description><pubDate>Wed, 11 Nov 2026 17:01:13 +0000</pubDate></item><item><title>Sezzle: Senior Data Engineer, Credit Reporting</title><link>https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting</link><description>Headquarters: Turkey
     URL: https://sezzle.com
 
 
@@ -228,13 +377,7 @@ To apply: https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-develop
 
 OverviewWe are building evaluation benchmarks that test whether AI agents can complete real professional work from start to finish. We are hiring expert mechanical design and CAD automation engineers to turn real, paid CAD tasks from their own work into expert-level Terminal-Bench challenges. Each task includes the files and systems it runs on, a working solution and a check that proves the result is correct.***THIS IS A TASK BASED COMPENSATION MODEL. PLEASE CHECK THE APPLICATION QUESTIONS FOR MORE DETAILS.***Responsibilities• Design expert-level Terminal-Bench tasks by turning real, paid mechanical CAD work from your own experience into challenges an AI agent must solve end to end.• Define each task precisely, including the files, systems and environment it runs on, so an AI agent can attempt it without ambiguity or hidden assumptions.• Write a working reference solution using scripted CAD, such as FreeCAD or CadQuery Python, that rebuilds parametric parts correctly after parameters change.• Build automated checks and tests that prove the result is objectively correct, covering geometry, dimensions, tolerances and file outputs such as STEP or IGES.• Calibrate difficulty so each task takes an expert about 60-75 minutes to solve, and explain how a real-world mistake would be caught by the checks.• Iterate on tasks based on reviewer feedback, documenting the design intent, tools, data and rules used so others can reproduce and validate your work.Skills/Experience• 3+ years designing real mechanical parts that were manufactured or shipped, doing the hands-on work yourself (not only studying, selling, managing or teaching it)• Hands-on CAD work within the last 3 years, with the ability to name the systems, tools, data and rules you used• Builds or modifies designs through scripts (FreeCAD or CadQuery Python, OpenSCAD, Onshape FeatureScript), not only through GUI work• Reads engineering drawings, tolerances and GD&amp;amp;T, and can explain how a design mistake would be caught• Technical fluency with Python or another language and the command line, plus files such as CSV/JSON, APIs or databases• Availability to start around early November 2026 and take on tasks on a flexible, task-based scheduleNice-to-have• Parametric design-intent experience• Open-source hardware contributions or projects• Docker and Git experience• Experience writing automated tests• Experience with SolidWorks, Fusion or Onshape APIs and STEP/IGES workflowsProcess• Task-based vetting: you complete a vetting task instead of an interview• Paid per task, with each task taking about 60-75 minutes to solve• Flexible, task-based work cadence, with an expected start around early November 2026
 
-To apply: https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert</description><pubDate>Mon, 09 Nov 2026 13:57:42 +0000</pubDate></item><item><title>Terac: Offensive Cybersecurity Engineers: Build RL Environments for AI Evaluation</title><link>https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation</link><description>Headquarters: United States
-    URL: https://terac.com
-
-
-What We're ResearchingWe're hiring offensive cybersecurity experts for a long-term paid project focused on AI evaluation. Our goal is to build and harden reinforcement learning environments that test the limits of frontier AI models. This work directly contributes to understanding and mitigating advanced security risks in emerging technologies.How It WorksYou will work remotely on an hourly basis to design and implement complex cybersecurity benchmarks. Your tasks will involve creating robust reinforcement learning environments tailored for offensive security scenarios. You will continuously harden these environments to ensure they provide rigorous evaluations for AI systems. The project requires ongoing collaboration and iterative development to keep pace with new vulnerabilities.Who This Is ForWe welcome offensive cybersecurity engineers, penetration testers, and security researchers with strong technical backgrounds. Ideal candidates have hands-on experience building secure environments or developing security benchmarks. Familiarity with reinforcement learning or AI evaluation frameworks is highly valued but not strictly required.What You'll DoDesign and build offensive cybersecurity reinforcement learning environmentsHarden existing benchmarks to withstand advanced AI interactionsDevelop rigorous evaluation criteria for frontier AI modelsCollaborate on a long-term hourly basis to iterate on security scenariosWho Should ApplyProfessional experience in offensive cybersecurity or penetration testingStrong background in building or hardening technical environmentsComfortable working on long-term hourly remote projectsInterest in AI safety and model evaluationCompensation$150 per hour&amp;nbsp;Ready to participate?Start your paid interview now&amp;nbsp;About TeracTerac is building the world's largest pool of vetted human experts for AI. Researchers, AI labs, and product teams use Terac to recruit, screen, and pay study participants across industries, languages, and skill sets.&amp;nbsp;Learn more at terac.com or on YouTube at @jointerac.
-
-To apply: https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation</description><pubDate>Mon, 09 Nov 2026 09:06:52 +0000</pubDate></item><item><title>Exa: Support Engineer, PAYGO</title><link>https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo</link><description>Headquarters: 
+To apply: https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert</description><pubDate>Mon, 09 Nov 2026 13:57:42 +0000</pubDate></item><item><title>Exa: Support Engineer, PAYGO</title><link>https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo</link><description>Headquarters: 
     URL: https://exa.ai/
 
 
@@ -578,48 +721,7 @@ To apply: https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-
 
 Senior Software Engineer, eRx Enterprise and GadgetAbout DrFirstFor 25 years, DrFirst has empowered providers and patients to achieve better health through intelligent medication management. We improve healthcare workflows and help patients start and stay on therapy with end-to-end solutions that enhance prescription access, affordability, and adherence. Our solutions help 100 million patients a year and are used by more than 420,000 prescribers, 71,000 pharmacies, 270 EHRs and health information systems, and over 2,000 hospitals in the U.S. This is a great opportunity to be a part of a successful Healthcare IT company experiencing significant growth. Here you’ll get to work with some of the smartest and most interesting people around, solving unique and complex challenges in healthcare on a scale matched by few companies. If you get excited about stretching yourself in new ways, developing yourself to your fullest potential, and care about working with smart colleagues, we want to talk to you!Position OverviewDrFirst is hiring a Senior Software Engineer for the eRx Enterprise and Gadget team. Your first focus is Gadget, our pharmacy agent. Over time you will extend your work into Rcopia, our ePrescribing platform, on Electronic Prescribing of Controlled Substances (EPCS) and Prescription Drug Monitoring Program (PDMP) workflows.You will build cloud native, high performance services for an ePrescribing collaboration platform. The platform connects providers, patients, payers, pharmacies, and pharmaceutical companies in real time. You will design systems built for high load, with self healing, auto scaling, and full observability.You bring strong judgment about AI. You know when AI speeds up delivery and when AI produces weak code. You apply AI to raise code quality, performance, and design standards across the team, and you solve real problems for the pharmacies and prescribers who rely on our platform.What You Will Work OnBuild and improve Gadget, the DrFirst pharmacy agent, from design through production.Contribute to Rcopia EPCS and PDMP capabilities as the team roadmap expands.Design, develop, test, deploy, and maintain secure, scalable Java integration solutions.Build cloud native microservices on AWS with auto scaling, fault tolerance, high availability, and self healing.Develop and maintain integrations with major EHR platforms, including athenaOne, Epic, Oracle Health, Greenway, AdvancedMD, eMDs, and ModMed, using HL7, FHIR, web services, APIs, and Mirth Connect.Build and maintain event driven architectures with Apache Kafka for reliable, efficient service communication.Deliver high throughput and low latency across large, distributed platforms.Partner with DevOps on CI/CD pipelines that automate testing, deployment, and monitoring.Design AI powered automation frameworks for faster development cycles and automated regression testing.Decide where AI adds value in the codebase and where human design must lead. Set review standards for AI assisted code.Monitor, diagnose, and resolve performance issues with observability tools and logs.Follow and enforce secure coding practices. Take part in security audits and reviews.Lead code reviews, mentor junior developers, and contribute to architecture decisions.Track industry trends and improve system performance, resilience, and developer productivity.QualificationsRequiredBachelor's degree in Computer Science or a related discipline.5+ years of hands on Java development with deep knowledge of object oriented design and the Spring Framework, including Spring Boot and Spring Cloud.3+ years designing and building cloud native applications on AWS, including S3, Valkey, Lambda, RDS, and EKS or ECS.3+ years with distributed messaging systems such as Apache Kafka, with a solid grasp of event streaming.Proven record building and integrating large scale, high performance, distributed systems with fault tolerance, scalability, and low latency.AI first mindset, with daily hands on use of AI tools such as Claude and GitHub Copilot for coding, testing, debugging, and documentation.Clear judgment on when and where AI improves engineering outcomes, and a record of keeping AI generated code from lowering quality, performance, or design.Proficiency building and consuming RESTful APIs with JSON and XML.Strong experience with relational or NoSQL databases, including schema design, performance tuning, and query optimization.Hands on experience with CI/CD pipelines and tools such as GitLab CI and Jenkins.Solid knowledge of application and data security, including authentication, authorization, and data protection.Self motivated. You work well on your own in a fast paced, agile environment.Fast learner who adapts to new technologies, teams, and environments.Strong analytical and troubleshooting skills with a proactive, solution oriented approach.PreferredExperience building AI agents, LLM integrations, or agentic workflows in production.Experience with large scale, mission critical systems in finance, brokerage, trading, or credit card processing, especially systems requiring low latency, high throughput, and high availability.Experience with ePrescribing, EPCS, PDMP, NCPDP SCRIPT, or pharmacy systems.Familiarity with front end technologies (HTML, CSS, JavaScript).Physical RequirementsPrimarily desk work in a remote, U.S. based setting.Extended periods of computer use.#LI-GF1 #LI-RemoteBenefitsCompetitive compensation, with a base salary of $130,000 to $150,000 (Exact compensation may vary based on skills and experience)Eligible for a Discretionary Performance-based bonusMedical, dental, and vision insurance401K eligible after 3 months of employment, with 50% company match up to first 5% of salary contributed to the plan with a 3-year vesting scheduleHSA for eligible employees enrolled in the HDHP, with a generous company contribution up to $500 for individual coverage and $1000 for family coverage per year100% company paid short and long-term disability, AD&amp;amp;D, and group life insuranceAccrued annual paid time off (PTO) of 18 days for the first 3 years of service, increasing thereafter and 7 paid holiday daysEmployee Assistance ProgramContinuing Education funds up to $1500 annually for eligible programs after 1 year of serviceVoluntary benefits including FSA, Hospital indemnity, Accident and Critical Illness insurancesDrFirst is committed to being a Remote-First company, creating a dynamic and flexible workplace where everyone thrives, no matter where they log in from. Check out our approach to remote work: https://drfirst.com/company/about-us/careers/Our recruitment process at DrFirst is straightforward and secure. You will only be contacted by our recruitment team through an official @drfirst.com email address. We will never ask you for payment or sensitive personal information, such as your social security number or banking details, at any stage of the hiring process. Additionally, we will not request that you purchase equipment or accept e-checks or checks for deposit. If you encounter any communications claiming to be from DrFirst that seem suspicious, please contact our recruitment team directly at recruiter@drfirst.com to verify the message’s authenticity. Your security is important to us!Learn more about our benefits and professional development opportunities: https://drfirst.com/company/about-us/careers/the-perks/
 
-To apply: https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer</description><pubDate>Thu, 05 Nov 2026 13:22:33 +0000</pubDate></item><item><title>Secure Privacy: Senior Full-Stack Web Developer (.NET/C#/MongoDB/Angular/Redux) – AI-First, with GDPR Experience</title><link>https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience</link><description>Headquarters: Europe (DK)
-    URL: https://secureprivacy.ai
-
-
-Secure Privacy is expanding, and we’re looking for an experienced Senior Full-Stack Developer with expertise in .NET, C#, and MongoDB, along with GDPR experience, to join our team! You’ll work remotely with a diverse group of developers, helping us build cutting-edge data privacy solutions for global clients. This role focuses on creating and optimizing APIs and backend services. If you’re passionate about clean, maintainable code, we’d love to hear from you!
-What You’ll Do:
-
-Develop and maintain backend services with C# and .NET.
-Develop and maintain frontend logic with Angular and Redux.
-Use AI coding tools (Cursor, Claude Code, or similar) as a core part of your daily workflow, and help the team get more out of them.
-Work closely with designers to bring high-quality, scalable, and maintainable solutions to life.
-Engage in all stages of the development process: planning, coding, testing, and deployment.
-Advocate for best practices and contribute to improving our development standards.
-Collaborate in a remote environment, primarily during European business hours.
-
-What We’re Looking For:
-
-5+ years of backend development experience, particularly with C# and .NET Framework.
-Hands-on, daily experience with AI coding tools such as Cursor or Claude Code on real projects, including giving agents good context and critically reviewing AI-generated code.
-Expertise in MongoDB, including complex operations (aggregations, compound indexes, transactions).
-Experience with GDPR, CCPA, or other data privacy compliance standards.
-Experience in Angular development, including NgRx or other Redux frameworks, is desirable.
-Experience with payment platforms such as Stripe.
-Strong Git skills, including modern branching strategies and ways of working.
-Familiarity with profiling web apps for high availability and scalability.
-Ability to make informed decisions between server-side and client-side code.
-Excellent communication skills and the ability to collaborate with non-engineers.
-A proactive approach to problem-solving, with a high level of discipline and independence.
-Startup experience.
-
-Bonus Points If You Have:
-
-
-Experience building MCP servers.
-Open source contributions.
-StackOverflow or other community contributions.
-Mobile app or SDK experience.
-
-
-To apply, submit your CV and a short Loom video (max 2 minutes) introducing yourself and how you use AI to develop faster without compromising quality.
-
-To apply: https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience</description><pubDate>Thu, 05 Nov 2026 12:39:27 +0000</pubDate></item><item><title>Toptal: ML Inference Engineer – Terminal-Bench Task Designer</title><link>https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer</link><description>Headquarters: 
+To apply: https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer</description><pubDate>Thu, 05 Nov 2026 13:22:33 +0000</pubDate></item><item><title>Toptal: ML Inference Engineer – Terminal-Bench Task Designer</title><link>https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer</link><description>Headquarters: 
 
 
 OverviewWe are building a benchmark that tests how well AI agents handle real expert work in a terminal. We are hiring ML inference and serving experts to turn real, paid tasks from their jobs into expert-level Terminal-Bench challenges. Each task includes the environment, a working solution, and an automated check that proves the result is correct.***THIS IS A TASK BASED COMPENSATION MODEL. PLEASE CHECK THE APPLICATION QUESTIONS FOR MORE DETAILS.***Responsibilities• Design expert-level Terminal-Bench tasks that turn real, paid ML inference work from your own experience into challenges an AI agent must solve end to end.• Define the files, systems and environments each task runs on, such as model serving with streaming, so the challenge is realistic, reproducible and command-line solvable.• Write a working reference solution for every task and verify it runs end to end, sized for about 60 to 75 minutes of expert effort.• Build automated checks that objectively prove a result is correct, including cases where ML outputs go wrong silently, such as numerical drift or metric bugs.• Package tasks with Docker and Git so they are reproducible, and document the systems, tools, data and rules involved so reviewers can validate difficulty.• Iterate on tasks based on reviewer feedback and agent test runs, adjusting difficulty and fixing ambiguities so each task stays expert-level, fair and objectively gradable.Skills/Experience• 3+ years doing ML inference or serving work hands-on (not only studying, selling or managing it), or a PhD plus active research in the subfield• Did this work in the last 3 years and can name the systems, tools, data and rules used• Trained, served or evaluated models at real scale (multi-GPU or production serving), not only notebooks or API calls• Hands-on with PyTorch or JAX internals and serving stacks such as vLLM, SGLang or TensorRT-LLM• Can explain how ML results go wrong without errors (numerical drift, metric bugs) and how to catch them• Technical fluency in Python and the command line, and with files, CSV/JSON, APIs or databases• Availability to start by early November 2026 and complete tasks of about 60 to 75 minutes eachNice-to-have• AI lab or LLM infrastructure experience• Contributions to PyTorch, vLLM or SGLang• GPU profiling experience• Docker and Git proficiency• Experience writing automated testsProcess• Task vetting instead of an interview: complete a vetting task so the client can assess your task design• Paid per task; each task takes about 60 to 75 minutes• Work is delivered task by task, with reviewer feedback on submissions• Expected start in early November 2026
@@ -748,89 +850,4 @@ Custom Mechanical Solutions is an Equal Opportunity Employer
 Employment practices will not be influenced or affected by an applicant’s or employee’s race, color, religion, sex (including pregnancy), national origin, age, disability, genetic information, sexual orientation, gender identity or expression, veteran status or any other legally protected status. &amp;nbsp;Reasonable accommodations will be made for qualified individuals with disabilities unless doing so would result in an undue hardship.
 Salary ranges listed are dependent upon a candidate’s qualifications, experience, internal equity, and the budgeted amount for the specific role and location.
 
-To apply: https://weworkremotely.com/remote-jobs/custom-mechanical-solutions-quality-and-reliability-engineer</description><pubDate>Tue, 03 Nov 2026 17:00:16 +0000</pubDate></item><item><title>Yooli: FULL TIME: Software Engineer Position - React and Rest</title><link>https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1</link><description>Headquarters: Australia
-    URL: http://yooli.co
-
-
-Job description
-
-We are seeking a highly skilled Senior Software Engineer to join our team and contribute to the transformative tech evolution in healthcare.&amp;nbsp;
-This critical role involves developing, integrating, and optimising our backend and database systems.&amp;nbsp;
-You will work closely with our Chief Engineer and CTO to build and refine our software solutions, ensuring they remain at the cutting edge of innovation.
-
-&amp;nbsp;
-Your Role:
-
-Develop and maintain robust backend services using NestJS and Node.js, ensuring top-tier performance and security.
-Design and manage efficient REST API endpoints to optimise interactions with our SQL database.
-Collaborate with cross-functional teams to define, design, and deploy new features, focusing on backend logic and database performance.
-Ensure the scalability, security, and responsiveness of backend services.
-Uphold rigorous data protection standards and implement industry-leading security measures.
-Participate in code reviews to uphold high coding standards and foster continuous improvement within the development team.
-
-&amp;nbsp;
-What Youll Bring:
-Essential Skills &amp;amp; Experience:
-
-At least 7 years of experience with:
-React
-React Vite
-REST API development
-Strong knowledge and hands-on experience with SQL.
-Proficiency in Prisma for database management.
-A minimum of 5 years of experience in REST API development using the NestJS framework.
-Expertise in backend development, specifically with NestJS, Node.js, REST APIs, and PostgreSQL.
-Experience in developing single-page applications using ReactJS.
-Strong understanding of TypeScript and Object-Oriented Programming (OOP) principles.
-Solid grasp of commonly used data structures.
-Proven experience with cloud hosting services (preferably AWS) and integrating them into development workflows.
-Exceptional problem-solving skills and meticulous attention to detail.
-A proven ability to thrive in collaborative, remote work environments, showcasing excellent communication skills and a commitment to team success.
-A portfolio demonstrating relevant projects.
-
-&amp;nbsp;
-Nice-to-Haves:
-
-Experience with CI/CD pipelines and version control systems like Git.
-Familiarity with agile development methodologies and project management tools.
-Knowledge of Redux for state management.
-A degree in Computer Science or a related field.
-
-
-To apply: https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1</description><pubDate>Wed, 05 Aug 2026 05:52:46 +0000</pubDate></item><item><title>WelcomeHome Software: Senior Software Engineer</title><link>https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer</link><description>Headquarters: Atlanta, Georgia
-    URL: https://www.welcomehomesoftware.com/homecarecrm?utm_term=home%20care%20software&amp;amp;utm_campaign=Lead+Gen+-+Home+Care+-+Branded+%26+General&amp;amp;utm_source=adwords&amp;amp;utm_medium=ppc&amp;amp;hsa_acc=3279896849&amp;amp;hsa_cam=22158696391&amp;amp;hsa_grp=179100793812&amp;amp;hsa_ad=730236934988&amp;amp;hsa_s
-
-
-About WelcomeHome
-WelcomeHome is an Atlanta-based SaaS provider with the mission to build the best Customer Relationship Management (CRM) platform in the Senior Living and Home Care space. Since launch in 2019, we have sustained consistent and rapid growth, expanding from four to 100+ employees.
-To date, we’ve succeeded with a focused team that prioritizes client success over external / VC reporting and updates.
-WelcomeHome’s differentiation extends beyond providing the most technologically advanced, easy-to-use software in the space. Clients receive world class support, from the migration from their legacy CRM platform to ongoing day-to-day training and troubleshooting.
-&amp;nbsp;
-About the Role:
-WelcomeHome is looking for Senior Ruby on Rails Engineers excited about building user-friendly software solutions. This role is fully remote (based in the U.S.), will report to our VP of Engineering (based in Las Vegas), and play an integral role in product development and have the opportunity to impact several areas of the business.
-Tech Stack
-
-Backend: Ruby on Rails 8 / Ruby 3.3 (currently upgrading to Ruby 4)
-Frontend: Haml, Stimulus, minimal React (where it earns its place)
-Testing: Minitest + Capybara, TDD throughout
-Data/Async: PostgreSQL, Redis, Sidekiq
-Infrastructure: AWS (Aurora, S3, EC2) via Cloud66
-AI: Pi, Codex, and Claude Code used in the daily dev workflow
-
-&amp;nbsp;
-A great candidate might have:
-
-Deep experience with Ruby on Rails
-5+ years software engineering experience
-Passion for building high quality software focused on the user experience
-Ability to take ownership and work well with others
-Demonstrated ability to work independently to problem solve and offer solutions
-Experience using Claude Code (or comparable AI tools) as part of your daily development workflow
-Prior experience in a growth stage company or start-up
-
-&amp;nbsp;
-What You'll Get
-WelcomeHome values all of its employees and strives to provide a competitive compensation package. Benefits include health, vision and dental coverage, 401(k) matching, paid parental leave, and unlimited PTO.
-But, on top of that, you'll be surrounded by awesome people who care deeply about what they do and will do whatever it takes to help you succeed
-
-To apply: https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer</description><pubDate>Mon, 02 Nov 2026 15:51:54 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/custom-mechanical-solutions-quality-and-reliability-engineer</description><pubDate>Tue, 03 Nov 2026 17:00:16 +0000</pubDate></item></channel></rss>
