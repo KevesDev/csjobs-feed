@@ -1,5 +1,217 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Think Academy US: 1 on 1 Elementary Math Tutor (Remote in US)</title><link>https://weworkremotely.com/remote-jobs/think-academy-us-1-on-1-elementary-math-tutor-remote-in-us?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: 
+<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Sanctuary Computer: Head of Technology</title><link>https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: New York City
+    URL: https://sanctuary.computer
+
+
+We are hiring a Head of Technology for the garden3d creative collective, to lead engineering at Sanctuary Computer and garden3d in the era of agentic computer code.
+Original job posting link
+About garden3d
+We are worker owned creative collective, innovating on everything from brands and IRL communities to IoT devices and cross platform apps. We share profit, open source everything, spin out new businesses, and invest in exciting ideas through financial and/or in-kind contributions.
+Our client roster includes Google, Stripe, Figma, Hinge, Black Socialists in America, ACLU, Pratt, Parsons, Mozilla, The Nobel Prize, MIT, Gnosis, Etsy &amp;amp; Gagosian.
+We’re the software team behind innovative products like The Light Phone &amp;amp; Mill, and we operate a global, decentralized community space collective called Index Space.
+We think of our garden3d as collective for creative people, prioritizing a happy, talented, and diverse studio culture. We work on projects that bring value to our world, and we balance deep care for the work we do with a genuine curiosity about life outside of our jobs.
+Sanctuary Computer - Development
+At Sanctuary Computer we’re building a different type of technology shop – one that prioritizes close collaboration between the client and the craftsperson.
+Our projects range from design-forward websites, to robust web apps, to native mobile development.
+XXIX - Design
+When we started XXIX in 2013, we set out to create a different kind of design studio and we’ve thrived because we continually ask what a creative practice can be.
+We’re building a radically different kind of organization that values autonomy, growth, transparency, and shared responsibility.
+Index - Community
+Index is network of physical spaces all around the world, Index provides space for the exchange of knowledge and tools.
+We nurture trust within the creative community through generosity and abundance of ideas and care.
+garden3d TK — Media
+At garden3d, we’re in the early stages of building an experimental media company exploring emerging themes related to the evolving landscape of technology, design and culture.
+We aim to monetize this outlet, publish books, produce screenplays, and release music.
+Plus, our partner organizations
+LightphoneMillIngredientAI
+⛰️ The Head of Technology Role
+The garden3d Head of Technology has one mandate: everything we build works, holds up in production, and gets built the smartest way available to us. We are a house of brands - Sanctuary Computer (development), XXIX (design), Index Space (community), USB Club (digital community), and the garden3d umbrella itself - and a lot of what all of them ship runs on software we wrote. Working in close partnership with our founder &amp;amp; president Hugh Francis, this person sets the engineering standard, and builds the culture that holds it.
+You can be based anywhere. A lot of our people are in New York and there's some gravity here, but we already work across timezones and we would happily hire in Europe, Singapore, Chicago, or wherever you are. If you're the right person, we want to hear from you.
+This role works with studio leads, developers, designers, project managers and clients across every garden3d vertical.
+This person can move between a Rails migration, a Next.js app, a firmware release plan and an agent loop in the same week, and raise the bar on each of them.
+They span all of garden3d, but their home base is Sanctuary Computer, where roughly 70% of their time goes. Our development studio is where the engineering standard gets set, and where it either holds or slips: architecture, code review, estimation, and the hardest technical calls on our biggest projects. The other 30% goes to garden3d's broader technology story: how we ship product for USB Club, build with agents across the collective, which tools and platforms we bet on, and what we build for ourselves.
+They are also how we get better people. Our work is only as good as the engineers making it, so this person hunts for exceptional talent, sells them on us, and sets them up to do the best work of their careers. The ideal candidate looks at a worker-owned collective with four studios, an open P&amp;amp;L and clients like Google, Stripe, Brooklyn Museum and The Nobel Prize, and sees an engineering practice they can propel among the best in the world.
+Responsibilities &amp;amp; Mandates
+️ Systems that hold up
+We build web apps, native apps, data pipelines, content platforms and connected devices for clients who can't afford for them to fall over. This person has engineered complex systems for a long time, and it shows in the architecture they draw before a line is written. They own the technical blueprint on our most important projects, and they make the hard calls on the rest: what to build, what to buy, and what to leave out.
+All in on agentic development
+The way software gets built changed, and we intend to be ahead of it. This person is already deep in it: loop engineering, agents running against evals, agents that open their own PRs, and the guardrails that make all of that trustworthy. They make agentic development the default way Sanctuary Computer works, and they can tell the difference between a demo and a system a team can rely on.
+Practical engineering
+We strongly prefer convention over configuration, boring technology, and platforms that let a small team ship a lot. TypeScript is the default language, Rails and Phoenix handle what they're best at, and we'd rather deploy to a platform like Render or Heroku than run our own infrastructure. This person practices value engineering: the simplest thing that works, built well, at a cost the client is glad to pay.
+Code quality at Sanctuary Computer
+Sanctuary Computer is where our engineering standard lives, so this is where most of their energy goes. They set what good code review looks like, keep our senior developers sharp on architecture and quality, and make sure that bar holds without slowing the team down.
+Hiring and empowering the very best
+They are a magnet for exceptional engineers. They know where to find them, how to convince them, and how to give them enough room to do their best work while still holding them to the standard. People who work for this person should get visibly better, and should say so.
+Estimation, scoping and delivery
+They make sure our teams can reliably estimate and story point the work ahead, and that we deliver at a pace that meets the dates we promised and protects our margins. When an estimate is wrong, they find out why and fix the process.
+The technical voice in new business
+Our clients include Google, Stripe, Figma, Mozilla and The Nobel Prize. This person joins new business calls as the trusted technical consultant, scopes the work, writes the technical side of proposals, and can explain a hard tradeoff to a client's CTO and their CEO in the same meeting.
+Hardware sense
+We're the software team behind The Light Phone and Mill, so a good share of our work touches devices. This person doesn't need to be a firmware engineer, but they understand how hardware works, where it constrains the software, and how to plan a project that spans both.
+The garden3d technology story
+Across the collective, they decide which tools and platforms we bet on, how every studio uses agents, and which internal tools are worth turning into products. When someone at garden3d asks "how should we build this?", this person has the answer, or knows who does.
+Culture
+They model garden3d's values of partnership, curiosity, and accountability. The engineers they lead do the best work of their careers here, because the feedback is honest, the recognition is earned, and the craft rubs off
+&amp;nbsp;Special Projects
+In addition to day to day responsibilities, here’s an idea of some of the projects this role may spearhead or support in coming years →
+
+Making agentic development the default way Sanctuary Computer builds, with loops and evals the whole team trusts
+Setting the shared technical conventions every garden3d studio builds from
+Landing the kind of flagship engineering engagement that changes what people think we do
+Hiring the next generation of the engineering team, across every garden3d studio
+Turning the internal tools and agents we build for ourselves into products
+Partnering with the Head of Design so our own studio websites are as well engineered as they are designed
+
+Qualifications
+This is a great opportunity for someone looking to make a significant impact in a growing, dynamic company. Based on the responsibilities of this role, we think the right candidate has the following experience and skills:
+ Must have:
+
+12+ years building software, at least three of them leading engineers inside a studio, agency, startup or founder-led company
+Deep experience engineering complex systems, shipped and run in production: distributed services, data pipelines, multi-platform products
+A true technology generalist, comfortable across frontend, backend, data, infrastructure and native
+A strong preference for practical engineering: convention over configuration, boring technology, and platforms as a service over bespoke infrastructure
+All in on agentic development: loop engineering, evals, and agents doing real work in a real codebase
+Fluency across most of our stack: React, Next.js, Ruby on Rails, Elixir &amp;amp; Phoenix, Sanity, Postgres, Redis. You won't use all of it every week, but you should be able to review any of it
+Experience as the technical lead in winning work: scoping, estimating and pitching to clients
+A track record of hiring exceptional engineers, and of people who got measurably better working for them
+Hands-on. This person can still write the code, not only review it (and will get on the tools when the need arises)
+
+ Nice-to-have:
+
+A sense of how hardware works: firmware, embedded systems, IoT, and shipping software for physical products
+Experience in a client services environment (a consultancy, agency or studio)
+Experience in a Sales Engineer or Solutions Architect role
+Open source projects they've started or maintained
+Experience fostering close collaboration between design and engineering teams
+Experience inside a worker-owned, open-book, or otherwise unusual company
+A network in the engineering community: the meetups, the conferences, the people worth hiring
+Interests in design, art, music, food or fashion. We find these people have a well rounded sense of quality
+
+Who you are
+The person we’re looking for is happy, relaxed and easy to get along with and appreciates a commitment to a culture of transparency, non-dictatorial leadership styles, and alternative methodologies. They’re flexible on anything except conceits that will lower their usually outstanding work quality. They work “smart” by carefully managing their workflow and team.
+How we interview
+After you submit your application, a member of our team will reach out. Our interview process starts with an intro call to answer any questions you have about the role and to learn a bit more about your experience and interests.
+From there, we’ll follow up with a panel interview call where you get to meet a few members of our team, to openly discuss some of our challenges and ensure your skills and interests align with where we’re going as a business.
+For qualified candidates, the process wraps with a reference call, and an offer to follow.
+Compensation
+This is a permanent leadership role. If this individual exceeds expectations in their first four months, we'll shape the permanent role together, with scope and compensation that grow as the studios and their revenue do. After a period of proven success (12 - 24 months), they become eligible to join our worker ownership program.
+We start with a 4-month fraction trial contract, paid hourly between $110 - $175 p/hr pending seniority &amp;amp; experience. In the first few weeks of the trial, this individual will propose their own goals to define success in their trial, and present them to our leadership team for approval.
+At garden3d, we believe that those who shoulder the most responsibility and create the greatest impact should be paid accordingly. This role greatly favors autonomous, competent &amp;amp; ambitious operators.
+‍ How we work:
+We believe that there’s a better balance between the poles of freelancing &amp;amp; full time, and for that reason we work differently to most shops:
+
+Transparency &amp;amp; Ownership:&amp;nbsp;We release out Profit &amp;amp; Loss statements to the community each year, open source our best ideas, and talk business &amp;amp; money with everyone in the company. We’re proud to run our business with integrity, and for that reason we share everything with our team &amp;amp; community.
+150% Carbon Negative: Our studio offsets 150% of the carbon we use to do business each year, dated back to our founding in 2015. We turn down work that is not in-line with our morals, and we encourage our peers to do the same. We have been certified climate neutral since 2021.
+Strong Morals: Since our founding, we've turned down somewhere between $1mm - $2mm of work that didn't meet our moral standards. (Most of that was DTC brands that can't show a valid sustainability initiative).
+Async &amp;amp; Decentralized: We use tools optimized for calm, thoughtful communication, and opt for async whenever possible. We fight hard to maintain our focus time.
+Remote Friendly:&amp;nbsp;Our company is fluent in remote work, making our workplace more decentralized, and democratized in the process.
+Ideas &amp;amp; Products:&amp;nbsp;In our spare studio time, we work to build our own open source or internal products to diversify &amp;amp; bolster our income. We create amazing technology products for our clients, so why not for the studio?
+
+→ Read more on our Substack, over here.
+ How to apply
+We’re excited to hear from you! ❤
+Kindly submit a complete and thoughtful application, including relevant links that help verify your work experience and identity. Applications with missing or insufficient information will not move forward in the review process.
+Our team carefully reviews every complete submission, and we truly appreciate the time and effort you put into applying! :)
+
+To apply: https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Mon, 16 Nov 2026 15:09:29 +0000</pubDate></item><item><title>Movement Labs: Senior Data Engineers</title><link>https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
+    URL: https://jobs.workable.com/company/sx6tzFKwyUTPcquYzQkRFu/jobs-at-movement-labs
+
+
+Movement Labs is an incubator and consulting firm that uses technology, data, and experimentation to stop fascism and build progressive power. We help progressives win and defeat MAGA extremists through year-round work grounded in research and real-world testing. Our team partners with leading advocacy groups, grassroots organizers, and electoral campaigns to develop innovative tactics, win elections, and shift power for the long term.As the R&amp;amp;D powerhouse for the progressive movement, we’ve run over 100 randomized control trials (RCTs) on voter behavior and helped hundreds of organizations increase their impact. We work hard, and the environment evolves rapidly. We are adaptable, nimble, and shift quickly as needed to meet the moment. We are looking for candidates that thrive in this type of environment.We are looking for 2 roles, Senior and Mid-level Data Engineers to join the Tech department. You will be a part of an 8-person data engineering team, and will have a lot of ownership and ability to make an impact. You’ll work cross-functionally in a collaborative, startup-like environment.&amp;nbsp;What the work looks like for our data team:&amp;nbsp;Design and implement scalable data architecture for targeting and engagementServe as technical partner to program teamsExtend our foundational datasets to facilitate new outreach strategiesLoad-test our systems to prepare for elections&amp;nbsp;Maintain key datasets for polling images and precinct cross-matchingDevelop standardized experimental frameworks for testing campaign effectivenessBuild AI tooling that makes our own team faster — QC agents for data deliveries, the evals to trust them, and context systems that keep our repos self-documentingOur data team’s work mixes greenfield builds, pragmatic plumbing, incident response, and operational work. The relative mix shifts with the political calendar.This role is fully remote. This position has an initial term of six (6) months beginning on the employee's start date. ResponsibilitiesShape the pipelines and integrations feeding our RCT platform and our foundational voter datasets: the APIs, replication, federation layers, experiment randomization, and the failure modes that come with running data systems for hundreds of partner organizations on a non-negotiable political calendarExtend our data platform and orchestration layer, and optimize it for cost, runtime, and reliability so it holds up during the elections, with millions of outreach attemptsLead projects that span multiple systems and teams — scoping, designing, and driving them to real milestonesHold the bar on quality — test and validate your own work, review teammates' code, and mentor through that reviewDocument and communicate — make your systems understandable to teammates, stakeholders, and non-engineersRotate through on-call and rapid response, including evenings and weekends during high-stakes moments like election cycles
+Passionate about progressive politics and leveraging data, technology, organizing and research to build political power3-6+ years of experience (Senior or Mid-level) in designing, building, and operating production data pipelines and integrationsStrong proficiency in SQL and PythonExperience building production software across a modern data stack — cloud data warehouses (BigQuery or similar), a transformation framework like dbt, and an orchestrator like Dagster or AirflowA track record of leading technical work across multiple systems or teams, and scoping ambiguous problems end-to-endSound judgment about when to refactor, when to ship pragmatically, and how to leave systems better than you found themStrong written communication — you document what you build and can explain complex systems to non-engineersGenuine commitment to the mission of stopping fascism and building progressive power, and comfort operating on a political calendarNice to Have:Experience in the progressive, political, advocacy, or nonprofit sector — including awareness of c3/c4/PAC boundaries and the sensitivities of political and voter dataFamiliarity with election results, voter file data, and the tools campaigns use to organize, text, and contact votersExperience on Google Cloud Platform Experience in on-call rotations and mentoring less-experienced engineersWe’re looking for candidates with a wide range of skills and experience. If you’re excited about the job, even if you don’t match all the characteristics, we encourage you to apply. 
+Base salary of $90,000-$150,000Excellent health, dental, and vision benefits, 401(k) matching, and unlimited Paid Time Off Remote first culture with teammates all around the country.This position has an initial term of six (6) months beginning on the employee's start date. We love to keep top performers if possible.Applications may be reviewed earlier on a rolling basis so it benefits candidates to apply as soon as possible. The application process includes a phone screen, an exercise, and a full interview with the hiring manager. Due to the nature of our work, the process is moving quickly, and we hope candidates will start as soon as possible. Applicants must be legally eligible to work in the United States. We are not able to provide sponsorship at this time.Movement Labs is an equal opportunity employer with a commitment to economic and social justice. Women, people of color, LGBTQ people, people with disabilities, and members of other historically disenfranchised populations are strongly encouraged to apply. If you require accommodations as part of the hiring process, please contact careers@movementlabs.com.Applications are reviewed by our hiring team—not automated systems. Our hiring process may include AI-assisted analysis of candidate materials, however, hiring decisions are made by human reviewers.
+
+To apply: https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sun, 15 Nov 2026 17:00:43 +0000</pubDate></item><item><title>Life360: Senior Software Engineer, Verticals (AI Native)</title><link>https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Canada
+    URL: http://www.life360.com
+
+
+About Life360
+Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver reports, and crash detection with emergency dispatch. Life360 serves approximately 107.7 million monthly active users (MAU), as of September 30, 2026, across more than 180 countries.&amp;nbsp;&amp;nbsp;
+Life360 delivers peace of mind and enhances everyday family life with seamless coordination for all the moments that matter, big and small. By continuing to innovate and deliver for our customers, we have become a household name and the must-have mobile-based membership for families (and those friends who are basically family).
+Life360 has more than 500 (and growing!) remote-first employees. For more information, please visit life360.com.
+Life360 is a Remote First company, which means a remote work environment will be the primary experience for all employees. All positions, unless otherwise specified, can be performed remotely (within the US and Canada) regardless of any specified location above.&amp;nbsp;
+We are AI Native
+We are building an AI native company where AI is an integral part of how we build and operate. AI tool usage during interviews varies by role. You may be asked to demonstrate proficiency with AI tools, discuss how you leverage AI, or complete interview exercises without AI assistance. Your Recruiter will provide clear guidance as you move through the interview process.
+Undisclosed use of AI not previously discussed with or approved by your Recruiter may impact your candidacy.
+About The Team
+This role sits on the Verticals team within Life360 — the group building the next frontier of meaningful connection beyond the core family circle. This role's initial focus is Aging in Place: helping aging parents stay safely independent while giving the families around them real peace of mind. Over time, this role may flex to support other emerging verticals — Things (Tile, connected trackers) or Pets — as priorities shift, so we're looking for someone who wants to help define the pattern for new member segments, not just ship one feature set.
+We are a product-minded, AI-Native engineering team. That means AI isn't just a tool we use — it's how we work. We've redesigned our team workflows around AI, treating it as a first-class collaborator at every stage: ideation, coding, testing, review, and iteration. We ship faster and go deeper because of it, and we're looking for someone who wants to help define what that looks like at scale.
+About the Job
+Life360 is hiring an AI Native Senior Software Engineer — a senior engineer who doesn't just use AI tools, but thinks natively in them. You'll be central to how the Verticals team builds products.
+You'll design and build features that serve one of our most important and fastest-growing member segments: aging parents who want to stay safely connected with, and independent from, the families who care about them. As priorities change, you may also apply these same patterns to Things (connected trackers) or Pets.
+You will take full ownership of what you build from the first line of code through production, on-call, and the member impact it has. You obsess over the humans on the other end of the product, not just the ticket.
+Full-stack experience is required for this role — you should be comfortable moving between backend services and the mobile surfaces that expose them. Our stack spans Spring Boot microservices, Java, Kafka, and Kafka Streams on the backend, a modern cloud-native platform on AWS, and native iOS (Swift) and Android (Kotlin) apps on the client side.
+In your first year, success looks like having shipped end-to-end features serving the Aging in Place member segment and establishing at least one AI-native workflow the broader team adopts.
+For candidates based in the US, the salary range for this position is $103,500 to $192,000 USD. For candidates based out of Canada, the salary range for this position is 149,500 to 177,500 CAD. Note: Please be aware that the job title for positions in Canada will be "Developer" in lieu of "Engineer." We take into consideration an individual's background, job-related knowledge, skills, and experience in determining final salary. Base pay may also vary based on geographic location, with US work locations falling into one of three geographic tiers.
+Total compensation is inclusive of equity compensation in the form of Restricted Stock Units (RSUs), as well as a comprehensive benefits package, including medical, dental, vision, financial, and other benefits.&amp;nbsp;
+What You’ll Do
+
+Ship end-to-end across the stack — from backend services and APIs through to the iOS and Android surfaces members use, serving tens of millions of users — moving between layers as the feature demands.
+Work with AI (Claude Code) as a first-class collaborator — orchestrate agents to create specs, generate code, and perform reviews, moving faster without sacrificing quality.
+Define and codify AI-Native engineering practices for the Verticals team, establishing playbooks the broader org can adopt.
+Collaborate closely with product managers and designers to turn complex user problems into scalable engineering solutions.
+Contribute to architectural decisions, code reviews, and a culture of craft and continuous improvement.
+Participate in on-call rotation and incident response.
+Mentor team members and contribute to team processes and technical standards.
+Support performance, reliability, and accessibility across the features you own.
+Adapt patterns and services built for Aging in Place to future verticals (Things, Pets) as team scope expands.
+
+What We’re Looking For
+
+4+ years of experience building and operating high-quality, consumer-scale services.
+1+ years of hands-on experience prompting, evaluating, and building with LLMs.
+Full-stack proficiency spanning backend services (Java, Spring Boot, Kafka) and mobile client development (Swift for iOS and/or Kotlin for Android), with the versatility to work across the whole stack as needed.
+Hands-on experience with agentic workflows, prompt engineering, context window management, and MCP/function calling.
+A track record of using AI tooling to multiply your own output — not just as autocomplete, but as a development partner.
+A strong sense of ownership — you don't wait to be told what to fix, and you follow through past "it works on my machine" to "it works for the member, in production, at scale."
+Strong communication and collaboration skills — you work well with product, design, and platform engineers.
+Excitement for defining what it means to be AI-Native — you're not waiting for the playbook, you want to write it.
+Empathy for the humans behind the product — an aging parent trying to stay independent, or a family member trying to help from afar.
+Bachelor's Degree in a Technical field, or equivalent experience.
+
+Nice-to-Have
+
+Experience with IoT, telematics, or embedded/hardware-adjacent systems.
+Familiarity with Kafka, Kinesis, or other high-throughput streaming platforms.
+Background with observability tooling (Prometheus, Grafana, OpenTelemetry, DataDog).
+
+AI-Native Expectations
+We use AI coding tools as a professional standard on this team. Here's what that means in practice:
+
+Daily use: You use AI coding assistants (we support Claude Code, Cursor, and GitHub Copilot) for real, substantive tasks: analysis, coding, refactoring, testing, navigating codebases, and documentation. Not just research or autocomplete but as a development partner.
+Judgment and ownership: AI-generated code gets the same review you'd give any PR. You are accountable for everything you ship.
+Velocity: We expect senior engineers who use AI well to operate with meaningful leverage — doing more with the same time, taking on problems that would otherwise require a larger team.
+Team leadership: You share what works. You automate prompting strategies that others can build on and help teammates earlier in their AI workflow adoption get up to speed.
+Continuous learning: The tooling is changing fast. You stay current and bring recommendations to the team when something would meaningfully improve how we work.
+
+Our Benefits
+
+Medical, dental, vision, life and disability insurance plans (100% paid for US employees). We offer life and disability as well as supplemental plans for medical and dental for Canadian employees.
+401(k) plan with company matching program in the US and RRSP with DPSP plan for Canadian employees.
+Paid parental leave.
+Mental Wellness Program &amp;amp; Employee Assistance Program (EAP) for mental well-being.
+Generous time off: flexible PTO, companywide holidays throughout the year plus summer and winter shutdowns.
+Learning &amp;amp; Development programs.
+Equipment, tools, and reimbursement support for a productive remote environment.
+Free Life360 Platinum Membership and Tile trackers.
+
+AI Usage: We use AI to help make our hiring process efficient. That said, every hiring decision is made by real Life360 hiring teams
+Life360 Values
+Our company’s mission-driven culture is guided by our shared values to create a trusted work environment where you can bring your authentic self to work and make a positive difference&amp;nbsp;
+
+Be a Good Person - We have a team of high integrity people you can trust.&amp;nbsp;
+Be Direct With Respect - We communicate directly, even when it’s hard.
+Members Before Metrics - We focus on building an exceptional experience for families.&amp;nbsp;
+High Intensity, High Impact - We do whatever it takes to get the job done.&amp;nbsp;
+
+Our Commitment to Belonging
+Life360 is an equal opportunity employer. We don’t discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, disability status, or any other legally protected status. We believe diverse perspectives make us better, and we’re building a workplace that reflects the communities we serve. Don’t meet every qualification? Apply anyway.
+&amp;nbsp;
+#LI-Remote
+____________________________________________________________________________
+&amp;nbsp;
+
+To apply: https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sat, 14 Nov 2026 17:00:42 +0000</pubDate></item><item><title>Think Academy US: 1 on 1 Elementary Math Tutor (Remote in US)</title><link>https://weworkremotely.com/remote-jobs/think-academy-us-1-on-1-elementary-math-tutor-remote-in-us?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: 
     URL: http://www.thethinkacademy.com
 
 
@@ -728,62 +940,4 @@ To apply: https://weworkremotely.com/remote-jobs/golden-1-credit-union-web-appli
 
 We are looking for an experienced Senior Web Application Security Engineer to join and support the client's security team. The specialist will work closely with the broader security team, covering key areas of web application protection and security operations.ResponsibilitiesConfigure, tune and maintain Web Application Firewall (WAF) rules and policies using AkamaiParticipate in security incident handling, investigation and resolution related to web application threatsConduct reviews of WAF configurations, security policies and web application security postureIdentify and analyze attack patterns, anomalies and vulnerabilities targeting web applicationsProvide day-to-day support to the security team, sharing expertise and best practices in web app securitySupport integration of security processes across the broader team environmentRequirements5+ years of hands-on experience with Akamai (WAF, Kona Site Defender or similar Akamai security products)Knowledge of web application security concepts such as OWASP Top 10, DDoS mitigation and bot managementExperience with WAF rule tuning, false positive management and security incident responseCapability to work independently and integrate quickly into an existing teamProficiency in English communication skillsNice to haveExperience with other WAF/CDN platforms such as Cloudflare, F5 and ImpervaFamiliarity with API securitySecurity certifications (CISSP, CEH, GWAPT etc.)
 
-To apply: https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Thu, 05 Nov 2026 21:24:38 +0000</pubDate></item><item><title>Vertican: Senior Applied AI Engineer, Document Intelligence</title><link>https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link><description>Headquarters: New Jersey, USA
-    URL: https://vertican.com
-
-
-About the role
-For 40 years Vertican has buildt software that runs law firms. One year ago we created a new modern AI platform for document automation (processing/extraction/redacting) which our customers have been adopting faster than any product we've ever had. Our suite of AI-enabled products save customers thousands of hours each week by processing high volumes of documents with precision and speed.The AI team is growing and we'd like you to join.
-We are hiring an engineer to own the document processing pipelines end to end: design, benchmarking, experimenting with new architectures and tools, threshold required for deploying a new pipeline, etc.
-We believe it's important to build our own tooling to help us run, improve, and measure our applications. Therefore, the ideal candidate thinks outside the box on how to not just build the product/pipeline, but also the tooling needed around it.
-You will be the first dedicated ML hire on the product taking over from the engineering manager who build the current solution and will work directly with the founding engineering team.
-This is a senior, hands-on individual-contributor role, but we are small team and you'll be involved in design, planning, roadmapping, and architectural decisions.
-What you will do
-Design the pipelines. Own the architecture of the extraction-to-posting pipelines: page classification, field extraction, candidate retrieval, claim matching, confidence gating and the hand-off to human review, etc. Decide where rules end and models begin, and what each stage must guarantee to the next, what the separation of concerns are, etc.
-We have different pipelines for different document types and expect that at any given point in time we may have new ones emerge and may consolidate others.
-Evaluate new systems before we adopt them. Run structured trials of candidate components and recommend what to keep. Examples include probabilistic record linkage (Splink), Azure AI Content Understanding and Document Intelligence, Azure OpenAI and Foundry-hosted models, and LLM agents with tools. Similarly, test new models with the existing pipeline as they are relased from the frontier labs.
-Build the evaluation process. You'll own the process of evaluating false positives, false negatives, errors of ommission, etc, that we ultimately use to determine if we should upgrade the pipeline.&amp;nbsp;
-Ship and operate. Take components from trial to production in our python workers on the cloud, instrument them, watch cost and quota, and diagnose the cases reviewers send back.
-Set direction. Work with leadereship on the planing for accuracy, cost improvement, and overall product improvements.
-What we are looking for
-Required
-
-6+ years building ML or data-intensive systems, at least 3 of them owning a production pipeline whose output people acted on.
-Solid backend engineering understanding and ideally cloud architecture understanding.
-Ideally hands-on experience with document understanding: OCR or layout models, field extraction from scanned PDFs, or intelligent document processing products.
-Experience with entity resolution or record linkage at scale (Splink, Dedupe, Zingg, or your own blocking-and-scoring system) against databases of hundreds of thousands of rows.
-You have designed an evaluation from scratch: built a labeled ground-truth set, chosen the metrics, and defended a threshold to a non-technical stakeholder.
-Production experience with LLM APIs, including structured output, tool calling and cost or rate-limit management; you can say when an LLM is the wrong tool.
-Strong Python and SQL. Comfortable reading Postgres query plans and writing the raw query when the ORM gets in the way.
-Engineering/Scientist mindset: you are scientific about testing the pipeline and how results are interpeted/presented.
-
-Nice to have
-
-Azure AI services (Content Understanding, Document Intelligence, Azure OpenAI, Foundry) or the AWS and GCP equivalents.
-Financial document processing: checks, remittance advices, lockbox files, payment matching, or accounts receivable automation.
-Exposure to collections, legal operations or other regulated workflows handling PII.
-Probabilistic matching theory (Fellegi-Sunter) or active-learning labeling workflows.
-Experience building human-review tooling or feedback loops that feed back into training and evaluation data.
-
-How we work and what we offer
-Small team, direct access to large datasets, weekly planning, daily standup, everyone remote in US timezones.
-What we offer:
-
-A small team of tight-knit, like-minded people passionate about high quality software
-Competitive compensation, commensurate with a senior individual-contributor role.
-Monthly payments in USD
-
-Vertican is an equal opportunity employer. We hire on merit and do not discriminate on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability or veteran status.
-
-To apply: https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs</description><pubDate>Thu, 05 Nov 2026 17:12:27 +0000</pubDate></item><item><title>Toptal: Cryptography Specialist for AI lab</title><link>https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-for-ai-lab?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: 
-
-
-OverviewA fast-growing AI evaluation company is building expert-level benchmarks that test how well AI agents handle real professional work in the terminal. We are hiring cryptography experts to turn real, paid tasks from their own work into end-to-end challenges for AI agents, each with a working solution and a check that proves the result is correct.***THIS IS A TASK BASED COMPENSATION MODEL. PLEASE CHECK THE APPLICATION QUESTIONS FOR MORE DETAILS.***Responsibilities• Design expert-level Terminal-Bench cryptography tasks by turning real, paid work from your own experience into challenges that an AI agent must solve end to end.• Define the task environment, including files, systems, ciphertexts and data, so the challenge is realistic, self-contained and reproducible in a Linux command-line setup.• Write a working reference solution in Python or SageMath that proves the task is solvable, for example by recovering a key or decrypting a secret.• Build automated checks and tests that objectively verify the final result is correct, and explain how a mistake or a partial answer would be detected.• Calibrate task difficulty so a typical expert needs about 60-75 minutes to solve it, keeping it hard for AI agents while still fair and unambiguous.• Package each task with Docker and Git where applicable, document instructions clearly, and revise based on reviewer feedback until it meets the required quality bar.Skills/Experience• 3+ years of hands-on cryptanalysis or applied cryptography; GRC, audit-only, policy, sales or management roles do not count, nor does coursework only• Did the work in the last 3 years and can name the systems, tools, data and rules used• Uses the low-level tools of the subfield, such as SageMath and Python, and works comfortably on the Linux command line• Can show how a finding is proven, such as a decrypted secret or a recovered key, and explain how a mistake would be caught• Technical fluency with files, CSV/JSON, APIs or databases• Available to start around November 2026Nice-to-have• Published write-ups or research on cryptanalysis• Strong CTF results, especially in crypto categories• CVEs discovered in cryptographic implementations• Experience with Docker, Git and writing automated tests• Proficiency in C for low-level cryptographic workProcess• Task vetting: complete a vetting task instead of a live interview• Work is paid per task, with each task taking roughly 60-75 minutes• Expected start around early November 2026
-
-To apply: https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-for-ai-lab?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Thu, 05 Nov 2026 17:09:07 +0000</pubDate></item><item><title>DRFIRST COM INC: Senior Software Engineer</title><link>https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
-    URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fc2a6c7e-ef54-4ed9-8c04-d5aca23f99e3
-
-
-Senior Software Engineer, eRx Enterprise and GadgetAbout DrFirstFor 25 years, DrFirst has empowered providers and patients to achieve better health through intelligent medication management. We improve healthcare workflows and help patients start and stay on therapy with end-to-end solutions that enhance prescription access, affordability, and adherence. Our solutions help 100 million patients a year and are used by more than 420,000 prescribers, 71,000 pharmacies, 270 EHRs and health information systems, and over 2,000 hospitals in the U.S. This is a great opportunity to be a part of a successful Healthcare IT company experiencing significant growth. Here you’ll get to work with some of the smartest and most interesting people around, solving unique and complex challenges in healthcare on a scale matched by few companies. If you get excited about stretching yourself in new ways, developing yourself to your fullest potential, and care about working with smart colleagues, we want to talk to you!Position OverviewDrFirst is hiring a Senior Software Engineer for the eRx Enterprise and Gadget team. Your first focus is Gadget, our pharmacy agent. Over time you will extend your work into Rcopia, our ePrescribing platform, on Electronic Prescribing of Controlled Substances (EPCS) and Prescription Drug Monitoring Program (PDMP) workflows.You will build cloud native, high performance services for an ePrescribing collaboration platform. The platform connects providers, patients, payers, pharmacies, and pharmaceutical companies in real time. You will design systems built for high load, with self healing, auto scaling, and full observability.You bring strong judgment about AI. You know when AI speeds up delivery and when AI produces weak code. You apply AI to raise code quality, performance, and design standards across the team, and you solve real problems for the pharmacies and prescribers who rely on our platform.What You Will Work OnBuild and improve Gadget, the DrFirst pharmacy agent, from design through production.Contribute to Rcopia EPCS and PDMP capabilities as the team roadmap expands.Design, develop, test, deploy, and maintain secure, scalable Java integration solutions.Build cloud native microservices on AWS with auto scaling, fault tolerance, high availability, and self healing.Develop and maintain integrations with major EHR platforms, including athenaOne, Epic, Oracle Health, Greenway, AdvancedMD, eMDs, and ModMed, using HL7, FHIR, web services, APIs, and Mirth Connect.Build and maintain event driven architectures with Apache Kafka for reliable, efficient service communication.Deliver high throughput and low latency across large, distributed platforms.Partner with DevOps on CI/CD pipelines that automate testing, deployment, and monitoring.Design AI powered automation frameworks for faster development cycles and automated regression testing.Decide where AI adds value in the codebase and where human design must lead. Set review standards for AI assisted code.Monitor, diagnose, and resolve performance issues with observability tools and logs.Follow and enforce secure coding practices. Take part in security audits and reviews.Lead code reviews, mentor junior developers, and contribute to architecture decisions.Track industry trends and improve system performance, resilience, and developer productivity.QualificationsRequiredBachelor's degree in Computer Science or a related discipline.5+ years of hands on Java development with deep knowledge of object oriented design and the Spring Framework, including Spring Boot and Spring Cloud.3+ years designing and building cloud native applications on AWS, including S3, Valkey, Lambda, RDS, and EKS or ECS.3+ years with distributed messaging systems such as Apache Kafka, with a solid grasp of event streaming.Proven record building and integrating large scale, high performance, distributed systems with fault tolerance, scalability, and low latency.AI first mindset, with daily hands on use of AI tools such as Claude and GitHub Copilot for coding, testing, debugging, and documentation.Clear judgment on when and where AI improves engineering outcomes, and a record of keeping AI generated code from lowering quality, performance, or design.Proficiency building and consuming RESTful APIs with JSON and XML.Strong experience with relational or NoSQL databases, including schema design, performance tuning, and query optimization.Hands on experience with CI/CD pipelines and tools such as GitLab CI and Jenkins.Solid knowledge of application and data security, including authentication, authorization, and data protection.Self motivated. You work well on your own in a fast paced, agile environment.Fast learner who adapts to new technologies, teams, and environments.Strong analytical and troubleshooting skills with a proactive, solution oriented approach.PreferredExperience building AI agents, LLM integrations, or agentic workflows in production.Experience with large scale, mission critical systems in finance, brokerage, trading, or credit card processing, especially systems requiring low latency, high throughput, and high availability.Experience with ePrescribing, EPCS, PDMP, NCPDP SCRIPT, or pharmacy systems.Familiarity with front end technologies (HTML, CSS, JavaScript).Physical RequirementsPrimarily desk work in a remote, U.S. based setting.Extended periods of computer use.#LI-GF1 #LI-RemoteBenefitsCompetitive compensation, with a base salary of $130,000 to $150,000 (Exact compensation may vary based on skills and experience)Eligible for a Discretionary Performance-based bonusMedical, dental, and vision insurance401K eligible after 3 months of employment, with 50% company match up to first 5% of salary contributed to the plan with a 3-year vesting scheduleHSA for eligible employees enrolled in the HDHP, with a generous company contribution up to $500 for individual coverage and $1000 for family coverage per year100% company paid short and long-term disability, AD&amp;amp;D, and group life insuranceAccrued annual paid time off (PTO) of 18 days for the first 3 years of service, increasing thereafter and 7 paid holiday daysEmployee Assistance ProgramContinuing Education funds up to $1500 annually for eligible programs after 1 year of serviceVoluntary benefits including FSA, Hospital indemnity, Accident and Critical Illness insurancesDrFirst is committed to being a Remote-First company, creating a dynamic and flexible workplace where everyone thrives, no matter where they log in from. Check out our approach to remote work: https://drfirst.com/company/about-us/careers/Our recruitment process at DrFirst is straightforward and secure. You will only be contacted by our recruitment team through an official @drfirst.com email address. We will never ask you for payment or sensitive personal information, such as your social security number or banking details, at any stage of the hiring process. Additionally, we will not request that you purchase equipment or accept e-checks or checks for deposit. If you encounter any communications claiming to be from DrFirst that seem suspicious, please contact our recruitment team directly at recruiter@drfirst.com to verify the message’s authenticity. Your security is important to us!Learn more about our benefits and professional development opportunities: https://drfirst.com/company/about-us/careers/the-perks/
-
-To apply: https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Thu, 05 Nov 2026 13:22:33 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Thu, 05 Nov 2026 21:24:38 +0000</pubDate></item></channel></rss>
