@@ -1,5 +1,80 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Careerflow.ai: Code Reviewer - C++/C# (LATAM)</title><link>https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
+<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Elvoro: AI Creative Engineer (Social Media)</title><link>https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link><description>Headquarters: Elvoro
+    URL: https://elvoro.com/
+
+
+Python AI Creative Engineer (Social Media) – Elvoro Ltd
+&amp;nbsp;
+Engagement: Project-based contract with planned expansion to Full-timeLocation: Remote, WorldwideCompensation: To be agreed
+&amp;nbsp;
+About &amp;amp; Mission
+Elvoro is a founder-led AI social media marketing and advertising company. We are on an important mission to deliver the world’s best AI-native marketing solutions to our clients for remarkable business growth (without AI slop). The AI revolution has changed what’s possible and our proprietary system, built around 100+ API’s, makes it work. We are now looking for an expert engineer with exceptional creative taste to lead this system.
+&amp;nbsp;
+Responsibilities
+
+
+Lead the codebase and creative output of Elvoro’s proprietary social media engine
+
+
+Turn client briefs into large-scale short-form videos, carousels, static posts and ads
+
+
+Use your exceptional creative taste, knowledge on what type of content goes viral and converts well on social media, and large amounts of performance data to continuously, independently refine and improve the codebase to produce better content output.
+
+
+Schedule-post our high-quality content across numerous accounts using social media APIs
+
+
+Capture performance data via official APIs and use your creative taste and content conversion knowledge to refine content quality and test new creatives
+
+
+Maintain and extend the production codebase. Integrate numerous media and publishing APIs, test changes and monitor failures and cost per approved post
+
+
+Fix weak creative hooks, ai slop and pacing and product inaccuracies. Turn successful results into reusable yet unique systems
+
+
+Refine, manage and improve our code pipelines that produce thousands of different social media posts using unique processes
+
+
+&amp;nbsp;
+Tech Stack Qualifications
+Professional software engineering experience building and maintaining large production codebases.
+
+
+Advanced Python
+
+
+REST API integrations OAuth 2.0 (eg: Anthropic, Runway, SpaceXSI, Instagram, ...)
+
+
+Video, audio and image processing (FFmpeg, MoviePy, Pillow, ...)
+
+
+Google Cloud Storage (GCS)
+
+
+Git, GitHub, GitHub Actions
+
+
+Preferred: SQL, HTML/CSS, JavaScript (React)
+
+
+&amp;nbsp;
+AI-Native Workflow Qualifications
+
+
+Strong prompt engineering skills. Proactively using AI for efficiency, speed, and quality. Agents such as: Claude Code, Cursor/xAI, Codex, etc.
+
+
+Judgment to manually review AI output and full accountability for all AI-generated code.
+
+
+&amp;nbsp;
+Benefits
+You get to lead Elvoro’s proprietary AI marketing engine and shape its technical and creative direction alongside the founder. An engineer previously working with Elvoro's founder has now gained a high-level job at Meta. Build a track record leading both engineering and creative production. You’ll lead campaigns for many established consumer brands and learn firsthand which creative decisions build brand awareness with hundreds of millions of views across social media and what turns attention into conversions such as sales and signups. The advantages of an ambitious, early stage startup: Work remotely from anywhere, at any time, on your own terms. Join a straightforward, no-nonsense environment focused on efficiency and results. Impact the world of marketing, get things done with the founder as your only approval point and see your ideas positively impact client campaigns. The codebase you are leading in this job has been built by engineers from TikTok and Stanford.
+
+To apply: https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs</description><pubDate>Wed, 18 Nov 2026 00:12:31 +0000</pubDate></item><item><title>Careerflow.ai: Code Reviewer - C++/C# (LATAM)</title><link>https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
     URL: https://www.careerflow.ai
 
 
@@ -842,20 +917,4 @@ Equal Employment Opportunity:
 OneImaging is proud to be an Equal Employment Opportunity employer and values diversity in the workplace. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views, or other applicable legally protected characteristics.
 OneImaging is committed to providing accommodations for qualified individuals with disabilities in our recruiting process. If you need assistance or an accommodation due to a disability, you may contact us at talent@oneimaging.com.&amp;nbsp;
 
-To apply: https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sat, 07 Nov 2026 17:01:12 +0000</pubDate></item><item><title>OpenTrain AI: Full-Stack Engineer</title><link>https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
-    URL: https://opentrain.ai/
-
-
-Full-Stack Engineer, Part-Time AI Code Evaluation - Remote (United States)
-• $50–$100 per hour equivalent, paid per accepted task• 100% remote• Part-time• Under 20 hours a week, you choose when
-Work on AI code evaluation on your own schedule, using your full-stack engineering judgment to create, review and validate software tasks.
-AI systems improve through examples reviewed by engineers. In this role, full-stack professionals design realistic tasks, assess generated code, write reference solutions, and explain technical gaps. The work is part-time remote contract work for under 20 hours per week.
-What you'll do• Create and solve realistic full-stack tasks involving user-facing features and APIs• Trace requests and data across browsers and back-end services to judge whether an AI implementation works correctly• Write professional reference solutions and validate code across front-end and back-end systems• Review AI-generated code for security, performance and maintainability, and explain where it needs improvement
-Why this is worth your time• Earn $50–$100 per hour equivalent for accepted tasks that meet project specifications while applying your full-stack engineering judgment.• Review AI-generated code for security, performance and maintainability across front-end and back-end systems.• Use your full-stack experience to assess AI-generated solutions across unfamiliar codebases and complete software systems.• Fully remote and flexible, no fixed shifts, no commute
-Who this is for• Strong professional experience building production full-stack applications across multiple programming languages• Strong full-stack systems knowledge covering browser applications, APIs, application state, databases, service integration, architecture and debugging• Professional fluency in English; experience contributing to complete software-system architecture, working in unfamiliar codebases, and solving difficult debugging problems• No AI experience needed. Experience reviewing AI-generated code for security, performance and maintainability is helpful.
-Pay and details• $50–$100 per hour equivalent; pay is per accepted task, as an independent contractor• Part-time, under 20 hours a week, you choose when; fully remote, United States
-How to apply1. Apply on OpenTrain (about two minutes): https://app.opentrain.ai/api/out/cmu3vn4y500000bgm9fcp5md7?ch=weworkremotely&amp;amp;sub=weworkremotely-cmu3vn4y5-us-2026-102. Complete a short application on the hiring platform.3. If shortlisted, take a conversational AI interview with technical questions and a coding challenge, whenever it suits you.
-Ready to apply your full-stack engineering judgment to AI code evaluation? Apply today.
-About OpenTrain AIOpenTrain AI connects experienced professionals with paid, part-time AI training work: shaping and improving the AI systems that companies are building right now.
-
-To apply: https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 06 Nov 2026 20:13:18 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sat, 07 Nov 2026 17:01:12 +0000</pubDate></item></channel></rss>
