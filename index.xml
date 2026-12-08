@@ -1,5 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Elvoro: AI Creative Engineer (Social Media)</title><link>https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link><description>Headquarters: Elvoro
+<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Lightbox Animation: Render Wrangler</title><link>https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Córdoba, Andalusia, Spain
+    URL: https://lbox.es
+
+
+Your mission
+Knock, knock...Any Lightboxer in the room?If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go!We are looking for a talented ​Render&amp;nbsp;​Wrangler&amp;nbsp;with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!!​You will be responsible for monitoring and optimizing the rendering processes on the farm, ensuring that it is working at full capacity.First of all, you're probably interested in knowing that...we offer 100% remote work!
+WE NEED YOU TO BE ABLE TO DO:
+Drive the design and implementation of a comprehensive farm prediction and management system that seamlessly integrates with production databases, pipeline tools and farm management software.When artists submit completed data for rendering, prioritize work and allocate machines.Monitor the computers to make sure there are no technical or computer problems, to ensure that input and output of data across various file systems flows smoothly and successfully output.Big sense of organization, including managing materials, data movement to allocate disk space in an efficient way, naming files, allocating to servers.Manage jobs following production’s needs.Report any issue or error and make recommendations to the artist.Communicate with various artists across different departments.Strong troubleshooting skills.Ability to work autonomously and independently in a fully remote environment, with that comes the supreme individual responsibility to prioritize and manage multiple tasks and maintain your own initiative.Excellent communication skills.Great team player, create a collaborative and welcoming environment.Proven ability to meet deadlines, prioritize workload and within budgets, adhere to the production schedule and deliver completed assignments on time.Align with the style, sensibility of the project and the Director vision.WE WILL MAKE THE PERFECT MATCH IF YOU HAVE:Experience in rendering from either animation TV series or feature animation movie is a plus.Deep knowledge of Maya and Arnold.Knowledge of Nuke and Houdini is a plus.Ability to take feedback constructively and implement it effectively, to reach the quality desired.Anticipation and quick reaction for problem solving.Demonstrate great autonomy and proactivity in your work.Great attention to detail.Outstanding interpersonal and collaborative skills.Do you think we fit? Well, keep reading.
+WHAT WILL YOU FIND AT LIGHTBOX?
+We have a GREAT TEAM, taking animation to another level!Our pillars are:Strong passion: We are proactive with a positive working attitude, we continue to create successful films that conquer children and adults, so we need the motivation and energy of the best creative minds.Behind the scenes: Lightbox has an exciting mission: to bring incredible stories to life! We are happy and proud with giving the best possible value to the projects and continue achieving success.Be a Lightboxer: We need good teammates who are generally cool people and natural collaborators. Where everyone truly helps each other to grow. We love team and fun plans to disconnect and have a good time.​DURING THE TRIP WE CAN OFFER YOU:We are big fan of ensuring a "people first" company culture, with a good work-life balance for our employees.100 % remote work.Nice working schedule from 8h to 16h, Monday to Friday, with some flexibility.22 days working days annual holidays.Lightbox is proud to be an equal opportunity employer and is committed to building and promoting a diverse, equitable and inclusive workforce.Do you want to join us and help us continue creating magic cinematographic?
+About us
+If you are reading this it is because we have catched your attention!!!Yes, we are Lightbox Animation Studios; an animation studio focused on creating high-quality feature films, responsible for the successful Tadeo Jones saga.OUR MISSION:Bring incredible stories to life.Continue achieving success.PASSION:Obsessed with giving our best.We carry creativity in our DNA.TEAM SPIRIT:We are a great work team, which together achieve our objectives.You already know what we do and that we can offer you an incredible opportunity…Our team continues to grow and we are looking for the best creative minds....ANY LIGHTBOXER IN THE ROOM?We have great projects in our hands, one of them TAD 4 and we want you to be part of our next successes.What are we looking for?TO YOU! You are not afraid of challenges, you have strong motivation and energy, you like to contribute ideas and not simply execute, and you have creativity in your DNA.If you feel like you have the soul of a Lightboxer, we want to meet you!
+
+To apply: https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 18 Nov 2026 11:30:53 +0000</pubDate></item><item><title>Elvoro: AI Creative Engineer (Social Media)</title><link>https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link><description>Headquarters: Elvoro
     URL: https://elvoro.com/
 
 
@@ -754,167 +767,4 @@ To apply: https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert?utm
 
 About ExaWe raised a $250M Series C to build the search engine for AIs. Led by a16z, with existing investors Benchmark, Lightspeed, and YC doubling down, the round brings Exa's valuation to $2.2 billion.Exa is building a search engine for the AI era. Our Search API currently powers Agents, Fortune 500s, and AI labs as we transform an industry that hasn't been disrupted since the 90s. We're a largely SF-based team of ~100 from Harvard, MIT, Meta, Google Research, ex-founders, and dropouts alike. We are rapidly building the most intelligent search engine in history. We're high agency, low-ego, and united by the feeling that this is one of the last problems worth getting right.About the RoleThousands of developers and companies use Exa on pay-as-you-go. As the Support Engineer for PAYGO, you own all of their inbound questions: getting started, search quality, billing, errors, integrations, and real bugs. The volume is high and every day is different.It's one of the fastest ways to learn Exa end to end. You'll work with our AI support tools, the docs, Product and Engineering, and you'll see what developers build with Exa before anyone else does. Some of the people writing in are tomorrow's biggest customers, and you'll be the one who spots them.In this role, you will:Own the PAYGO queue: answer what the AI first line can't, quickly and clearlyDebug with customers: reproduce issues with the API, read their code and send working fixesTriage well: production issues and unhappy customers first, everything else in orderEscalate with full context: bugs to Engineering, product gaps to Product, and anything you can't resolve to the Support leaderSpot growth: flag PAYGO accounts that look like future enterprise customers to SalesImprove the AI first line: fix the docs, help center and agent workflows so the same question doesn't need a human twiceSpot patterns across tickets and turn them into product feedbackRequirementsProgramming experience: you can read unfamiliar code, call an API and debug a failing requestClear, short writing. Customers can act on your answers without coming backYou learn fast and keep quality high when the volume is highGood judgment on what to answer yourself and what to escalateComfort working AI-first, with AI tools and agents as part of your daily workflowEarly-career candidates are welcomeYou might excel if you...Have worked in support, developer relations or a customer-facing technical role at a developer-tools, API or AI companyHave built side projects with LLMs, RAG or agentsEnjoy being the person who finally figures out what's going onWant to grow into an FDE or Solutions Architect role over timeCare deeply about the problem of organizing the world's knowledge and making it accessible to machinesThis is a remote role based in the US. We're happy to sponsor international candidates (e.g., STEM OPT, OPT, H1B, O1, E3). In addition to premium healthcare benefits (medical, dental, vision), we also offer fertility benefits and a monthly wellness stipend to all of our employees.Exa is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, creed, color, religion, sex, sexual orientation, gender identity or expression, national origin, disability, age, veteran status, marital status, pregnancy or related conditions, criminal histories consistent with applicable law, or any other basis protected by applicable law.
 
-To apply: https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sun, 08 Nov 2026 17:00:43 +0000</pubDate></item><item><title>OneImaging: Cloud Systems Administrator</title><link>https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: 
-    URL: https://oneimaging.com
-
-
-Radiology is the second most used healthcare service, used by over 51% of the workforce annually. Despite the critical role of radiology in healthcare, the process for undergoing a medical imaging exam has remained unchanged for decades. OneImaging is solving this with a concierge approach and a premium-quality radiology network of over 5,000 vetted providers across 48 states, which also reduces imaging costs by 60-80%. Our solution helps patients and families access essential radiology services at fair prices and without surprise bills, all while delivering immediate savings and ROI for employers and payers on every exam.The Systems Administrator owns the day-to-day administration of our SaaS and cloud vendor stack, with security and logging as the first priority. You will manage user&amp;nbsp;access across every platform we use, keep audit logging and security controls configured&amp;nbsp;and reviewed, write scripts to automate repetitive admin work, and act as a first&amp;nbsp;responder on security incidents. You will also provide hands-on IT support to employees.&amp;nbsp;This is a generalist role for someone who likes owning systems end to end: you are the&amp;nbsp;person who knows how each vendor is set up, who has access to what, and where the logs&amp;nbsp;live.&amp;nbsp;
-What you'll do:
-Vendor and SaaS administration (security and logging first)
-
-Serve as the primary administrator for our SaaS and cloud platforms: tenant settings, SSO/SAML and SCIM integration, MFA enforcement, API keys, roles and permissions.
-Configure and maintain audit logging on every platform that supports it; centralize logs where possible and make sure retention meets our compliance needs.
-Run periodic access reviews, remove stale accounts and over-privileged roles, and keep an accurate inventory of who has admin rights where.
-Own the security posture of each vendor: review security settings on new tools before rollout, track vendor security notices, and evaluate new vendor requests for risk.
-
-User lifecycle and identity
-
-Onboard and offboard employees and contractors across all systems the same day, driven from Rippling and Google Workspace, our identity sources of truth.
-Manage groups, roles and licenses; keep license counts right-sized and flag waste.
-Maintain device enrollment, MDM policies and endpoint security for company laptops.
-
-Scripting and automation
-
-Write and maintain scripts (Python, PowerShell, Bash) and use vendor APIs to automate provisioning, access reviews, log collection and reporting.
-Build lightweight integrations between systems (for example, HRIS to identity provider to SaaS) so manual admin work shrinks over time.
-
-Security incident response
-
-Act as a first responder on security alerts: triage, contain (disable accounts, revoke tokens, isolate devices), gather evidence from logs, and escalate.
-Participate in post-incident reviews and implement the fixes that come out of them.
-Help maintain and test our incident response and business continuity runbooks.
-
-IT support
-
-Provide tier 1–2 support to employees: hardware, accounts, access, video conferencing, printers and office network.
-Procure, image and manage laptops and peripherals; keep an asset inventory current.
-Write and keep up internal how-to documentation so common requests become self-service.
-
-Platforms you will administer
-These are our largest software and cloud vendors by spend over the last 12 months. Deep experience with the first group is expected; the rest you will pick up on the job.
-
-
-
-
-Area
-
-
-Platforms
-
-
-
-
-Cloud infrastructure
-
-
-Amazon Web Services (IAM, CloudTrail, GuardDuty, Security Hub)
-
-
-
-
-Identity, HR and devices
-
-
-Rippling (HRIS, SSO, device management) and Google Workspace, used together as our identity source of truth
-
-
-
-
-Productivity and email
-
-
-Google Workspace (admin console, Vault, security center)
-
-
-
-
-Customer support and CRM
-
-
-Zendesk, Salesforce, Intercom
-
-
-
-
-Communications
-
-
-Zoom, Aircall, Twilio
-
-
-
-
-Data and engineering
-
-
-Databricks, MongoDB Atlas, Sentry, Linear, Postman, Stytch
-
-
-
-
-AI platforms
-
-
-Anthropic, OpenAI (API key and usage management)
-
-
-
-
-Collaboration and design
-
-
-Notion, Lucid, Figma, Adobe, Scribe
-
-
-
-
-Security tools
-
-
-NordVPN Teams, Virtru (email encryption)
-
-
-
-
-Healthcare operations
-
-
-Waystar, AdvancedMD
-
-
-
-
-Marketing and recruiting
-
-
-Braze, ActiveCampaign, Greenhouse, LinkedIn
-
-
-
-
-About you:
-
-3+ years administering SaaS and cloud platforms in a company of 50–500 people, including Google Workspace and an identity/HR platform like Rippling or Okta, and ideally AWS.
-Hands-on experience configuring SSO/SAML, SCIM provisioning, MFA policies and role-based access.
-Working knowledge of audit logging and log review: you know what a CloudTrail event, a Workspace audit log or a Zendesk audit entry looks like and what to do with it.
-Scripting ability in at least one of Python, PowerShell or Bash, and comfort calling REST APIs.
-Experience responding to security incidents (phishing, compromised accounts, lost devices) and documenting what happened.
-Strong IT support instincts: you communicate clearly with non-technical colleagues and close tickets fast.
-Familiarity with HIPAA or a comparable compliance framework (SOC 2, ISO 27001) and what it means for access control and logging.
-
-Nice to have:
-
-AWS Certified SysOps Administrator, Security Specialty, or Google Workspace Administrator certification.
-Experience with a SIEM or log aggregation tool (Datadog, Splunk, Google SecOps, or similar) and writing detection rules.
-MDM experience (Rippling, Jamf, Kandji, Intune) and macOS/Windows endpoint hardening.
-Terraform or other infrastructure-as-code for managing AWS and SaaS configuration.
-Prior work in a healthcare or other regulated company.
-Experience administering API usage and keys for AI platforms (Anthropic, OpenAI) and setting spend and access controls.
-
-The base salary range for this position is $60,000 - $75,000. Individual compensation will depend on various factors, including qualifications, skills, experience, location, and applicable laws. In addition to base salary, this role is eligible to participate in our equity incentive and competitive benefits plans.&amp;nbsp;Fraud and Security Notice:&amp;nbsp;
-Please be aware of recent job scam attempts. Our team uses the oneimaging.com&amp;nbsp;email domain exclusively. If you have been contacted by someone claiming to be a OneImaging recruiter or a hiring manager from a different domain about a potential job, please report it to law enforcement here&amp;nbsp;and to&amp;nbsp;candidateprotection@oneimaging.com.
-Equal Employment Opportunity:
-OneImaging is proud to be an Equal Employment Opportunity employer and values diversity in the workplace. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views, or other applicable legally protected characteristics.
-OneImaging is committed to providing accommodations for qualified individuals with disabilities in our recruiting process. If you need assistance or an accommodation due to a disability, you may contact us at talent@oneimaging.com.&amp;nbsp;
-
-To apply: https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sat, 07 Nov 2026 17:01:12 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sun, 08 Nov 2026 17:00:43 +0000</pubDate></item></channel></rss>
