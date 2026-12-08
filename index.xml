@@ -1,5 +1,82 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Lightbox Animation: Render Wrangler</title><link>https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Córdoba, Andalusia, Spain
+<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>G-P: Software Engineer II</title><link>https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: India
+    URL: https://www.g-p.com
+
+
+About Us
+Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, we’re dedicated to breaking down barriers to global business and creating opportunities for everyone, everywhere.
+Our diverse, remote-first teams are essential to our success. We empower our Dream Team members with flexibility and resources, fostering an environment where innovation thrives and every contribution is valued and celebrated.
+The work you do here will positively impact lives around the world. We stand by our promise: Opportunity Made Possible. In addition to competitive compensation and benefits, we invite you to join us in expanding your skills and helping to reshape the future of work.
+At G-P, we assist organizations in building exceptional global teams in days, not months—streamlining the hiring, onboarding, and management process to unlock growth potential for all.
+About the Company
+G-P is the world’s first agentic Global Employment Platform built to turn global HR and compliance into a growth engine. We’ve distilled 14+ years of legal and HR expertise into a single, secure tech stack that supports compliant employment in 180+ countries — allowing you to stop managing complexity and start driving revenue. Our technology is engineered to adapt entirely to you — designed to support you at every stage of your growth journey, and integrate securely with the systems you already use. By embedding global labor law intelligence directly into every cross-border workflow, we empower you to scale your workforce in minutes, protect your business from liability, and operate with the agility of a local competitor — anywhere on Earth.&amp;nbsp;
+&amp;nbsp;
+About this Position
+We are looking for a mid-level Software Engineer II to design, build, and scale our AI powered product features with agentic experiences using AI agents and multi-agent workflows. Operating at the crossroads of Agentic AI and full-stack product engineering, you will harness the latest foundation or purpose-fit models and modern agent frameworks to resolve intricate business challenges.
+&amp;nbsp;
+What you will do:
+
+Design, build, and operate production AI features across the stack (APIs, services, and product UI) using modern cloud architectures
+Design and implement agentic systems: tool-calling agents, multi-step workflows, and multi-agent orchestration patterns with guardrails, authz, rate limits, retries, fallbacks, and safe human-in-the-loop paths
+Own quality loops: offline/online evals, benchmarks, regression sets, prompt/version management, A/B or canary rollouts, and continuous improvement of evals, accuracy, latency, and cost
+Instrument AI systems for production: tracing, token/cost metrics, failure taxonomy, grounding/hallucination signals, and operational runbooks
+Collaborate with Product and UX to translate ambiguous use cases into shippable, measurable outcomes
+Contribute to shared AI platform patterns (agent frameworks, RAG/retrieval, memory, tool registries, evaluation harnesses) and evolve the SDLC for AI delivery
+
+&amp;nbsp;
+What we're looking for:
+
+3+ years building Agentic / SaaS / enterprise software in distributed teams
+Strong full-stack foundations: Python, TypeScript, React, Node.js, APIs, and modern databases
+Hands-on experience with AWS Bedrock, AgentCore, Strands Agents SDK (or comparable frameworks like LangGraph, CrewAI, or Claude Agent SDK), including function/tool calling, structured outputs, and streaming responses.
+Deep practical understanding of multi-agent orchestration, context management, and API integrations across models.
+Hands-on experience shipping, scaling and improving AI applications in production (LLM apps, RAG, copilots, or agent workflows)
+Working knowledge of agent design: tools/function calling, state/memory, orchestration graphs, and failure handling
+Familiarity with cloud architectures (AWS preferred) and shipping services with CI/CD, monitoring, and secure defaults
+Startup / high-growth experience desirable
+
+
+
+
+
+
+
+
+
+
+
+
+Our ranges are established using objective market benchmarking data for this level of work. Final placement within the range is determined by gender-neutral criteria, including the candidate's relevant skills, experience, and specific qualifications for the role.
+Actual compensation for this position may vary and will depend on multiple factors such as relevant qualifications, experience, education, and geographic location. For Full-Time Regular Employees, this position is also eligible for additional compensation as follows:
+
+Sales Roles: This position is eligible for a commission structure in addition to base salary.
+Non-Sales Roles: This position is eligible for an annual bonus which is paid dependent on various factors, including and without limitation, individual and company performance in addition to base salary.
+
+Benefits&amp;nbsp;
+
+G-P values its employees and offers excellent benefits and perks including generous paid parental leave, flexible time off, spending accounts, medical insurance, dental insurance, vision insurance, sabbatical after 5 years and more.
+
+&amp;nbsp;
+
+Individuals residing, or applying to work, in the&amp;nbsp;United States: California or Philadelphia,&amp;nbsp;Pennsylvania,&amp;nbsp;please review the following additional information:G-P will consider qualified applicants with arrest or conviction records in accordance with the California Fair Chance Act, Los Angeles City Fair Chance Act Ordinance, Los Angeles County Fair Chance Act Ordinance, and San Francisco Fair Chance Act Ordinance. Los Angeles applicants can review additional information regarding the Los Angeles City Fair Chance Act here:&amp;nbsp;Fair Chance Initiative for Hiring Ordinance, and Philadelphia applicants can review information pertaining to Philadelphia’s Fair Criminal Record Screening Standards Ordinance here:&amp;nbsp;Fair Chance Poster. Any consideration of a candidate’s background check with arrest or conviction records will include an individualized assessment based on the factors required by applicable law, including the candidate’s specific record and the duties and requirements of the specific job.
+
+
+
+
+
+
+
+
+
+
+
+
+G-P. Global Made Possible.
+G-P is a proud Equal Opportunity Employer, and we are committed to building and maintaining a diverse, equitable and inclusive culture that celebrates authenticity. We prohibit discrimination and harassment against employees or applicants on the basis of race, color, creed, religion, national origin, ancestry, citizenship status, age, sex or gender (including pregnancy, childbirth, and pregnancy-related conditions), gender identity or expression (including transgender status), sexual orientation, marital status, military service and veteran status, physical or mental disability, genetic information, or any other legally protected status.
+G-P also is committed to providing reasonable accommodations to individuals with disabilities. Individuals with disabilities are encouraged to apply for these positions. If you need an accommodation due to a disability during the interview process, please contact us at careers@g-p.com.
+&amp;nbsp;
+
+To apply: https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 18 Nov 2026 11:31:09 +0000</pubDate></item><item><title>Lightbox Animation: Render Wrangler</title><link>https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Córdoba, Andalusia, Spain
     URL: https://lbox.es
 
 
@@ -761,10 +838,4 @@ To apply: https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-develop
 
 OverviewWe are building evaluation benchmarks that test whether AI agents can complete real professional work from start to finish. We are hiring expert mechanical design and CAD automation engineers to turn real, paid CAD tasks from their own work into expert-level Terminal-Bench challenges. Each task includes the files and systems it runs on, a working solution and a check that proves the result is correct.***THIS IS A TASK BASED COMPENSATION MODEL. PLEASE CHECK THE APPLICATION QUESTIONS FOR MORE DETAILS.***Responsibilities• Design expert-level Terminal-Bench tasks by turning real, paid mechanical CAD work from your own experience into challenges an AI agent must solve end to end.• Define each task precisely, including the files, systems and environment it runs on, so an AI agent can attempt it without ambiguity or hidden assumptions.• Write a working reference solution using scripted CAD, such as FreeCAD or CadQuery Python, that rebuilds parametric parts correctly after parameters change.• Build automated checks and tests that prove the result is objectively correct, covering geometry, dimensions, tolerances and file outputs such as STEP or IGES.• Calibrate difficulty so each task takes an expert about 60-75 minutes to solve, and explain how a real-world mistake would be caught by the checks.• Iterate on tasks based on reviewer feedback, documenting the design intent, tools, data and rules used so others can reproduce and validate your work.Skills/Experience• 3+ years designing real mechanical parts that were manufactured or shipped, doing the hands-on work yourself (not only studying, selling, managing or teaching it)• Hands-on CAD work within the last 3 years, with the ability to name the systems, tools, data and rules you used• Builds or modifies designs through scripts (FreeCAD or CadQuery Python, OpenSCAD, Onshape FeatureScript), not only through GUI work• Reads engineering drawings, tolerances and GD&amp;amp;T, and can explain how a design mistake would be caught• Technical fluency with Python or another language and the command line, plus files such as CSV/JSON, APIs or databases• Availability to start around early November 2026 and take on tasks on a flexible, task-based scheduleNice-to-have• Parametric design-intent experience• Open-source hardware contributions or projects• Docker and Git experience• Experience writing automated tests• Experience with SolidWorks, Fusion or Onshape APIs and STEP/IGES workflowsProcess• Task-based vetting: you complete a vetting task instead of an interview• Paid per task, with each task taking about 60-75 minutes to solve• Flexible, task-based work cadence, with an expected start around early November 2026
 
-To apply: https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Mon, 09 Nov 2026 13:57:42 +0000</pubDate></item><item><title>Exa: Support Engineer, PAYGO</title><link>https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: 
-    URL: https://exa.ai/
-
-
-About ExaWe raised a $250M Series C to build the search engine for AIs. Led by a16z, with existing investors Benchmark, Lightspeed, and YC doubling down, the round brings Exa's valuation to $2.2 billion.Exa is building a search engine for the AI era. Our Search API currently powers Agents, Fortune 500s, and AI labs as we transform an industry that hasn't been disrupted since the 90s. We're a largely SF-based team of ~100 from Harvard, MIT, Meta, Google Research, ex-founders, and dropouts alike. We are rapidly building the most intelligent search engine in history. We're high agency, low-ego, and united by the feeling that this is one of the last problems worth getting right.About the RoleThousands of developers and companies use Exa on pay-as-you-go. As the Support Engineer for PAYGO, you own all of their inbound questions: getting started, search quality, billing, errors, integrations, and real bugs. The volume is high and every day is different.It's one of the fastest ways to learn Exa end to end. You'll work with our AI support tools, the docs, Product and Engineering, and you'll see what developers build with Exa before anyone else does. Some of the people writing in are tomorrow's biggest customers, and you'll be the one who spots them.In this role, you will:Own the PAYGO queue: answer what the AI first line can't, quickly and clearlyDebug with customers: reproduce issues with the API, read their code and send working fixesTriage well: production issues and unhappy customers first, everything else in orderEscalate with full context: bugs to Engineering, product gaps to Product, and anything you can't resolve to the Support leaderSpot growth: flag PAYGO accounts that look like future enterprise customers to SalesImprove the AI first line: fix the docs, help center and agent workflows so the same question doesn't need a human twiceSpot patterns across tickets and turn them into product feedbackRequirementsProgramming experience: you can read unfamiliar code, call an API and debug a failing requestClear, short writing. Customers can act on your answers without coming backYou learn fast and keep quality high when the volume is highGood judgment on what to answer yourself and what to escalateComfort working AI-first, with AI tools and agents as part of your daily workflowEarly-career candidates are welcomeYou might excel if you...Have worked in support, developer relations or a customer-facing technical role at a developer-tools, API or AI companyHave built side projects with LLMs, RAG or agentsEnjoy being the person who finally figures out what's going onWant to grow into an FDE or Solutions Architect role over timeCare deeply about the problem of organizing the world's knowledge and making it accessible to machinesThis is a remote role based in the US. We're happy to sponsor international candidates (e.g., STEM OPT, OPT, H1B, O1, E3). In addition to premium healthcare benefits (medical, dental, vision), we also offer fertility benefits and a monthly wellness stipend to all of our employees.Exa is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, creed, color, religion, sex, sexual orientation, gender identity or expression, national origin, disability, age, veteran status, marital status, pregnancy or related conditions, criminal histories consistent with applicable law, or any other basis protected by applicable law.
-
-To apply: https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sun, 08 Nov 2026 17:00:43 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Mon, 09 Nov 2026 13:57:42 +0000</pubDate></item></channel></rss>
