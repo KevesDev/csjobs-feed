@@ -1,95 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>G-P: Software Engineer II</title><link>https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: India
-    URL: https://www.g-p.com
-
-
-About Us
-Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, we’re dedicated to breaking down barriers to global business and creating opportunities for everyone, everywhere.
-Our diverse, remote-first teams are essential to our success. We empower our Dream Team members with flexibility and resources, fostering an environment where innovation thrives and every contribution is valued and celebrated.
-The work you do here will positively impact lives around the world. We stand by our promise: Opportunity Made Possible. In addition to competitive compensation and benefits, we invite you to join us in expanding your skills and helping to reshape the future of work.
-At G-P, we assist organizations in building exceptional global teams in days, not months—streamlining the hiring, onboarding, and management process to unlock growth potential for all.
-About the Company
-G-P is the world’s first agentic Global Employment Platform built to turn global HR and compliance into a growth engine. We’ve distilled 14+ years of legal and HR expertise into a single, secure tech stack that supports compliant employment in 180+ countries — allowing you to stop managing complexity and start driving revenue. Our technology is engineered to adapt entirely to you — designed to support you at every stage of your growth journey, and integrate securely with the systems you already use. By embedding global labor law intelligence directly into every cross-border workflow, we empower you to scale your workforce in minutes, protect your business from liability, and operate with the agility of a local competitor — anywhere on Earth.&amp;nbsp;
-&amp;nbsp;
-About this Position
-We are looking for a mid-level Software Engineer II to design, build, and scale our AI powered product features with agentic experiences using AI agents and multi-agent workflows. Operating at the crossroads of Agentic AI and full-stack product engineering, you will harness the latest foundation or purpose-fit models and modern agent frameworks to resolve intricate business challenges.
-&amp;nbsp;
-What you will do:
-
-Design, build, and operate production AI features across the stack (APIs, services, and product UI) using modern cloud architectures
-Design and implement agentic systems: tool-calling agents, multi-step workflows, and multi-agent orchestration patterns with guardrails, authz, rate limits, retries, fallbacks, and safe human-in-the-loop paths
-Own quality loops: offline/online evals, benchmarks, regression sets, prompt/version management, A/B or canary rollouts, and continuous improvement of evals, accuracy, latency, and cost
-Instrument AI systems for production: tracing, token/cost metrics, failure taxonomy, grounding/hallucination signals, and operational runbooks
-Collaborate with Product and UX to translate ambiguous use cases into shippable, measurable outcomes
-Contribute to shared AI platform patterns (agent frameworks, RAG/retrieval, memory, tool registries, evaluation harnesses) and evolve the SDLC for AI delivery
-
-&amp;nbsp;
-What we're looking for:
-
-3+ years building Agentic / SaaS / enterprise software in distributed teams
-Strong full-stack foundations: Python, TypeScript, React, Node.js, APIs, and modern databases
-Hands-on experience with AWS Bedrock, AgentCore, Strands Agents SDK (or comparable frameworks like LangGraph, CrewAI, or Claude Agent SDK), including function/tool calling, structured outputs, and streaming responses.
-Deep practical understanding of multi-agent orchestration, context management, and API integrations across models.
-Hands-on experience shipping, scaling and improving AI applications in production (LLM apps, RAG, copilots, or agent workflows)
-Working knowledge of agent design: tools/function calling, state/memory, orchestration graphs, and failure handling
-Familiarity with cloud architectures (AWS preferred) and shipping services with CI/CD, monitoring, and secure defaults
-Startup / high-growth experience desirable
-
-
-
-
-
-
-
-
-
-
-
-
-Our ranges are established using objective market benchmarking data for this level of work. Final placement within the range is determined by gender-neutral criteria, including the candidate's relevant skills, experience, and specific qualifications for the role.
-Actual compensation for this position may vary and will depend on multiple factors such as relevant qualifications, experience, education, and geographic location. For Full-Time Regular Employees, this position is also eligible for additional compensation as follows:
-
-Sales Roles: This position is eligible for a commission structure in addition to base salary.
-Non-Sales Roles: This position is eligible for an annual bonus which is paid dependent on various factors, including and without limitation, individual and company performance in addition to base salary.
-
-Benefits&amp;nbsp;
-
-G-P values its employees and offers excellent benefits and perks including generous paid parental leave, flexible time off, spending accounts, medical insurance, dental insurance, vision insurance, sabbatical after 5 years and more.
-
-&amp;nbsp;
-
-Individuals residing, or applying to work, in the&amp;nbsp;United States: California or Philadelphia,&amp;nbsp;Pennsylvania,&amp;nbsp;please review the following additional information:G-P will consider qualified applicants with arrest or conviction records in accordance with the California Fair Chance Act, Los Angeles City Fair Chance Act Ordinance, Los Angeles County Fair Chance Act Ordinance, and San Francisco Fair Chance Act Ordinance. Los Angeles applicants can review additional information regarding the Los Angeles City Fair Chance Act here:&amp;nbsp;Fair Chance Initiative for Hiring Ordinance, and Philadelphia applicants can review information pertaining to Philadelphia’s Fair Criminal Record Screening Standards Ordinance here:&amp;nbsp;Fair Chance Poster. Any consideration of a candidate’s background check with arrest or conviction records will include an individualized assessment based on the factors required by applicable law, including the candidate’s specific record and the duties and requirements of the specific job.
-
-
-
-
-
-
-
-
-
-
-
-
-G-P. Global Made Possible.
-G-P is a proud Equal Opportunity Employer, and we are committed to building and maintaining a diverse, equitable and inclusive culture that celebrates authenticity. We prohibit discrimination and harassment against employees or applicants on the basis of race, color, creed, religion, national origin, ancestry, citizenship status, age, sex or gender (including pregnancy, childbirth, and pregnancy-related conditions), gender identity or expression (including transgender status), sexual orientation, marital status, military service and veteran status, physical or mental disability, genetic information, or any other legally protected status.
-G-P also is committed to providing reasonable accommodations to individuals with disabilities. Individuals with disabilities are encouraged to apply for these positions. If you need an accommodation due to a disability during the interview process, please contact us at careers@g-p.com.
-&amp;nbsp;
-
-To apply: https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 18 Nov 2026 11:31:09 +0000</pubDate></item><item><title>Lightbox Animation: Render Wrangler</title><link>https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Córdoba, Andalusia, Spain
-    URL: https://lbox.es
-
-
-Your mission
-Knock, knock...Any Lightboxer in the room?If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go!We are looking for a talented ​Render&amp;nbsp;​Wrangler&amp;nbsp;with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!!​You will be responsible for monitoring and optimizing the rendering processes on the farm, ensuring that it is working at full capacity.First of all, you're probably interested in knowing that...we offer 100% remote work!
-WE NEED YOU TO BE ABLE TO DO:
-Drive the design and implementation of a comprehensive farm prediction and management system that seamlessly integrates with production databases, pipeline tools and farm management software.When artists submit completed data for rendering, prioritize work and allocate machines.Monitor the computers to make sure there are no technical or computer problems, to ensure that input and output of data across various file systems flows smoothly and successfully output.Big sense of organization, including managing materials, data movement to allocate disk space in an efficient way, naming files, allocating to servers.Manage jobs following production’s needs.Report any issue or error and make recommendations to the artist.Communicate with various artists across different departments.Strong troubleshooting skills.Ability to work autonomously and independently in a fully remote environment, with that comes the supreme individual responsibility to prioritize and manage multiple tasks and maintain your own initiative.Excellent communication skills.Great team player, create a collaborative and welcoming environment.Proven ability to meet deadlines, prioritize workload and within budgets, adhere to the production schedule and deliver completed assignments on time.Align with the style, sensibility of the project and the Director vision.WE WILL MAKE THE PERFECT MATCH IF YOU HAVE:Experience in rendering from either animation TV series or feature animation movie is a plus.Deep knowledge of Maya and Arnold.Knowledge of Nuke and Houdini is a plus.Ability to take feedback constructively and implement it effectively, to reach the quality desired.Anticipation and quick reaction for problem solving.Demonstrate great autonomy and proactivity in your work.Great attention to detail.Outstanding interpersonal and collaborative skills.Do you think we fit? Well, keep reading.
-WHAT WILL YOU FIND AT LIGHTBOX?
-We have a GREAT TEAM, taking animation to another level!Our pillars are:Strong passion: We are proactive with a positive working attitude, we continue to create successful films that conquer children and adults, so we need the motivation and energy of the best creative minds.Behind the scenes: Lightbox has an exciting mission: to bring incredible stories to life! We are happy and proud with giving the best possible value to the projects and continue achieving success.Be a Lightboxer: We need good teammates who are generally cool people and natural collaborators. Where everyone truly helps each other to grow. We love team and fun plans to disconnect and have a good time.​DURING THE TRIP WE CAN OFFER YOU:We are big fan of ensuring a "people first" company culture, with a good work-life balance for our employees.100 % remote work.Nice working schedule from 8h to 16h, Monday to Friday, with some flexibility.22 days working days annual holidays.Lightbox is proud to be an equal opportunity employer and is committed to building and promoting a diverse, equitable and inclusive workforce.Do you want to join us and help us continue creating magic cinematographic?
-About us
-If you are reading this it is because we have catched your attention!!!Yes, we are Lightbox Animation Studios; an animation studio focused on creating high-quality feature films, responsible for the successful Tadeo Jones saga.OUR MISSION:Bring incredible stories to life.Continue achieving success.PASSION:Obsessed with giving our best.We carry creativity in our DNA.TEAM SPIRIT:We are a great work team, which together achieve our objectives.You already know what we do and that we can offer you an incredible opportunity…Our team continues to grow and we are looking for the best creative minds....ANY LIGHTBOXER IN THE ROOM?We have great projects in our hands, one of them TAD 4 and we want you to be part of our next successes.What are we looking for?TO YOU! You are not afraid of challenges, you have strong motivation and energy, you like to contribute ideas and not simply execute, and you have creativity in your DNA.If you feel like you have the soul of a Lightboxer, we want to meet you!
-
-To apply: https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 18 Nov 2026 11:30:53 +0000</pubDate></item><item><title>Elvoro: AI Creative Engineer (Social Media)</title><link>https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link><description>Headquarters: Elvoro
+<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Elvoro: AI Creative Engineer (Social Media)</title><link>https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link><description>Headquarters: Elvoro
     URL: https://elvoro.com/
 
 
@@ -164,26 +74,7 @@ Judgment to manually review AI output and full accountability for all AI-generat
 Benefits
 You get to lead Elvoro’s proprietary AI marketing engine and shape its technical and creative direction alongside the founder. An engineer previously working with Elvoro's founder has now gained a high-level job at Meta. Build a track record leading both engineering and creative production. You’ll lead campaigns for many established consumer brands and learn firsthand which creative decisions build brand awareness with hundreds of millions of views across social media and what turns attention into conversions such as sales and signups. The advantages of an ambitious, early stage startup: Work remotely from anywhere, at any time, on your own terms. Join a straightforward, no-nonsense environment focused on efficiency and results. Impact the world of marketing, get things done with the founder as your only approval point and see your ideas positively impact client campaigns. The codebase you are leading in this job has been built by engineers from TikTok and Stanford.
 
-To apply: https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs</description><pubDate>Wed, 18 Nov 2026 00:12:31 +0000</pubDate></item><item><title>Careerflow.ai: Code Reviewer - C++/C# (LATAM)</title><link>https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
-    URL: https://www.careerflow.ai
-
-
-About the Role: We are looking for experienced software engineers (tech lead level) who are familiar with high-quality public GitHub repositories and can contribute to this project. This role involves hands-on software engineering work, including development environment automation, issue triaging, and evaluating test coverage and qualityWhat does day-to-day look like:Analyze and triage GitHub issues across trending open-source libraries.Set up and configure code repositories, including Dockerization and environment setup.Evaluating unit test coverage and quality.Modify and run codebases locally to assess LLM performance in bug-fixing scenarios.Collaborate with researchers to design and identify repositories and issues that are challenging for LLMs.Required Skills:Minimum 3+ years of overall experienceStrong experience with at least one of the following languages: C++ / C#Proficiency with Git, Docker, and basic software pipeline setup.Ability to understand and navigate complex codebases.Comfortable running, modifying, and testing real-world projects locally.Experience contributing to or evaluating open-source projects is a plus.Nice to Have:Previous participation in LLM research or evaluation projects.Experience building or testing developer tools or automation agents.Perks of Freelancing With Us:Work in a fully remote environment.Opportunity to work on cutting-edge AI projects with leading LLM companies.Offer Details:Commitments Required: Minimum 40 hours per week with overlap of 4 hours with PST.Employment type : Contractor assignment (no medical/paid leave)Duration of contract : 2-3 weeks; [expected start date is next week]Payment: $25 per approved taskLocation : LATAMEvaluation Process (approximately 75 mins) :Assessment based review
-
-To apply: https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Tue, 17 Nov 2026 18:01:44 +0000</pubDate></item><item><title>Careerflow.ai: Code Reviewer - Golang</title><link>https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
-    URL: https://www.careerflow.ai
-
-
-About the Role:We are looking for experienced software engineers (tech lead level) who are familiar with high-quality public GitHub repositories and can contribute to this project. This role involves hands-on software engineering work, including development environment automation, issue triaging, and evaluating test coverage and qualityWhat does day-to-day look like:Analyze and triage GitHub issues across trending open-source libraries.Set up and configure code repositories, including Dockerization and environment setup.Evaluating unit test coverage and quality.Modify and run codebases locally to assess LLM performance in bug-fixing scenarios.Collaborate with researchers to design and identify repositories and issues that are challenging for LLMs.Required Skills:Minimum 3+ years of overall experienceStrong experience with at least one of the following languages: GolangProficiency with Git, Docker, and basic software pipeline setup.Ability to understand and navigate complex codebases.Comfortable running, modifying, and testing real-world projects locally.Experience contributing to or evaluating open-source projects is a plus.Nice to Have:Previous participation in LLM research or evaluation projects.Experience building or testing developer tools or automation agents.Perks of Freelancing With Us:Work in a fully remote environment.Opportunity to work on cutting-edge AI projects with leading LLM companies.Offer Details:Commitments Required: At least 4 hours per day and minimum 40 hours per week with overlap of 4 hours with PST.Employment type : Contractor assignment (no medical/paid leave)Duration of contract : 2-3 weeks; [expected start date is next week]Payment: $25 per approved taskLocation : LATAMEvaluation Process (approximately 75 mins) :Assessment based review
-
-To apply: https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Tue, 17 Nov 2026 18:01:42 +0000</pubDate></item><item><title>WeVote: Director of Content Strategy</title><link>https://weworkremotely.com/remote-jobs/wevote-director-of-content-strategy?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote
-    URL: http://wevote.us
-
-
-
-Help Shape How Millions of Voters Engage with Reliable Civic InformationWeVote is a nonpartisan civic technology nonprofit dedicated to increasing voter participation through innovative digital tools and trusted voter education resources. As a Fast Forward nonprofit technology grantee, WeVote empowers voters with the information they need to make informed decisions and participate confidently in democracy.We are seeking a strategic and innovative Director of Content Strategy to lead the development and execution of WeVote's content vision across digital channels. This volunteer leadership role is ideal for an experienced content strategist, communications leader, digital marketer, or media professional who is passionate about civic engagement and audience growth.As Director of Content Strategy, you will define how WeVote communicates with voters, volunteers, supporters, and stakeholders through impactful content initiatives. You will oversee content planning, messaging strategy, editorial priorities, audience engagement efforts, and cross-functional collaboration to expand WeVote's reach and influence.What You'll DoDevelop Content StrategyCreate and lead a comprehensive content strategy that aligns with WeVote's mission, organizational goals, audience needs, and voter engagement objectives.Drive Audience Growth &amp;amp; EngagementIdentify opportunities to expand audience reach, increase engagement, and strengthen relationships with voters, volunteers, donors, and supporters through strategic content initiatives.Lead Content PlanningOversee content roadmaps, editorial calendars, and campaign planning across blogs, newsletters, voter education resources, thought leadership content, and digital communications.Shape Organizational MessagingDevelop messaging frameworks and content guidelines that ensure consistency across all channels while reinforcing WeVote's nonpartisan mission and brand voice.Collaborate Across TeamsPartner with leaders across Product, Political Data, Communications, Marketing, Partnerships, and Volunteer Recruitment to identify content opportunities and align messaging efforts.Analyze Content PerformanceMonitor content effectiveness, audience behavior, engagement metrics, and communication trends to continuously improve content strategy and impact.Lead Content ContributorsProvide strategic guidance and leadership to volunteer writers, editors, researchers, content creators, and communications team members.Support Thought Leadership InitiativesHelp position WeVote as a trusted leader in civic technology, voter education, and democratic participation through compelling storytelling and content innovation.What We're Looking ForContent Strategy Experience3+ years of experience in content strategy, communications, digital marketing, content leadership, audience development, media, publishing, or related fields.Strategic ThinkingDemonstrated ability to create and execute content strategies that drive awareness, engagement, audience growth, and organizational impact.Audience &amp;amp; Engagement ExpertiseExperience understanding audience needs, developing content journeys, and optimizing content performance across digital channels.Strong Communication SkillsExceptional writing, editing, messaging, and storytelling abilities with the ability to translate complex topics into clear, accessible content.Data-Informed Decision MakingComfortable using content analytics, engagement insights, and performance metrics to guide strategic decisions.Cross-Functional LeadershipExperience collaborating with diverse stakeholders and managing projects across multiple teams and initiatives.Mission AlignmentPassion for democracy, civic engagement, voter education, and leveraging content to create meaningful social impact.Self-Starter MentalityAbility to thrive in a remote, volunteer-driven environment while independently driving strategic initiatives forward.Why Join WeVote?Help shape how millions of voters access and engage with trusted civic information.Lead content strategy for a nationally recognized civic technology nonprofit.Build executive-level experience in digital strategy, communications, and audience development.Collaborate with mission-driven professionals in technology, media, civic engagement, and nonprofit leadership.Make a measurable impact on voter participation and democratic engagement.Position DetailsLocation: Remote (U.S.-based volunteers preferred)Time Commitment: Approximately 5–10 hours per weekCompensation: Volunteer Position* Fraud and phishing warning *&amp;nbsp;Please apply directly via our volunteering portal/ATS at&amp;nbsp;https://wevote.applytojob.com/apply. Do not apply via any other job portals, aggregators, or sites, as your information may not be secure, or the role may no longer be accepting applications. Thank you!! 
-
-To apply: https://weworkremotely.com/remote-jobs/wevote-director-of-content-strategy?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Mon, 16 Nov 2026 18:32:12 +0000</pubDate></item><item><title>Sanctuary Computer: Head of Technology</title><link>https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: New York City
+To apply: https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs</description><pubDate>Wed, 18 Nov 2026 00:12:31 +0000</pubDate></item><item><title>Sanctuary Computer: Head of Technology</title><link>https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: New York City
     URL: https://sanctuary.computer
 
 
@@ -297,7 +188,199 @@ We’re excited to hear from you! ❤
 Kindly submit a complete and thoughtful application, including relevant links that help verify your work experience and identity. Applications with missing or insufficient information will not move forward in the review process.
 Our team carefully reviews every complete submission, and we truly appreciate the time and effort you put into applying! :)
 
-To apply: https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Mon, 16 Nov 2026 15:09:29 +0000</pubDate></item><item><title>Movement Labs: Senior Data Engineers</title><link>https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
+To apply: https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Mon, 16 Nov 2026 15:09:29 +0000</pubDate></item><item><title>Lemon.io: Senior Magento Developer</title><link>https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link><description>Headquarters: New York, NY
+    URL: https://lemon.io
+
+
+Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.
+New roles for Senior Magento Engineers come in all the time, and several are open right now.
+Two ways to work with clients
+
+Contract: most roles are contract-based. You join the client’s team and work as part of it.
+Direct hire: some clients hire engineers full-time, and we support you through the process.
+
+Because companies trust our vetting, applying through Lemon.io is often a shortcut. You get to the client faster than going through their full hiring process on your own.
+What you get
+
+Competitive rate, based on your seniority and skills
+We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences.
+Flexible schedule. Work async or with a small overlap with the team’s hours.
+No micromanagement, no screen trackers
+Direct work with clients, most of them with technical backgrounds
+Ongoing support from your application through every project, plus a community of engineers from 75+ countries
+
+Who we’re looking for
+Senior Magento Developer with:
+
+3+ years of commercial experience with Magento/Adobe Creative Suite
+3+ years of commercial experience with PHP
+
+&amp;nbsp;
+
+You own problems end-to-end: you spot the issue, design and build the solution, and ship it to production
+You can show the business impact of your work with concrete results (e.g., faster processing, lower costs, more users, fewer incidents)
+Advanced English: you discuss business tasks, explain your decisions, raise issues early, and present yourself and your results well on client calls
+You work full-time remotely and deliver without supervision
+You onboard quickly and start shipping in your first weeks
+
+How it works
+
+Apply and complete your profile
+Verify your role
+Once approved, we match you with a project. Typical time to first project: 3 weeks
+
+Ready? Apply and join the Lemon.io community.
+NOT YOUR TECH STACK?
+We're placing Senior Developers (4+ yrs commercial experience) across AI Agent Architecture, AI Automation Architecture, AI Engineering, Site Reliability Engineering, Platform Engineering, Enterprise Software Engineering,&amp;nbsp;React &amp;amp; Python, React &amp;amp; Golang, Golang, React &amp;amp; Java, React &amp;amp; Ruby, Ruby, PHP &amp;amp; Vue, Vue &amp;amp; Node.js, React &amp;amp; .NET, Android &amp;amp; iOS, iOS &amp;amp; Swift, Flutter &amp;amp; Firebase, Solutions Engineer, Blockchain (Ethereum/Ethers.js/Wagmi/Viem/Solana), Angular &amp;amp; Node.js, Vue &amp;amp; .NET, Python &amp;amp; Vue, DevOps, MLOps, Data Science, Angular &amp;amp; PHP, Angular &amp;amp; .NET, Symfony &amp;amp; React, Symfony &amp;amp; Vue, Symfony &amp;amp; Angular, Python, Symfony &amp;amp; JavaScript &amp;amp; Next.js &amp;amp; TypeScript, Data Analysis, React &amp;amp; PHP, Data Engineering, Project Management, Product Management, QA Automation, QA Manual, Embedded Software Engineering, React Native &amp;amp; Node, React Native &amp;amp; React, React Native &amp;amp; Ruby, React Native &amp;amp; Python, WordPress, Android, Angular, Python &amp;amp; Node, React &amp;amp; Node.js, Node &amp;amp; TypeScript, Java &amp;amp; Spring, Svelte &amp;amp; Python, Svelte &amp;amp; Node.js, Svelte &amp;amp; TypeScript, Rust, Shopify &amp;amp; JavaScript, Vue &amp;amp; Nuxt, PHP &amp;amp; Laravel, UI/UX Design, Animation, Graphic Design, React &amp;amp; Node &amp;amp; React Native, .NET &amp;amp; C#, Electron, Scala, C++, Unreal Engine &amp;amp; C++, Python &amp;amp; LLM, Unity, or Machine Learning Engineering and more. Reach out and we'll match you.
+We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire.
+We work with developers from 75+ countries across Europe, Latin America, North America (the U.S. and Canada), selected countries in Asia (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (including Morocco and South Africa).
+
+To apply: https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs</description><pubDate>Wed, 11 Nov 2026 16:41:48 +0000</pubDate></item><item><title>Cato Networks: NOC Engineer</title><link>https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Manila, Metro Manila, Philippines
+    URL: https://www.catonetworks.com
+
+
+Cato Networks is the converged network and security cloud for the AI era.&amp;nbsp;
+As AI reshapes cybersecurity, enterprises face a dual challenge: unlocking AI’s potential while defending against AI-driven attacks. Cato addresses both through a unified, cloud-native platform, providing the visibility and context to prioritize risks and stop threats in real time across users, applications, data, and AI agents.&amp;nbsp;
+Join us as we scale: take on ambitious technological challenges and shape the next generation of enterprise security at a company trusted by thousands of organizations worldwide.&amp;nbsp;
+&amp;nbsp;Cato Networks is seeking a NOC Engineer to join the team. In this critical role, you will be monitoring, supporting, and providing advanced troubleshooting of a large complex data network infrastructure by using network monitoring and management tools. You will work closely with teams from our business areas, network engineering, and management as a team representative on major incident bridges. This is a remote position based in the Philippines.Key Responsibilities
+
+Own and manage the uptime, stability, and overall functionality of the company’s production systems. This includes troubleshooting and resolving system and network issues end-to-end.
+Monitor and respond to NetOps alerts during working hours, and review/follow up on alerts triggered outside business hours as required.
+Continuously track and analyze system performance to identify risks, bottlenecks, capacity constraints, and opportunities for optimization.
+Proactively mitigate outages and system malfunctions to prevent customer impact. When necessary, prepare clear and prioritized escalations to the relevant Development teams.
+Coordinate with third-party service providers (e.g., carriers, SMS providers, IX providers, and other vendors) to resolve network and system-related issues.
+Provide advanced (higher-tier) technical support to internal Customer Support teams (T1–T3).
+Design, implement, and maintain dashboards and alerting mechanisms to ensure system visibility and operational awareness.
+Serve as a technical focal point for Customer Support and Field Engineering teams by understanding business use cases and translating them into operational requirements.
+Contribute to building, improving, and expanding NetOps ownership, processes, documentation, and operational best practices.
+
+Role Scope
+
+The role is primarily driven by automated system alerts requiring investigation, troubleshooting, and escalation when necessary.
+The role also involves handling customer-impacting issues escalated by the Customer Support organization.
+In addition to reactive tasks, the position includes ongoing projects and operational initiatives to be managed during working hours.
+
+Required Skills &amp;amp; Experience
+
+Strong experience in network architecture, cloud architecture, and security architecture.
+Deep knowledge of TCP/IP networking, routing, firewalls, proxy servers, and related technologies.
+Strong ability to analyze system and application logs to identify root causes of issues.
+Advanced troubleshooting and problem-solving skills with the ability to diagnose complex network and system incidents.
+Experience working in a Cloud or SaaS technology environment.
+Excellent written and verbal communication skills, with the ability to clearly document findings and communicate with cross-functional teams.
+Ability to work effectively in a fast-paced, dynamic environment and manage multiple concurrent projects and incidents simultaneously.
+
+
+To apply: https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 18 Nov 2026 11:31:11 +0000</pubDate></item><item><title>G-P: Software Engineer II</title><link>https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: India
+    URL: https://www.g-p.com
+
+
+About Us
+Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, we’re dedicated to breaking down barriers to global business and creating opportunities for everyone, everywhere.
+Our diverse, remote-first teams are essential to our success. We empower our Dream Team members with flexibility and resources, fostering an environment where innovation thrives and every contribution is valued and celebrated.
+The work you do here will positively impact lives around the world. We stand by our promise: Opportunity Made Possible. In addition to competitive compensation and benefits, we invite you to join us in expanding your skills and helping to reshape the future of work.
+At G-P, we assist organizations in building exceptional global teams in days, not months—streamlining the hiring, onboarding, and management process to unlock growth potential for all.
+About the Company
+G-P is the world’s first agentic Global Employment Platform built to turn global HR and compliance into a growth engine. We’ve distilled 14+ years of legal and HR expertise into a single, secure tech stack that supports compliant employment in 180+ countries — allowing you to stop managing complexity and start driving revenue. Our technology is engineered to adapt entirely to you — designed to support you at every stage of your growth journey, and integrate securely with the systems you already use. By embedding global labor law intelligence directly into every cross-border workflow, we empower you to scale your workforce in minutes, protect your business from liability, and operate with the agility of a local competitor — anywhere on Earth.&amp;nbsp;
+&amp;nbsp;
+About this Position
+We are looking for a mid-level Software Engineer II to design, build, and scale our AI powered product features with agentic experiences using AI agents and multi-agent workflows. Operating at the crossroads of Agentic AI and full-stack product engineering, you will harness the latest foundation or purpose-fit models and modern agent frameworks to resolve intricate business challenges.
+&amp;nbsp;
+What you will do:
+
+Design, build, and operate production AI features across the stack (APIs, services, and product UI) using modern cloud architectures
+Design and implement agentic systems: tool-calling agents, multi-step workflows, and multi-agent orchestration patterns with guardrails, authz, rate limits, retries, fallbacks, and safe human-in-the-loop paths
+Own quality loops: offline/online evals, benchmarks, regression sets, prompt/version management, A/B or canary rollouts, and continuous improvement of evals, accuracy, latency, and cost
+Instrument AI systems for production: tracing, token/cost metrics, failure taxonomy, grounding/hallucination signals, and operational runbooks
+Collaborate with Product and UX to translate ambiguous use cases into shippable, measurable outcomes
+Contribute to shared AI platform patterns (agent frameworks, RAG/retrieval, memory, tool registries, evaluation harnesses) and evolve the SDLC for AI delivery
+
+&amp;nbsp;
+What we're looking for:
+
+3+ years building Agentic / SaaS / enterprise software in distributed teams
+Strong full-stack foundations: Python, TypeScript, React, Node.js, APIs, and modern databases
+Hands-on experience with AWS Bedrock, AgentCore, Strands Agents SDK (or comparable frameworks like LangGraph, CrewAI, or Claude Agent SDK), including function/tool calling, structured outputs, and streaming responses.
+Deep practical understanding of multi-agent orchestration, context management, and API integrations across models.
+Hands-on experience shipping, scaling and improving AI applications in production (LLM apps, RAG, copilots, or agent workflows)
+Working knowledge of agent design: tools/function calling, state/memory, orchestration graphs, and failure handling
+Familiarity with cloud architectures (AWS preferred) and shipping services with CI/CD, monitoring, and secure defaults
+Startup / high-growth experience desirable
+
+
+
+
+
+
+
+
+
+
+
+
+Our ranges are established using objective market benchmarking data for this level of work. Final placement within the range is determined by gender-neutral criteria, including the candidate's relevant skills, experience, and specific qualifications for the role.
+Actual compensation for this position may vary and will depend on multiple factors such as relevant qualifications, experience, education, and geographic location. For Full-Time Regular Employees, this position is also eligible for additional compensation as follows:
+
+Sales Roles: This position is eligible for a commission structure in addition to base salary.
+Non-Sales Roles: This position is eligible for an annual bonus which is paid dependent on various factors, including and without limitation, individual and company performance in addition to base salary.
+
+Benefits&amp;nbsp;
+
+G-P values its employees and offers excellent benefits and perks including generous paid parental leave, flexible time off, spending accounts, medical insurance, dental insurance, vision insurance, sabbatical after 5 years and more.
+
+&amp;nbsp;
+
+Individuals residing, or applying to work, in the&amp;nbsp;United States: California or Philadelphia,&amp;nbsp;Pennsylvania,&amp;nbsp;please review the following additional information:G-P will consider qualified applicants with arrest or conviction records in accordance with the California Fair Chance Act, Los Angeles City Fair Chance Act Ordinance, Los Angeles County Fair Chance Act Ordinance, and San Francisco Fair Chance Act Ordinance. Los Angeles applicants can review additional information regarding the Los Angeles City Fair Chance Act here:&amp;nbsp;Fair Chance Initiative for Hiring Ordinance, and Philadelphia applicants can review information pertaining to Philadelphia’s Fair Criminal Record Screening Standards Ordinance here:&amp;nbsp;Fair Chance Poster. Any consideration of a candidate’s background check with arrest or conviction records will include an individualized assessment based on the factors required by applicable law, including the candidate’s specific record and the duties and requirements of the specific job.
+
+
+
+
+
+
+
+
+
+
+
+
+G-P. Global Made Possible.
+G-P is a proud Equal Opportunity Employer, and we are committed to building and maintaining a diverse, equitable and inclusive culture that celebrates authenticity. We prohibit discrimination and harassment against employees or applicants on the basis of race, color, creed, religion, national origin, ancestry, citizenship status, age, sex or gender (including pregnancy, childbirth, and pregnancy-related conditions), gender identity or expression (including transgender status), sexual orientation, marital status, military service and veteran status, physical or mental disability, genetic information, or any other legally protected status.
+G-P also is committed to providing reasonable accommodations to individuals with disabilities. Individuals with disabilities are encouraged to apply for these positions. If you need an accommodation due to a disability during the interview process, please contact us at careers@g-p.com.
+&amp;nbsp;
+
+To apply: https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 18 Nov 2026 11:31:09 +0000</pubDate></item><item><title>Lightbox Animation: Render Wrangler</title><link>https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Córdoba, Andalusia, Spain
+    URL: https://lbox.es
+
+
+Your mission
+Knock, knock...Any Lightboxer in the room?If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go!We are looking for a talented ​Render&amp;nbsp;​Wrangler&amp;nbsp;with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!!​You will be responsible for monitoring and optimizing the rendering processes on the farm, ensuring that it is working at full capacity.First of all, you're probably interested in knowing that...we offer 100% remote work!
+WE NEED YOU TO BE ABLE TO DO:
+Drive the design and implementation of a comprehensive farm prediction and management system that seamlessly integrates with production databases, pipeline tools and farm management software.When artists submit completed data for rendering, prioritize work and allocate machines.Monitor the computers to make sure there are no technical or computer problems, to ensure that input and output of data across various file systems flows smoothly and successfully output.Big sense of organization, including managing materials, data movement to allocate disk space in an efficient way, naming files, allocating to servers.Manage jobs following production’s needs.Report any issue or error and make recommendations to the artist.Communicate with various artists across different departments.Strong troubleshooting skills.Ability to work autonomously and independently in a fully remote environment, with that comes the supreme individual responsibility to prioritize and manage multiple tasks and maintain your own initiative.Excellent communication skills.Great team player, create a collaborative and welcoming environment.Proven ability to meet deadlines, prioritize workload and within budgets, adhere to the production schedule and deliver completed assignments on time.Align with the style, sensibility of the project and the Director vision.WE WILL MAKE THE PERFECT MATCH IF YOU HAVE:Experience in rendering from either animation TV series or feature animation movie is a plus.Deep knowledge of Maya and Arnold.Knowledge of Nuke and Houdini is a plus.Ability to take feedback constructively and implement it effectively, to reach the quality desired.Anticipation and quick reaction for problem solving.Demonstrate great autonomy and proactivity in your work.Great attention to detail.Outstanding interpersonal and collaborative skills.Do you think we fit? Well, keep reading.
+WHAT WILL YOU FIND AT LIGHTBOX?
+We have a GREAT TEAM, taking animation to another level!Our pillars are:Strong passion: We are proactive with a positive working attitude, we continue to create successful films that conquer children and adults, so we need the motivation and energy of the best creative minds.Behind the scenes: Lightbox has an exciting mission: to bring incredible stories to life! We are happy and proud with giving the best possible value to the projects and continue achieving success.Be a Lightboxer: We need good teammates who are generally cool people and natural collaborators. Where everyone truly helps each other to grow. We love team and fun plans to disconnect and have a good time.​DURING THE TRIP WE CAN OFFER YOU:We are big fan of ensuring a "people first" company culture, with a good work-life balance for our employees.100 % remote work.Nice working schedule from 8h to 16h, Monday to Friday, with some flexibility.22 days working days annual holidays.Lightbox is proud to be an equal opportunity employer and is committed to building and promoting a diverse, equitable and inclusive workforce.Do you want to join us and help us continue creating magic cinematographic?
+About us
+If you are reading this it is because we have catched your attention!!!Yes, we are Lightbox Animation Studios; an animation studio focused on creating high-quality feature films, responsible for the successful Tadeo Jones saga.OUR MISSION:Bring incredible stories to life.Continue achieving success.PASSION:Obsessed with giving our best.We carry creativity in our DNA.TEAM SPIRIT:We are a great work team, which together achieve our objectives.You already know what we do and that we can offer you an incredible opportunity…Our team continues to grow and we are looking for the best creative minds....ANY LIGHTBOXER IN THE ROOM?We have great projects in our hands, one of them TAD 4 and we want you to be part of our next successes.What are we looking for?TO YOU! You are not afraid of challenges, you have strong motivation and energy, you like to contribute ideas and not simply execute, and you have creativity in your DNA.If you feel like you have the soul of a Lightboxer, we want to meet you!
+
+To apply: https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 18 Nov 2026 11:30:53 +0000</pubDate></item><item><title>Careerflow.ai: Code Reviewer - C++/C# (LATAM)</title><link>https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
+    URL: https://www.careerflow.ai
+
+
+About the Role: We are looking for experienced software engineers (tech lead level) who are familiar with high-quality public GitHub repositories and can contribute to this project. This role involves hands-on software engineering work, including development environment automation, issue triaging, and evaluating test coverage and qualityWhat does day-to-day look like:Analyze and triage GitHub issues across trending open-source libraries.Set up and configure code repositories, including Dockerization and environment setup.Evaluating unit test coverage and quality.Modify and run codebases locally to assess LLM performance in bug-fixing scenarios.Collaborate with researchers to design and identify repositories and issues that are challenging for LLMs.Required Skills:Minimum 3+ years of overall experienceStrong experience with at least one of the following languages: C++ / C#Proficiency with Git, Docker, and basic software pipeline setup.Ability to understand and navigate complex codebases.Comfortable running, modifying, and testing real-world projects locally.Experience contributing to or evaluating open-source projects is a plus.Nice to Have:Previous participation in LLM research or evaluation projects.Experience building or testing developer tools or automation agents.Perks of Freelancing With Us:Work in a fully remote environment.Opportunity to work on cutting-edge AI projects with leading LLM companies.Offer Details:Commitments Required: Minimum 40 hours per week with overlap of 4 hours with PST.Employment type : Contractor assignment (no medical/paid leave)Duration of contract : 2-3 weeks; [expected start date is next week]Payment: $25 per approved taskLocation : LATAMEvaluation Process (approximately 75 mins) :Assessment based review
+
+To apply: https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Tue, 17 Nov 2026 18:01:44 +0000</pubDate></item><item><title>Careerflow.ai: Code Reviewer - Golang</title><link>https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
+    URL: https://www.careerflow.ai
+
+
+About the Role:We are looking for experienced software engineers (tech lead level) who are familiar with high-quality public GitHub repositories and can contribute to this project. This role involves hands-on software engineering work, including development environment automation, issue triaging, and evaluating test coverage and qualityWhat does day-to-day look like:Analyze and triage GitHub issues across trending open-source libraries.Set up and configure code repositories, including Dockerization and environment setup.Evaluating unit test coverage and quality.Modify and run codebases locally to assess LLM performance in bug-fixing scenarios.Collaborate with researchers to design and identify repositories and issues that are challenging for LLMs.Required Skills:Minimum 3+ years of overall experienceStrong experience with at least one of the following languages: GolangProficiency with Git, Docker, and basic software pipeline setup.Ability to understand and navigate complex codebases.Comfortable running, modifying, and testing real-world projects locally.Experience contributing to or evaluating open-source projects is a plus.Nice to Have:Previous participation in LLM research or evaluation projects.Experience building or testing developer tools or automation agents.Perks of Freelancing With Us:Work in a fully remote environment.Opportunity to work on cutting-edge AI projects with leading LLM companies.Offer Details:Commitments Required: At least 4 hours per day and minimum 40 hours per week with overlap of 4 hours with PST.Employment type : Contractor assignment (no medical/paid leave)Duration of contract : 2-3 weeks; [expected start date is next week]Payment: $25 per approved taskLocation : LATAMEvaluation Process (approximately 75 mins) :Assessment based review
+
+To apply: https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Tue, 17 Nov 2026 18:01:42 +0000</pubDate></item><item><title>WeVote: Director of Content Strategy</title><link>https://weworkremotely.com/remote-jobs/wevote-director-of-content-strategy?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote
+    URL: http://wevote.us
+
+
+
+Help Shape How Millions of Voters Engage with Reliable Civic InformationWeVote is a nonpartisan civic technology nonprofit dedicated to increasing voter participation through innovative digital tools and trusted voter education resources. As a Fast Forward nonprofit technology grantee, WeVote empowers voters with the information they need to make informed decisions and participate confidently in democracy.We are seeking a strategic and innovative Director of Content Strategy to lead the development and execution of WeVote's content vision across digital channels. This volunteer leadership role is ideal for an experienced content strategist, communications leader, digital marketer, or media professional who is passionate about civic engagement and audience growth.As Director of Content Strategy, you will define how WeVote communicates with voters, volunteers, supporters, and stakeholders through impactful content initiatives. You will oversee content planning, messaging strategy, editorial priorities, audience engagement efforts, and cross-functional collaboration to expand WeVote's reach and influence.What You'll DoDevelop Content StrategyCreate and lead a comprehensive content strategy that aligns with WeVote's mission, organizational goals, audience needs, and voter engagement objectives.Drive Audience Growth &amp;amp; EngagementIdentify opportunities to expand audience reach, increase engagement, and strengthen relationships with voters, volunteers, donors, and supporters through strategic content initiatives.Lead Content PlanningOversee content roadmaps, editorial calendars, and campaign planning across blogs, newsletters, voter education resources, thought leadership content, and digital communications.Shape Organizational MessagingDevelop messaging frameworks and content guidelines that ensure consistency across all channels while reinforcing WeVote's nonpartisan mission and brand voice.Collaborate Across TeamsPartner with leaders across Product, Political Data, Communications, Marketing, Partnerships, and Volunteer Recruitment to identify content opportunities and align messaging efforts.Analyze Content PerformanceMonitor content effectiveness, audience behavior, engagement metrics, and communication trends to continuously improve content strategy and impact.Lead Content ContributorsProvide strategic guidance and leadership to volunteer writers, editors, researchers, content creators, and communications team members.Support Thought Leadership InitiativesHelp position WeVote as a trusted leader in civic technology, voter education, and democratic participation through compelling storytelling and content innovation.What We're Looking ForContent Strategy Experience3+ years of experience in content strategy, communications, digital marketing, content leadership, audience development, media, publishing, or related fields.Strategic ThinkingDemonstrated ability to create and execute content strategies that drive awareness, engagement, audience growth, and organizational impact.Audience &amp;amp; Engagement ExpertiseExperience understanding audience needs, developing content journeys, and optimizing content performance across digital channels.Strong Communication SkillsExceptional writing, editing, messaging, and storytelling abilities with the ability to translate complex topics into clear, accessible content.Data-Informed Decision MakingComfortable using content analytics, engagement insights, and performance metrics to guide strategic decisions.Cross-Functional LeadershipExperience collaborating with diverse stakeholders and managing projects across multiple teams and initiatives.Mission AlignmentPassion for democracy, civic engagement, voter education, and leveraging content to create meaningful social impact.Self-Starter MentalityAbility to thrive in a remote, volunteer-driven environment while independently driving strategic initiatives forward.Why Join WeVote?Help shape how millions of voters access and engage with trusted civic information.Lead content strategy for a nationally recognized civic technology nonprofit.Build executive-level experience in digital strategy, communications, and audience development.Collaborate with mission-driven professionals in technology, media, civic engagement, and nonprofit leadership.Make a measurable impact on voter participation and democratic engagement.Position DetailsLocation: Remote (U.S.-based volunteers preferred)Time Commitment: Approximately 5–10 hours per weekCompensation: Volunteer Position* Fraud and phishing warning *&amp;nbsp;Please apply directly via our volunteering portal/ATS at&amp;nbsp;https://wevote.applytojob.com/apply. Do not apply via any other job portals, aggregators, or sites, as your information may not be secure, or the role may no longer be accepting applications. Thank you!! 
+
+To apply: https://weworkremotely.com/remote-jobs/wevote-director-of-content-strategy?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Mon, 16 Nov 2026 18:32:12 +0000</pubDate></item><item><title>Movement Labs: Senior Data Engineers</title><link>https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
     URL: https://jobs.workable.com/company/sx6tzFKwyUTPcquYzQkRFu/jobs-at-movement-labs
 
 
@@ -786,56 +869,4 @@ To apply: https://weworkremotely.com/remote-jobs/proarch-data-platform-architect
 ESSENTIAL JOB FUNCTIONSPartner with product owners, product managers, business stakeholders, and SMEs to elicit, analyze, validate, and document functional and non-functional needs, business rules, product requirements, and acceptance criteria.Translate product objectives and business needs into clear, actionable user stories, acceptance criteria, supporting documentation, and technical specifications that are ready for Agile delivery teams.Analyze complex business and technical issues, existing system logic, dependencies, and opportunities to improve product outcomes, operational performance, and member or stakeholder experience.Support product teams in defining scope, sequencing work, and clarifying requirements based on user needs, business value, system dependencies, existing architecture, and enterprise technology direction.Conduct impact analysis and assessments for proposed product changes to evaluate system dependencies, risks, effort estimates, and traceability needs that inform prioritization, backlog refinement, and delivery planning.Map business data elements to backend data sources, using SQL skills for accurate querying, validation, and source-to-target mapping.Create and maintain lightweight, fit-for-purpose documentation that supports product decisions, Agile delivery, system understanding, and downstream development or testing activities; review and provide feedback on vendor designs and deliverables.Act as a liaison between product, business, engineering, architecture, and QA teams to clarify requirements, resolve questions, support backlog refinement, and ensure a shared understanding of business value, technical scope, and acceptance criteria.Support Agile delivery teams throughout discovery, sprint planning, development, testing, defect triage, user acceptance testing (UAT), release readiness, and post-release validation activities.Ensure product requirements, backlog items, and delivery artifacts adhere to BCBSRI policies, standards, and regulatory/compliance requirements (e.g., HIPAA, CMS, BCBSA).Perform other duties as assigned.  
 Bachelor’s degree in Computer Science, Information Systems, Business Administration, or related field; or an equivalent combination of education and related work experience.Three to five years of business analysis, systems analysis, or product delivery experience, working with business and product teams to define, refine, and document requirements for technology solutions Preferred Education, Additional Qualifications and Experience:Healthcare payer or health insurance industry experience.Experience with Facets or other healthcare payer adjudication systems.Experience with cloud-based platform integrations (Azure, Google Cloud, and Salesforce).Experience supporting Agile product delivery, including backlog refinement, user story development, acceptance criteria, sprint planning, and collaboration with product owners and cross-functional delivery teams.CCBA, CBAP, or PMI-PBA certification, or familiarity with BABOK / IIBA standards.Familiarity with regulatory and compliance requirements relevant to healthcare (HIPAA, CMS, BCBSA, SOC1/SOC2) Required Knowledge, Skills, and/or Abilities:Ability to elicit, analyze, and document business, user, and product requirements, including process flows, user stories, use cases, acceptance criteria, and conceptual data diagrams.Strong hands-on SQL skills for data mapping, querying, and validation across systems.Knowledge of requirements engineering, traceability matrices, and requirements management tools and techniques.Understanding of Agile delivery practices, software development lifecycles (SDLC), API and batch integration concepts, and modern web-based/client-server application design.Ability to create clear technical documentation and communicate complex technical concepts to both technical and non-technical stakeholders.Experience creating and validating Agile delivery artifacts and documentation for downstream teams, including developers, QA, deployment, operations, and product stakeholders.Proficiency with business process modeling and diagramming tools (e.g., Microsoft Visio) and the Microsoft Office suite.Strong analytical, critical thinking, and problem-solving skills, with strong business acumen and political savvy.Strong written and verbal communication, facilitation, and negotiation skills.Ability to work effectively with a wide variety of people in individual and group settings.Strong organizing and time management skills, with the ability to prioritize and respond to shifting deadlines and manage a diverse, deadline-oriented workflow.
 
-To apply: https://weworkremotely.com/remote-jobs/proarch-business-system-analyst?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 11 Nov 2026 17:00:59 +0000</pubDate></item><item><title>Lemon.io: Senior Magento Developer</title><link>https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link><description>Headquarters: New York, NY
-    URL: https://lemon.io
-
-
-Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.
-New roles for Senior Magento Engineers come in all the time, and several are open right now.
-Two ways to work with clients
-
-Contract: most roles are contract-based. You join the client’s team and work as part of it.
-Direct hire: some clients hire engineers full-time, and we support you through the process.
-
-Because companies trust our vetting, applying through Lemon.io is often a shortcut. You get to the client faster than going through their full hiring process on your own.
-What you get
-
-Competitive rate, based on your seniority and skills
-We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences.
-Flexible schedule. Work async or with a small overlap with the team’s hours.
-No micromanagement, no screen trackers
-Direct work with clients, most of them with technical backgrounds
-Ongoing support from your application through every project, plus a community of engineers from 75+ countries
-
-Who we’re looking for
-Senior Magento Developer with:
-
-3+ years of commercial experience with Magento/Adobe Creative Suite
-3+ years of commercial experience with PHP
-
-&amp;nbsp;
-
-You own problems end-to-end: you spot the issue, design and build the solution, and ship it to production
-You can show the business impact of your work with concrete results (e.g., faster processing, lower costs, more users, fewer incidents)
-Advanced English: you discuss business tasks, explain your decisions, raise issues early, and present yourself and your results well on client calls
-You work full-time remotely and deliver without supervision
-You onboard quickly and start shipping in your first weeks
-
-How it works
-
-Apply and complete your profile
-Verify your role
-Once approved, we match you with a project. Typical time to first project: 3 weeks
-
-Ready? Apply and join the Lemon.io community.
-NOT YOUR TECH STACK?
-We're placing Senior Developers (4+ yrs commercial experience) across AI Agent Architecture, AI Automation Architecture, AI Engineering, Site Reliability Engineering, Platform Engineering, Enterprise Software Engineering,&amp;nbsp;React &amp;amp; Python, React &amp;amp; Golang, Golang, React &amp;amp; Java, React &amp;amp; Ruby, Ruby, PHP &amp;amp; Vue, Vue &amp;amp; Node.js, React &amp;amp; .NET, Android &amp;amp; iOS, iOS &amp;amp; Swift, Flutter &amp;amp; Firebase, Solutions Engineer, Blockchain (Ethereum/Ethers.js/Wagmi/Viem/Solana), Angular &amp;amp; Node.js, Vue &amp;amp; .NET, Python &amp;amp; Vue, DevOps, MLOps, Data Science, Angular &amp;amp; PHP, Angular &amp;amp; .NET, Symfony &amp;amp; React, Symfony &amp;amp; Vue, Symfony &amp;amp; Angular, Python, Symfony &amp;amp; JavaScript &amp;amp; Next.js &amp;amp; TypeScript, Data Analysis, React &amp;amp; PHP, Data Engineering, Project Management, Product Management, QA Automation, QA Manual, Embedded Software Engineering, React Native &amp;amp; Node, React Native &amp;amp; React, React Native &amp;amp; Ruby, React Native &amp;amp; Python, WordPress, Android, Angular, Python &amp;amp; Node, React &amp;amp; Node.js, Node &amp;amp; TypeScript, Java &amp;amp; Spring, Svelte &amp;amp; Python, Svelte &amp;amp; Node.js, Svelte &amp;amp; TypeScript, Rust, Shopify &amp;amp; JavaScript, Vue &amp;amp; Nuxt, PHP &amp;amp; Laravel, UI/UX Design, Animation, Graphic Design, React &amp;amp; Node &amp;amp; React Native, .NET &amp;amp; C#, Electron, Scala, C++, Unreal Engine &amp;amp; C++, Python &amp;amp; LLM, Unity, or Machine Learning Engineering and more. Reach out and we'll match you.
-We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire.
-We work with developers from 75+ countries across Europe, Latin America, North America (the U.S. and Canada), selected countries in Asia (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (including Morocco and South Africa).
-
-To apply: https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs</description><pubDate>Wed, 11 Nov 2026 16:41:48 +0000</pubDate></item><item><title>Toptal: CAD scripting Expert</title><link>https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: 
-
-
-OverviewWe are building evaluation benchmarks that test whether AI agents can complete real professional work from start to finish. We are hiring expert mechanical design and CAD automation engineers to turn real, paid CAD tasks from their own work into expert-level Terminal-Bench challenges. Each task includes the files and systems it runs on, a working solution and a check that proves the result is correct.***THIS IS A TASK BASED COMPENSATION MODEL. PLEASE CHECK THE APPLICATION QUESTIONS FOR MORE DETAILS.***Responsibilities• Design expert-level Terminal-Bench tasks by turning real, paid mechanical CAD work from your own experience into challenges an AI agent must solve end to end.• Define each task precisely, including the files, systems and environment it runs on, so an AI agent can attempt it without ambiguity or hidden assumptions.• Write a working reference solution using scripted CAD, such as FreeCAD or CadQuery Python, that rebuilds parametric parts correctly after parameters change.• Build automated checks and tests that prove the result is objectively correct, covering geometry, dimensions, tolerances and file outputs such as STEP or IGES.• Calibrate difficulty so each task takes an expert about 60-75 minutes to solve, and explain how a real-world mistake would be caught by the checks.• Iterate on tasks based on reviewer feedback, documenting the design intent, tools, data and rules used so others can reproduce and validate your work.Skills/Experience• 3+ years designing real mechanical parts that were manufactured or shipped, doing the hands-on work yourself (not only studying, selling, managing or teaching it)• Hands-on CAD work within the last 3 years, with the ability to name the systems, tools, data and rules you used• Builds or modifies designs through scripts (FreeCAD or CadQuery Python, OpenSCAD, Onshape FeatureScript), not only through GUI work• Reads engineering drawings, tolerances and GD&amp;amp;T, and can explain how a design mistake would be caught• Technical fluency with Python or another language and the command line, plus files such as CSV/JSON, APIs or databases• Availability to start around early November 2026 and take on tasks on a flexible, task-based scheduleNice-to-have• Parametric design-intent experience• Open-source hardware contributions or projects• Docker and Git experience• Experience writing automated tests• Experience with SolidWorks, Fusion or Onshape APIs and STEP/IGES workflowsProcess• Task-based vetting: you complete a vetting task instead of an interview• Paid per task, with each task taking about 60-75 minutes to solve• Flexible, task-based work cadence, with an expected start around early November 2026
-
-To apply: https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Mon, 09 Nov 2026 13:57:42 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/proarch-business-system-analyst?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 11 Nov 2026 17:00:59 +0000</pubDate></item></channel></rss>
