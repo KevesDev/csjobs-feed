@@ -188,54 +188,451 @@ We’re excited to hear from you! ❤
 Kindly submit a complete and thoughtful application, including relevant links that help verify your work experience and identity. Applications with missing or insufficient information will not move forward in the review process.
 Our team carefully reviews every complete submission, and we truly appreciate the time and effort you put into applying! :)
 
-To apply: https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Mon, 16 Nov 2026 15:09:29 +0000</pubDate></item><item><title>Lemon.io: Senior Magento Developer</title><link>https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link><description>Headquarters: New York, NY
-    URL: https://lemon.io
+To apply: https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Mon, 16 Nov 2026 15:09:29 +0000</pubDate></item><item><title>Airbnb: Engineering Manager, Marketing Technology</title><link>https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States - Remote
 
 
-Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.
-New roles for Senior Magento Engineers come in all the time, and several are open right now.
-Two ways to work with clients
+Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.THE COMMUNITY YOU WILL JOIN
+Airbnb's Marketing Technology organization builds the infrastructure that powers how we reach and connect with guests and hosts around the world - from audience segmentation and campaign orchestration to last-mile delivery and real-time insights. Our engineers work at the intersection of scale, reliability, and product impact, building platforms that carry billions of messages each year across email, SMS, push, and WhatsApp. We are deeply committed to building AI-natively: agents and LLM-powered automation are becoming core to how we build, operate, and improve our systems.
+You'll lead two closely partnered teams that together own Airbnb's communications platform end to end. The Orchestration team builds the systems that let marketing and product teams design and run personalized, event- and list-triggered customer journeys at Airbnb scale. The Delivery team owns the last mile - routing every notification through the right provider, tracking it to a terminal state, and managing contact preferences and vendor relationships. Both teams collaborate deeply with audience segmentation, content, ML, and data engineering teams, as well as product partners across the company.
+THE DIFFERENCE YOU WILL MAKE
+As the Engineering Manager for this team, you will be the primary technical leader for the systems that decide whether a message reaches a guest or host and when. You'll set the technical direction, own roadmap execution, and build the kind of team culture where engineers grow and do the best work of their careers, including through deep, genuine adoption of AI-native engineering practices.
+The platform is mid-transformation. We are consolidating legacy and next-generation messaging flows onto a single unified path, moving platform health from component metrics to business-impact signals such as campaign delivery SLAs and burn rate, and building end-to-end observability so any owner, human or agent can answer "what happened to notification X for user Y" in minutes. At the same time, both teams are standing up agentic capabilities: an agent-driven orchestration layer, end-to-end lifecycle testing agents, smart notification scheduling, and AI-assisted on-call triage. You will be the leader who ensures these systems ship with the rigor, reliability, and operational maturity that production-grade messaging and agentic systems demand.
+Your leadership will directly determine how reliably Airbnb communicates with its community, how confidently partner teams can build on the platform, and how effectively this team leads Marketing Technology's shift toward AI-native engineering.
+A TYPICAL DAY
 
-Contract: most roles are contract-based. You join the client’s team and work as part of it.
-Direct hire: some clients hire engineers full-time, and we support you through the process.
+Lead planning, roadmap reviews, and cross-team syncs for Delivery and Orchestration, keeping delivery on track and stakeholders well-informed
+Run 1:1s with engineers across both teams, with intentional focus on career growth, technical skill development, and early identification of blockers
+Serve as the primary engineering point of contact for cross-team dependencies - fielding requests from product teams across Airbnb and making clear, reasoned prioritization calls
+Partner with the Product Manager to sequence the roadmap across journey orchestration, bulk campaign sends, and delivery infrastructure
+Drive technical strategy for end-to-end observability and SLA-driven delivery: campaign-level delivery tracking, health-gated ramping, dynamic pacing against budgets, and automatic provider failover
+Oversee the design, delivery, and operational health of production agentic systems: agent-driven orchestration, lifecycle testing agents, smart scheduling, and LLM-assisted on-call triage
+Champion AI-native development practices across both teams - from AI-assisted coding and review to agents in CI/CD, on-call response, and delivery anomaly detection
+Own the health and operational maturity of both teams: daytime and 24/7 on-call programs, blameless incident retrospectives, SLO definitions, runbook quality, and third-party messaging vendor escalations
+Represent the communications platform in org-wide planning cycles and contribute to the broader Marketing Technology engineering strategy
 
-Because companies trust our vetting, applying through Lemon.io is often a shortcut. You get to the client faster than going through their full hiring process on your own.
-What you get
+YOUR EXPERTISE
+Required
 
-Competitive rate, based on your seniority and skills
-We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences.
-Flexible schedule. Work async or with a small overlap with the team’s hours.
-No micromanagement, no screen trackers
-Direct work with clients, most of them with technical backgrounds
-Ongoing support from your application through every project, plus a community of engineers from 75+ countries
+5+ years of software engineering experience, with 4+ years in an engineering management role leading platform or infrastructure teams
+Demonstrated AI-native engineering mindset - you use AI tools daily in your own work, have led teams in genuinely adopting AI-assisted development, and have strong opinions about where agents add real leverage vs. hype
+Experience leading teams that have designed, built, and operated production-grade agentic systems - autonomous or semi-autonomous agent pipelines, LLM-orchestrated workflows, or multi-agent architectures handling real production traffic
+Strong technical foundation in high-throughput distributed systems: event-driven architectures, message queues and streaming (Kafka or similar), workflow orchestration engines (Temporal or similar), and multi-provider integrations - able to engage credibly in architecture and design conversations
+Track record of running reliable, customer-facing production services with defined SLOs, including on-call programs, incident management, and operational excellence across teams of varying size and seniority
+Demonstrated experience managing engineers across a range of seniority levels, including early-career engineers, with a track record of meaningful career growth outcomes
+Experience owning cross-team platform relationships: managing inbound dependency requests, negotiating priorities, and communicating commitments with confidence
+Track record of delivering complex, multi-quarter technical roadmaps - including large-scale migrations or legacy system consolidations - in fast-moving environments
 
-Who we’re looking for
-Senior Magento Developer with:
+Preferred
 
-3+ years of commercial experience with Magento/Adobe Creative Suite
-3+ years of commercial experience with PHP
+Experience with notification, messaging, or communications infrastructure at scale - email, SMS, push, or WhatsApp delivery.
+Experience with customer journey orchestration, marketing automation, or lifecycle messaging platforms
+Hands-on familiarity with agent frameworks and orchestration tooling (e.g., LangGraph, CrewAI, Autogen, Temporal, or similar) and practical knowledge of where these systems break down in production
+Experience building end-to-end observability and business-impact alerting for multi-hop asynchronous pipelines
+Experience managing teams that own 24/7 on-call rotations and production services with external SLAs or vendor dependencies
 
+YOUR LOCATION
+This role is eligible for remote work within the United States. Employees may optionally use any of our US office locations. We expect team members to be available during core collaboration hours in their time zone and to participate in occasional onsite gatherings as the team and org schedule them, typically 2–4 times per year.
+OUR COMMITMENT TO INCLUSION &amp;amp; BELONGING
+Airbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.How We'll Take Care of You:
+Our job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits. &amp;nbsp;Pay Range$212,000—$265,000 USDHow We'll Take Care of You:
+Our job titles may span more than one career level. This role may also be eligible for sales incentives, equity, benefits, and Employee Travel Credits.Pay Range$212,000—$265,000 USDHow We'll Take Care of You:
+Our job titles may span more than one career level. The actual hourly rate is dependent upon many factors, such as: education, experience, and skills. The hourly rate is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits.&amp;nbsp;Pay Range$212,000—$265,000 USDHow we’ll take care of you:
+Our job titles may span more than one career or degree level. This role may also be eligible for benefits and Employee Travel Credits.&amp;nbsp;Pay Range$212,000—$265,000 USD&amp;nbsp;
+Reasonable Accommodations: We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.
+A Note on Recruiting Scams: Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @airbnb.com or @ext.airbnb.com email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing.&amp;nbsp; We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.
 &amp;nbsp;
 
-You own problems end-to-end: you spot the issue, design and build the solution, and ship it to production
-You can show the business impact of your work with concrete results (e.g., faster processing, lower costs, more users, fewer incidents)
-Advanced English: you discuss business tasks, explain your decisions, raise issues early, and present yourself and your results well on client calls
-You work full-time remotely and deliver without supervision
-You onboard quickly and start shipping in your first weeks
+To apply: https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Thu, 19 Nov 2026 06:01:14 +0000</pubDate></item><item><title>Airbnb: Engineering Manager, External Search &amp; AI Optimization</title><link>https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote - USA
 
-How it works
 
-Apply and complete your profile
-Verify your role
-Once approved, we match you with a project. Typical time to first project: 3 weeks
+Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.The Community You Will Join:
+The Growth Platform (Marketing Technology) team’s vision is to drive long term sustainable growth for the Airbnb community. Our mission is to build best-in-class agentic systems, and capabilities to support the growth of all Airbnb products, current and future.&amp;nbsp;
+The External Search &amp;amp; AI Optimization team's mission is to make Airbnb the most visible and trusted destination wherever people search for travel, from traditional search engines to AI answer engines and assistants. We build landing pages, structured content, and platform that help travelers discover stays, experiences, and services across hundreds of thousands of destinations and a broad range of languages and locales. As a product, infrastructure, and growth team within Marketing Technology, we own our stack end to end: CDN, frontend, backend, data pipelines, and AI agents. We partner closely with Product, Design, Marketing, and Data Science, as well as engineering teams across the company, to grow Airbnb's visibility, organic traffic, and bookings.
+The Difference You Will Make:
+As the Engineering Manager for External Search &amp;amp; AI Optimization, you will lead a team of engineers, from early-career to staff, working across frontend, backend, and data. You will own the engineering strategy and roadmap as travel discovery expands from search results to AI-generated answers, balancing continued growth in traditional search with new investment in making Airbnb easy for AI products to read, cite, and recommend. In your first year, success means measurable growth in Airbnb's visibility, traffic, and bookings from search and AI, a single roadmap shared across functions, and a healthy team whose engineers are growing.
+A Typical Day:
 
-Ready? Apply and join the Lemon.io community.
-NOT YOUR TECH STACK?
-We're placing Senior Developers (4+ yrs commercial experience) across AI Agent Architecture, AI Automation Architecture, AI Engineering, Site Reliability Engineering, Platform Engineering, Enterprise Software Engineering,&amp;nbsp;React &amp;amp; Python, React &amp;amp; Golang, Golang, React &amp;amp; Java, React &amp;amp; Ruby, Ruby, PHP &amp;amp; Vue, Vue &amp;amp; Node.js, React &amp;amp; .NET, Android &amp;amp; iOS, iOS &amp;amp; Swift, Flutter &amp;amp; Firebase, Solutions Engineer, Blockchain (Ethereum/Ethers.js/Wagmi/Viem/Solana), Angular &amp;amp; Node.js, Vue &amp;amp; .NET, Python &amp;amp; Vue, DevOps, MLOps, Data Science, Angular &amp;amp; PHP, Angular &amp;amp; .NET, Symfony &amp;amp; React, Symfony &amp;amp; Vue, Symfony &amp;amp; Angular, Python, Symfony &amp;amp; JavaScript &amp;amp; Next.js &amp;amp; TypeScript, Data Analysis, React &amp;amp; PHP, Data Engineering, Project Management, Product Management, QA Automation, QA Manual, Embedded Software Engineering, React Native &amp;amp; Node, React Native &amp;amp; React, React Native &amp;amp; Ruby, React Native &amp;amp; Python, WordPress, Android, Angular, Python &amp;amp; Node, React &amp;amp; Node.js, Node &amp;amp; TypeScript, Java &amp;amp; Spring, Svelte &amp;amp; Python, Svelte &amp;amp; Node.js, Svelte &amp;amp; TypeScript, Rust, Shopify &amp;amp; JavaScript, Vue &amp;amp; Nuxt, PHP &amp;amp; Laravel, UI/UX Design, Animation, Graphic Design, React &amp;amp; Node &amp;amp; React Native, .NET &amp;amp; C#, Electron, Scala, C++, Unreal Engine &amp;amp; C++, Python &amp;amp; LLM, Unity, or Machine Learning Engineering and more. Reach out and we'll match you.
-We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire.
-We work with developers from 75+ countries across Europe, Latin America, North America (the U.S. and Canada), selected countries in Asia (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (including Morocco and South Africa).
+Lead, coach, and grow a team of full stack and data engineers, and create an environment where they own initiatives end to end.
+Set technical strategy and roadmap with Product, Design, Marketing, and Data Science, and keep many concurrent cross-functional projects prioritized and moving.
+Guide the team in building fast, reliable landing pages, content systems, and data pipelines that serve travelers, search crawlers, and AI agents across many languages and locales.
+Drive responsible use of LLMs to generate, translate, and improve content at scale, with strong evaluation and quality practices.
+Build the measurement and experimentation needed to show how search and AI referrals drive bookings, and communicate progress and impact to senior leadership.
+Stay close to the work through design reviews and technical deep dives, and uphold a high bar for engineering quality and reliability.
 
-To apply: https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs</description><pubDate>Wed, 11 Nov 2026 16:41:48 +0000</pubDate></item><item><title>Cato Networks: NOC Engineer</title><link>https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Manila, Metro Manila, Philippines
+Your Expertise:
+
+9+ years of relevant software engineering industry experience, including 5+ years of engineering management experience leading teams that own large-scale, user-facing systems.
+Track record of hiring, growing, and retaining a diverse, high-performing team, including staff-level engineers.
+Technical breadth across web frontend, backend services, and data pipelines, with the judgment to guide architecture decisions.
+Experience applying machine learning or LLMs in production, and using experimentation to measure impact.
+Experience driving growth for a consumer product; search engine optimization, AI answer engine optimization, or other organic growth experience is a plus.
+Strong communication and influence with technical and non-technical partners, including Product, Marketing, Data, Finance, and Legal.
+Comfort leading through ambiguity, balancing short-term business outcomes with long-term technical and team health.
+
+Preferred Qualifications:
+
+Experience with technical SEO and search engineering, including crawling, indexing, rendering, structured data, sitemaps, internal linking, and search performance optimisation.
+Understanding of how SEO and SEM work together, and how engineering can drive automation and optimisation at scale.
+GEO/AEO and optimisation for AI-powered search experiences.
+Agile Practice for AI Production: Experience with the entire AI product development lifecycle from incubation to production at scale, following agile practices in the Applied AI/ML domain.
+Infrastructure Acumen: Experience building robust testing frameworks for agent behavior validation and continuous improvement, and driving architectural requirements on agentic systems
+
+&amp;nbsp;How We'll Take Care of You:
+Our job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits. &amp;nbsp;Pay Range$212,000—$265,000 USD&amp;nbsp;
+Reasonable Accommodations: We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.
+A Note on Recruiting Scams: Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @airbnb.com or @ext.airbnb.com email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing.&amp;nbsp; We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.
+&amp;nbsp;
+
+To apply: https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Thu, 19 Nov 2026 06:01:00 +0000</pubDate></item><item><title>Intelligent Technical Solutions: Network Administrator (Remote)</title><link>https://weworkremotely.com/remote-jobs/intelligent-technical-solutions-network-administrator-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: International Falls, Minnesota, United States
+    URL: http://www.itsasap.com
+
+
+Job Description:
+The Proactive Team Network Administrator serves as a senior technical resource, responsible for managing escalations, driving automation, and ensuring high-quality proactive service delivery. This role focuses on reducing operational noise through automation, maintaining robust documentation, and mentoring technicians to elevate technical performance and client satisfaction.
+Job Responsibilities:
+Proactive Monitoring &amp;amp; Alerts
+
+Design, implement, and refine processes for handling proactive service alerts (patching, disk space, antivirus, hardware/software alerts).
+Ensure alerts are actionable, efficient, and tied to measurable KPIs.
+Proactively address recurring issues to minimize escalations and maintain high service standards.
+
+Mentorship &amp;amp; Escalation Support
+
+Serve as a Tier 3 escalation point for technicians, engineers, and operational teams.
+Partner with Team Leads and managers to identify skill gaps and develop technicians into Tier 2-level engineers.
+Deliver technical training, knowledge-sharing sessions, and hands-on guidance to improve technical competency across teams.
+
+Automation &amp;amp; Scripting
+
+Develop and maintain automation scripts and tools to reduce manual workloads.
+Lead adoption of automation best practices across the team.
+
+Documentation
+
+Create and maintain SOPs, knowledge base entries, and technical guidelines.
+Ensure documentation meets internal standards and industry best practices.
+
+Collaboration &amp;amp; Strategy
+
+Partner with the Proactive Service Manager and operations leaders to align technical initiatives with business objectives.
+Collaborate cross-functionally to ensure seamless integration of proactive solutions.
+
+Job Qualifications:
+Required:
+
+Demonstrated technical leadership experience within an IT services, cybersecurity, systems administration, network administration, or similar technical support environment.
+Proven expertise in handling Tier 3 escalations across diverse server environments, including setup, configuration, administration, and troubleshooting.
+Strong experience administering Windows Server environments, including Active Directory, Group Policy, DNS, DHCP, and related infrastructure services.
+Strong background in networking, with hands-on experience configuring and troubleshooting VPNs, VLANs, firewalls, switches, and network connectivity issues.
+Experience supporting and troubleshooting virtualization platforms, including VMware vSphere and/or Microsoft Hyper-V.
+Experience supporting and administering Microsoft 365 environments.
+Demonstrated ability to develop, maintain, and manage technical documentation, standards, and operational procedures.
+Excellent problem-solving, root-cause analysis, and technical project leadership skills.
+Strong interpersonal and communication abilities to mentor technicians and collaborate effectively across teams.
+Minimum of five years of experience in IT support, systems administration, network administration, or a related technical role.
+Working knowledge of scripting and automation technologies such as PowerShell, Python, Bash, or similar tools.
+
+Preferred:&amp;nbsp;
+
+Experience working within a Managed Service Provider (MSP) or Managed Security Service Provider (MSSP) environment
+Hands-on administration with ConnectWise PSA and RMM platforms.
+
+Job Requirements:
+
+A home office set up that meets the following:
+
+
+
+Computer: A working computer with a minimum of 8GB RAM and one of the following:
+
+Windows 11 with an Intel i5 or i7 (8th generation or newer), or
+AMD Ryzen 5 or 7 (2000 series or newer), or
+macOS 12 or newer.
+
+Internet: Stable internet connection with at least 25 Mbps download and upload speeds.
+Audio Equipment: A quality headset with a noise-cancellation feature for meetings.
+Mobile Device: A smartphone capable of installing the Microsoft Authenticator app.
+Webcam: An HD webcam for video calls.
+2nd Monitor&amp;nbsp;
+UPS (Uninterruptible Power Supply) if using a desktop (Not needed if using a laptop)
+
+
+
+A very strong cultural fit the ITS way (Our core values will be discussed during the interview)&amp;nbsp;
+Excellent command of the English language both spoken and written&amp;nbsp;
+Able to work full time 40 hours a week:
+
+Reactive -&amp;nbsp;Normal Business hours from&amp;nbsp;8:00AM to 5:00PM, Pacific Standard Time (PST) from Monday to Friday.
+Proactive -&amp;nbsp;Schedule will be finalized after the training period, with shifts outside the regular business hours.
+
+Able to pass our online behavior and cognitive assessments.&amp;nbsp;
+Preferably have at least 2 of the following certifications: CompTIA A+, CompTIA Network+, CompTIA Security+, 3cx Basic Certified Engineer.
+Able to provide NBI Clearance (for PH applicants).
+
+Compensation:
+Pay rate starts at&amp;nbsp;$14.37/hr&amp;nbsp;and may vary by experience and location.
+Benefits:
+
+Comprehensive Health Plans / HMO (Employee &amp;amp; Dependent/s)
+Life Insurance
+Flexible Benefit Reimbursement (Dental/Vision/Mental Health/Wellness/Government Contributions)
+Paid Time Off (starts at 15 days per year)
+Maternity/Paternity Leave
+Paid US Holiday
+Night Shift Bonus
+Health &amp;amp; Wellness Program
+Company-paid training and certification
+
+&amp;nbsp;
+Fraud Alert – Recruitment Scams
+Intelligent Technical Solutions (ITS) has been made aware of fraudulent job postings and communications misrepresenting our company. Applicants are advised to exercise caution and apply only through official ITS channels.
+&amp;nbsp;
+
+ITS does&amp;nbsp;not&amp;nbsp;request payment or financial information at any stage of the hiring process.
+Sensitive personal information (e.g., Social Security numbers) will not be requested prior to a formal offer.
+We have become aware of fake profiles on LinkedIn, Facebook, and other social media platforms impersonating our employees and falsely claiming to represent our company. Please exercise caution when interacting with these accounts.
+If you receive suspicious messages or requests, do not engage. Report them to careers@itsasap.com.
+All verified job openings are posted here: https://www.itsasap.com/job-openings
+
+Skip the wait, fast-track your application and jump straight into your next big opportunity. Start your instant interview now:
+PRE-RECORDED VIDEO INTERVIEW&amp;nbsp;
+&amp;nbsp;
+
+To apply: https://weworkremotely.com/remote-jobs/intelligent-technical-solutions-network-administrator-remote?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 18 Nov 2026 11:31:34 +0000</pubDate></item><item><title>Volga Partners: AI/ML Engineer - Production AI &amp; LLM Systems (India)</title><link>https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: India
+    URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners
+
+
+AI Engineer | India&amp;nbsp;Department: Engineering&amp;nbsp;Reports To: Product &amp;amp; Engineering Leadership&amp;nbsp;Location: India - Fully Remote&amp;nbsp;Employment Type: Full-Time&amp;nbsp;Experience Level: Mid-Level&amp;nbsp;Compensation: ₹15,00,000 – ₹22,00,000 per year (15–22 LPA), commensurate with experience and technical expertise&amp;nbsp;&amp;nbsp;Position Overview&amp;nbsp;The AI Engineer at Volga Partners will design, develop, and deploy advanced, production-ready AI solutions, including Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) systems, agentic AI workflows, and intelligent automation technologies. This role requires a strong combination of AI research, hands-on model training and optimization, and software engineering expertise, with the ability to translate innovative AI concepts into scalable, reliable, and practical business applications. Working closely with software engineers, product teams, and leadership, the AI Engineer will lead the development and integration of high-performance AI solutions that solve complex business challenges, enhance operational efficiency, and deliver measurable value to our global clients.Key Responsibilities&amp;nbsp;AI System Development&amp;nbsp;Design, develop, and deploy AI systems, including LLMs, RAG, agentic workflows, and ML/DL solutions. Select appropriate models and architectures while balancing accuracy, latency, cost, and complexity. Train and fine-tune models using PyTorch or Keras, including data preparation and evaluation. Implement and benchmark research methods before adoption. Build APIs, inference pipelines, and backend integrations. Production &amp;amp; Optimization&amp;nbsp;Own evaluation of metrics and track quality, latency, and cost. Monitor, debug, and optimize AI systems post-launch. Ensure production readiness and identify regressions before they impact users. CollaborationPartner with software engineers and product teams to integrate AI into applications. Contribute to technical discussions and technical decision-making. Document architecture, implementation approaches, and key technical decisions. Research &amp;amp; Experimentation&amp;nbsp;Read and evaluate ML research papers.&amp;nbsp;&amp;nbsp;Implement promising methods and reproducing results where applicable.&amp;nbsp;&amp;nbsp;Adapt emerging techniques into production-ready systems.&amp;nbsp;&amp;nbsp;Contribute to continued innovation across AI and engineering initiatives.&amp;nbsp;&amp;nbsp;Working Relationships&amp;nbsp;The AI Engineer will collaborate with:&amp;nbsp;Engineering leadership and product teams. Software engineers and backend developers. Global AI research and development teams. Success in This Role&amp;nbsp;Success means you can build with AI and deliver reliable production solutions, not simply experiment with AI models.&amp;nbsp;You should be able to:&amp;nbsp;Deliver production-ready AI systems with measurable impact. Translate research into practical engineering solutions. Collaborate effectively across distributed teams. Document and share technical knowledge for scalability. Adapt to evolving technical and business priorities. Work Environment&amp;nbsp;This is a fully remote position based in India. Candidates should be comfortable working independently and collaborating with globally distributed teams across different time zones.&amp;nbsp;&amp;nbsp;Required Work Schedule&amp;nbsp;This AI Engineer role requires working Monday through Friday, 7:30 PM–4:30 AM or 8:30 PM–5:30 AM IST in India, depending on U.S. daylight saving time?The ability to consistently work the assigned schedule is a required and non-negotiable condition of this role. Candidates must be comfortable working overnight hours and maintaining reliable availability throughout the assigned shift.Due to project deadlines, production needs, client requirements, or other business priorities, occasional weekend availability or schedule adjustments may be required. Weekend work is not intended to be the standard schedule but flexibility to support business needs when necessary is expectedOur Hiring Process&amp;nbsp;We value your time and aim to keep our recruitment process transparent, efficient, and engaging.&amp;nbsp;1. Initial Recruiter Screening&amp;nbsp;An introductory video call with a member of our Recruiting team to discuss your background, experience, career goals, salary expectations, and any initial questions you may have about the role or Volga Partners.&amp;nbsp;2. Practical Skills Assessment&amp;nbsp;Candidates who successfully complete the initial screening will receive a practical assessment to complete asynchronously.&amp;nbsp;The assessment is designed to evaluate technical knowledge, problem-solving ability, and how you approach a real-world engineering scenario.&amp;nbsp;3. Assessment Review&amp;nbsp;Our team will review your submission against the technical requirements of the role.&amp;nbsp;Candidates who meet the required criteria will advance to the final interview stage.4. Technical / Coding Interview Candidates who pass the assessment will meet with our Engineering team to further evaluate their technical skills, experience, and AI Engineering knowledge5. Final Interview – CTO&amp;nbsp;A deep-dive conversation with our Chief Technology Officer focused on technical alignment, your assessment approach, architectural thinking, problem-solving, and overall alignment with the role and team.&amp;nbsp;
+Required Qualifications&amp;nbsp;3+ years of hands-on AI/ML engineering experience, with at least one system deployed to production. Strong NLP fundamentals, including tokenization, embeddings, classification, NER, and information extraction. Strong engineering skills across coding, Git, testing, API/system design, and debugging. Hands-on model training experience using PyTorch or Keras. Understanding generative model architectures, including Transformers and VAEs. Production experience with LLMs, including RAG, embeddings/vector databases, and prompt/evaluation design. Experience with FastAPI or similar frameworks, Docker, and at least one cloud platform such as AWS, GCP, or Azure. Ability to read ML research papers and translate ideas into working code. Preferred Qualifications&amp;nbsp;Experience with LLM fine-tuning, including LoRA and RL-based methods. SQL database knowledge. Familiarity with agent frameworks such as LangGraph or LangChain. Experience with Kubernetes, CI/CD, and model-serving infrastructure. Open-source contributions or experience reproducing research results. 
+Compensation &amp;amp; Benefits&amp;nbsp;Annual Compensation: ₹15,00,000-₹22,00,000 (15-22 LPA), based on experience and technical expertise.&amp;nbsp;&amp;nbsp;Contract and payment administration facilitated through Deel.&amp;nbsp;&amp;nbsp;90-day probationary period.&amp;nbsp;&amp;nbsp;Benefits eligibility upon successful completion of probation, including:&amp;nbsp;&amp;nbsp;Paid Time Off (PTO) in accordance with company policy.&amp;nbsp;&amp;nbsp;Holiday pay for company-observed holidays.&amp;nbsp;&amp;nbsp;Career growth and professional development opportunities.&amp;nbsp;
+
+To apply: https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 18 Nov 2026 11:31:31 +0000</pubDate></item><item><title>Siemens: Senior Power Systems Consultant</title><link>https://weworkremotely.com/remote-jobs/siemens-senior-power-systems-consultant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Berlin, Germany
+    URL: http://www.siemens.com
+
+
+
+                                        
+                    
+                        
+                                                                                                                                    
+                                    
+                                        
+                                        
+                                                                                            Who are we? Here at Siemens Grid Software, our mission is to accelerate and secure the energy transition in a sustainable and profitable way. And for that we need you! We are paving the way for autonomous grid management empowering grid operators to accelerate their digital transformation easier, faster, and at scale. By leaving behind traditional ways of tackling the net zero challenge and embracing the powerful capabilities of software and digital technology, we turn the complexity of grids into competitive advantage. No matter where power comes from or where it goes, we make sure it makes its way at every step. Find out how Siemens Grid Software is decoding the future of energy. Join our team, get inspired, and help us re-imagine the world! Siemens Grid Software’s consulting team PTI (Power Technologies International) is seeking a Senior Power Systems Consultant. This is a remote role located within the contiguous U.S. What You Will do:  Lead and perform consulting engagements related to power system analysis and design, power system dynamics and transients, generator interconnection, and grid code compliance. Manage project execution, track progress, and make adjustments as needed to maintain scope, schedule, budget, and quality objectives. Build and maintain client relationships to ensure customer satisfaction, identify client needs, and develop opportunities for additional services. Support business development activities through proposal preparation, technical approaches, project plans, budgets, schedules, and statements of work. Mentor junior consultants and support their technical and professional development. Develop automation tools and scripts to streamline repetitive tasks, improve quality, reduce errors, and increase overall efficiency. Prepare technical reports and present study results, recommendations, and technical findings to clients and industry stakeholders.  Required Qualifications:  Bachelor's degree in Electrical Engineering. 8+ years of experience in transmission planning, power system operations, generator interconnection, or power system studies. Experience performing power flow and dynamic stability analyses using PSS®E, TSAT™, TARA, PSLF™, PowerWorld, or similar software tools. Knowledge of NERC Reliability Standards and familiarity with RTO and regional transmission planning processes, criteria, and practices. Strong communication, customer engagement, presentation, and technical report writing skills. Ability to travel up to 10%.  Preferred Qualifications:  Master's degree or Ph.D. in Electrical Engineering with a specialization in Power and Energy Systems. Consulting experience within the electric utility or power industry. Experience with ERCOT and/or SPP transmission planning and generator interconnection processes. Experience with scripting and automation using Python or similar tools.  Successful Performance in this Role: In your first 12–18 months, you will:  Deliver high-quality power system studies on time and within budget. Build trusted advisor relationships with clients by providing clear, practical solutions to complex technical challenges. Successfully manage multiple consulting engagements while maintaining strong client satisfaction. Contribute to business growth through proposal development, identification of follow-on work, and expansion of existing client relationships. Identify and implement process improvements, automation tools, and best practices that improve team efficiency and quality. Provide technical guidance and mentorship to junior consultants and engineers.  Create a better #TomorrowWithUs About Siemens: We are a global technology company focused on industry, infrastructure, transport, and healthcare. From more resource-efficient factories, resilient supply chains, and smarter buildings and grids, to sustainable transportation as well as advanced healthcare, we create technology with purpose adding real value for customers. Our Commitment to Equity and Inclusion in our Diverse Global Workforce: We value your unique identity and perspective. We are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society, while ensuring that we attract the best talent based on qualifications, skills, and experiences. We welcome you to bring your authentic self and transform the everyday with us.   #GSWUS
+
+                                                                                    
+                                    
+                                                                                                                                                                    
+                                    
+                                        
+                                        
+                                                                                            You’ll Benefit FromSiemens offers a variety of health and wellness benefits to our employees. Details regarding our benefits can be found here: https://www.benefitsquickstart.com/siemens/index.htmlThe pay range for this position is $105,533 - $217,096 annually with a target incentive of 10-15% of the base salary. The actual wage offered may be lower or higher depending on budget and candidate experience, knowledge, skills, qualifications, and premium geographic location.
+                                                                                    
+                                    
+                                                                                                                                                                    
+                                    
+                                        
+                                        
+                                                                                            Equal Employment Opportunity StatementSiemens is an Equal Opportunity Employer encouraging inclusion in the workplace. All qualified applicants will receive consideration for employment without regard to their race, color, creed, religion, national origin, citizenship status, ancestry, sex, age, physical or mental disability unrelated to ability, marital status, family responsibilities, pregnancy, genetic information, sexual orientation, gender expression, gender identity, transgender, sex stereotyping, order of protection status, protected veteran or military status, or an unfavorable discharge from military service, and other categories protected by federal, state or local law.&amp;nbsp;
+EEO is the LawApplicants and employees are protected from discrimination on the basis of race, color, religion, sex, national origin, or any characteristic protected by Federal or other applicable law.&amp;nbsp;
+Reasonable AccommodationsIf you require a reasonable accommodation in completing a job application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please fill out the accommodations form by clicking on this link&amp;nbsp;Accommodation
+for disability form.&amp;nbsp;If you’re unable to complete the form, you can reach out to our AskHR team for support at 1-866-743-6367. Please note our AskHR representatives do not have visibility of application or interview status.
+Pay TransparencySiemens follows Pay Transparency laws.&amp;nbsp;Application Deadline This role will be posted for a minimum of five (5) days from the original posting date. The posting timeline may change based on applicant volume to ensure we attract and consider a strong and representative candidate pool.
+California Privacy Notice
+California residents have the right to receive additional notices about their
+personal information. To learn more, click&amp;nbsp;here.Criminal History
+Qualified applications with arrest or conviction records will be considered for
+employment in accordance with applicable local and state laws.
+                                                                                    
+                                    
+                                                                                    
+                    
+                
+
+                                        
+                    
+                        
+                                                                                                                                    
+                                    
+                                                                                    
+                                                Job ID
+                                            
+                                        
+                                        
+                                                                                            529910
+                                                                                    
+                                    
+                                                                                                                                                                    
+                                    
+                                                                                    
+                                                Posted since
+                                            
+                                        
+                                        
+                                                                                            17-Nov-2026
+                                                                                    
+                                    
+                                                                                                                                                                    
+                                    
+                                                                                    
+                                                Organization
+                                            
+                                        
+                                        
+                                                                                            Smart Infrastructure
+                                                                                    
+                                    
+                                                                                                                                                                    
+                                    
+                                                                                    
+                                                Field of work
+                                            
+                                        
+                                        
+                                                                                            Research &amp;amp; Development
+                                                                                    
+                                    
+                                                                                                                                                                    
+                                    
+                                                                                    
+                                                Company
+                                            
+                                        
+                                        
+                                                                                            Siemens Industry, Inc.
+                                                                                    
+                                    
+                                                                                                                                                                    
+                                    
+                                                                                    
+                                                Experience level
+                                            
+                                        
+                                        
+                                                                                            Experienced Professional
+                                                                                    
+                                    
+                                                                                                                                                                    
+                                    
+                                                                                    
+                                                Job type
+                                            
+                                        
+                                        
+                                                                                            Full-time
+                                                                                    
+                                    
+                                                                                                                                                                    
+                                    
+                                                                                    
+                                                Work mode
+                                            
+                                        
+                                        
+                                                                                            Remote only
+                                                                                    
+                                    
+                                                                                                                                                                    
+                                    
+                                                                                    
+                                                Employment type
+                                            
+                                        
+                                        
+                                                                                            Permanent
+                                                                                    
+                                    
+                                                                                                                                                                    
+                                    
+                                                                                    
+                                                Any Siemens location in
+                                            
+                                        
+                                        
+                                                                                                                                            
+                                                
+                                                                                                            
+                                                            United States of America
+                                                        
+                                                                                                    
+
+                                                                                    
+                                    
+                                                                                    
+                    
+                
+
+To apply: https://weworkremotely.com/remote-jobs/siemens-senior-power-systems-consultant?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 18 Nov 2026 11:31:29 +0000</pubDate></item><item><title>ProArch: Senior ServiceNow Developer</title><link>https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Pune, Maharashtra, India
+    URL: https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch
+
+
+Overview:We are seeking an experienced ServiceNow Developer with strong expertise in Strategic Portfolio Management (SPM) to design, configure, develop, and support enterprise ServiceNow solutions. The ideal candidate will have hands-on experience implementing and customizing SPM modules, integrating ServiceNow with external applications, and working closely with business stakeholders to optimize portfolio, project, and resource management processes. Key Responsibilities ·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Design, develop, configure, and maintain ServiceNow applications and workflows. Implement and support ServiceNow Strategic Portfolio Management (SPM) solutions, including: Demand Management Project Portfolio Management (PPM) Agile Development Resource Management Portfolio Planning Investment Funding Innovation Management ·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Develop and customize ServiceNow components using: Business Rules Client Scripts Script Includes UI Policies Flow Designer Integration Hub Workflows Build and maintain integrations with third-party systems using REST, SOAP, APIs, and MID Server. ·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Configure dashboards, reports, KPIs, and performance analytics for portfolio and project tracking. ·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Collaborate with business stakeholders to gather requirements and translate them into technical solutions. ·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Participate in solution design, coding, testing, deployment, and post-production support. ·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Perform platform upgrades and ensure adherence to ServiceNow best practices. Troubleshoot and resolve platform issues while maintaining system performance and scalability. ·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Create technical documentation and provide knowledge transfer to support teams.  
+·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Bachelor's degree in Computer Science, Information Technology, or related field. ·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; 10+ years of ServiceNow development experience. ·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Hands-on experience implementing and supporting ServiceNow SPM/PPM solutions.·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Strong knowledge of: JavaScript HTML/CSS ServiceNow Scripting Glide API Flow·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Designer Integration Hub Experience with ServiceNow Agile and Resource Management modules. ·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Experience developing REST/SOAP integrations. ·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Strong understanding of Agile and Waterfall project management methodologies. ·&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Ability to work independently and collaborate with cross-functional teams. 
+
+To apply: https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 18 Nov 2026 11:31:21 +0000</pubDate></item><item><title>Pipe17: Growth Marketing Engineer</title><link>https://weworkremotely.com/remote-jobs/pipe17-growth-marketing-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: 
+    URL: http://www.pipe17.com/?utm_source=linkedin&amp;amp;utm_medium=company-bio-link
+
+
+Our Commitment to Our Team
+At Pipe17, our values aren’t just words on a wall. They’re how we operate every day.
+We are a high-performance team built around&amp;nbsp;ownership, urgency, curiosity, and a strong&amp;nbsp;bias for action.
+We set bold goals, hold ourselves accountable, and move fast to solve customer problems. Every team member owns their decisions and drives outcomes. No one waits for permission.
+We operate with&amp;nbsp;urgency, but not recklessly. We focus on what matters most, take initiative, and course-correct quickly when needed. We value people who speak up, follow through, and take pride in their work.
+Curiosity is how we get better. We ask questions, challenge assumptions, and stay open to new ideas. We don’t default to “how it’s always been done.” We explore, test, and learn. That mindset helps us adapt quickly, solve harder problems, and continuously raise the bar.
+We also embrace AI as a force multiplier. We believe great operators don’t compete with AI - they partner with it. We use AI to move faster, think deeper, and remove friction from our work, while still applying human judgement, creativity, and context where it matters most. Thoughtful use of AI is part of how we scale ourselves and our impact.
+Finally, teamwork is at our core. We win together, support each other, and celebrate our shared victories. Collaboration across functions is a daily practice, not just something we talk about. We learn from each other, improve constantly, and rally around our mission: unify commerce after the buy button.
+If these values resonate with how you like to work, you’ll fit right in.Type: Individual Contributor · Location: Remote (US) · Reports to: VP MarketingExperience: 3–5 years · Target OTE: $105k–$115k
+This is a hands-on build role, and acts as the connective tissue to our cross-functional GTM team. You will work daily with Sales and Partnerships, because the programs you build feed their pipeline across mid-market brands, enterprise order management, and 3PL.
+About the role
+Pipe17’s Order Operations Platform is the connected OMS that unifies orders, inventory, products and fulfillment across selling channels (DTC, B2B, retail and agentic), ERPs and fulfillment locations. We sell a technical product to operators, their bosses and the rest of the enterprise buying group, and generic marketing does not work on them.
+We need someone who can build the systems that put the right message in front of the right account at the right moment, then run those systems without babysitting. You are part engineer, part marketer: comfortable in APIs, automation platforms, and LLM tooling, and equally comfortable judging whether a play will actually grow qualified pipeline. You will be the only person in this function, reporting directly to the VP of Marketing, with the latitude to build what does not exist yet.
+What you'll do
+Run account-based marketing execution.
+
+Build the named account lists for our enterprise and 3PL programs, and map the people inside each account.
+Keep account evidence current, built with agents rather than by hand: what each account runs, who runs it, what it costs them, and what changed.
+Run the mechanics: multi-touch sequences, executive outreach, dinner and event invitations, gifting, and follow-up.
+Own event and conference follow-up as a system. Target list and meetings booked before anyone travels, follow-up inside 72 hours.
+Give Sales and Partnerships what they need to work each account, when they need it.
+
+Build custom nurtures. Replace the single nurture track with custom paths, where treatment rises with intent and decays with time. High-intent visitors get a human fast, light engagement gets agent-drafted outreach keyed to what they did, and stalled or previously-too-small accounts get re-scored and re-contacted on a schedule.
+Own HubSpot. Own the roadmap and the admin. Fix the data model so it matches how we actually sell across three segments, clean up source attribution so we can say what produced pipeline, and build reporting the business trusts. Keep the stack small. We are not looking for someone who adds tools.
+Build the outbound engine.
+
+Build automated outbound end to end: signal detection, enrichment, sequencing, reply handling, and CRM sync, using the tools we have in house today (HubSpot, Clay, Propensity, Artisan, Gong).
+Detect the events that mean an account is in play: a replatform, an ERP migration, a 3PL change, a new channel, a second warehouse, a bad peak season, a new operations or technology leader.
+Use LLMs and agents to personalize at volume, grounded in real research about each account.
+Make it run without babysitting, and make it measurable.
+
+Must-have qualifications
+
+3+ years in marketing operations, demand gen operations, GTM operations, or revenue operations at a B2B SaaS company.
+You have built an outbound engine from scratch, and can tell us what it produced in meetings or pipeline.
+You have run account-based programs, including building the target list when it did not exist, and are familiar with implementing and enabling use of ABM platforms.
+You have built custom nurtures with differentiated paths, and can show what they did to conversion.
+Deep HubSpot. You have designed the data model around how a business sells, and you are happy doing the admin yourself.
+You build. APIs, data manipulation, LLM tooling, and real depth in automation platforms such as Clay, n8n, Zapier, or Make. You can read API docs and debug when something breaks.
+You did it unprompted. You saw the gap and shipped the fix before anyone asked.
+Commercial instinct. You understand pipeline and conversion, and why reps ignore tools that technically work.
+A doer. Comfortable as the only person in the function, with direct exposure to the founders.
+Fluent in using AI to do the work, not just to talk about it.
+
+Nice to have
+
+Experience in ecommerce, retail technology, or logistics.
+Enterprise account-based marketing into retail or supply chain buyers.
+Agents or LLM workflows in production against a pipeline outcome.
+Built the function from nothing at a Series A to C company.
+Ran a long enterprise cycle and a fast mid-market cycle in the same system.
+Supported a partner or channel motion, including partner-sourced attribution.
+
+&amp;nbsp;About Us
+Pipe17 is the AI-native Enterprise Order Operations Platform for brands and 3PLs. We replace the fragmented stack of iPaaS, middleware, and legacy OMS with one unified operational layer that manages orders, inventory, products, fulfillment, and exceptions across every channel and partner.
+With 300+ managed connectors, AI-powered workflows, and an industry-first MCP Server for agentic commerce, Pipe17 lets brands go live in weeks, scale into new channels in days, and run post-checkout operations without developer dependency or systems integrators.
+Our customers reduce operational costs by up to 85%, cut fulfillment errors by 99%, and launch new channels in days instead of months. Pipe17 is trusted by enterprise brands including Estée Lauder, Allbirds, e.l.f. Beauty, Made In Cookware, Wyze, Olly, Black Rifle Coffee Company, and Dude Wipes, as well as leading 3PLs including Ryder, FedEx, and Barrett Distribution.
+Pipe17 is a venture-funded software company headquartered in Seattle, WA with a significant presence in the San Francisco Bay Area. The company is backed by GLP Capital Partners, a leading investor in ecommerce logistics, and with Series A funding.
+
+To apply: https://weworkremotely.com/remote-jobs/pipe17-growth-marketing-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 18 Nov 2026 11:31:19 +0000</pubDate></item><item><title>Cato Networks: NOC Engineer</title><link>https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Manila, Metro Manila, Philippines
     URL: https://www.catonetworks.com
 
 
@@ -614,259 +1011,4 @@ To learn how Boulevard collects, uses, and protects personal information related
 Boulevard Labs, Inc. is an Equal Opportunity Employer committed to hiring a diverse workforce and sustaining an inclusive culture. All employment decisions at Boulevard Labs, Inc. are based on business needs, job requirements, and individual qualifications, without regard to race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, gender, sexual orientation, gender identity or expression, veteran status, or any other status protected under federal, state, or local law.
 Outside Employment DisclosureBoulevard serves the beauty, wellness, and self-care industry, and many of our employees have access to our customers' business and client data. Because of that, we ask all candidates to disclose any concurrent employment, self-employment, ownership interest, or advisory role during the hiring process, including the company name and industry. Disclosure is a normal part of our process and is not by itself a barrier to being hired.&amp;nbsp;Employees in Tier 1 Restricted Roles may not hold concurrent employment, ownership, or an advisory role with a beauty, wellness, self-care, or med-spa business, or with a company that competes with Boulevard. If you currently hold such a role, you are still welcome to apply — please raise it early with your recruiter so we can talk it through.
 
-To apply: https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 13 Nov 2026 15:58:11 +0000</pubDate></item><item><title>Sezzle: Data Engineer II, Credit Reporting</title><link>https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Turkey
-    URL: https://sezzle.com
-
-
-The salary range for this role is&amp;nbsp;$2,800 - $4,500&amp;nbsp;per month (Gross in USD)
-About Sezzle:
-With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!
-About the Role:&amp;nbsp;
-We are seeking a talented and motivated, best-in-class Data Engineer II. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. This position will own the data pipelines, transformations, and reporting processes that support accurate, complete, and timely furnishing of customer account information to credit bureaus.
-This role presents an opportunity to work in a fast-paced, high growth environment while taking hands-on ownership of a critical customer-facing data function. You will dig into account data and code, debug SQL and Python workflows, and carry issues from investigation through verified resolution. You will partner with Customer Service to resolve technical dispute escalations, with Compliance to apply approved reporting requirements, and with Engineering when a fix is needed in production services or the consumer app. We are looking for an independent problem solver who can manage recurring reporting operations while improving the systems behind them.What You’ll Do:&amp;nbsp;
-
-Own recurring credit bureau furnishing operations, including data preparation,&amp;nbsp;validation, submissions, bureau feedback, exception resolution, and&amp;nbsp;reconciliation &amp;nbsp;
-Build, maintain, and debug SQL transformations, Python scripts, and data&amp;nbsp;pipelines that produce credit reporting data
-Trace discrepancies from account activity and source records through&amp;nbsp;transformation logic to furnished outputs; identify root causes and implement&amp;nbsp;lasting fixes &amp;nbsp;
-Investigate escalations from Customer Service, explain what happened to&amp;nbsp;account data and what should be reported under approved policies, and&amp;nbsp;provide evidence to support their dispute responses &amp;nbsp;
-Identify all accounts affected by reporting defects, implement corrections and &amp;nbsp;controlled reprocessing, and verify the resulting reporting outcomes &amp;nbsp;
-Develop automated tests, reconciliations, monitoring, and alerts to catch inaccurate, incomplete, duplicate, or unexpected reporting before submission &amp;nbsp;
-Partner with Engineering on defects in production services or the consumer&amp;nbsp;app, providing reproducible examples, affected-account analysis, and clear&amp;nbsp;requirements; validate fixes through the reporting pipeline &amp;nbsp;
-Work with Compliance to translate approved reporting requirements into&amp;nbsp;technical rules and escalate ambiguous reporting scenarios &amp;nbsp;
-Document reporting logic, data lineage, procedures, and incident resolutions so the process is repeatable and can be supported by others &amp;nbsp;
-
-What We Look For:&amp;nbsp;
-
-Degree in computer science, engineering, data science, or a related quantitative discipline
-3+ years of relevant experience in data engineering or software engineering, including hands-on ownership of production data pipelines and operational workflows
-Advanced SQL skills, including complex joins, account-level reconciliation, data profiling, and troubleshooting transformation logic
-Strong Python skills, including the ability to read unfamiliar code, debug existing scripts, and implement maintainable fixes
-Demonstrated ability to independently investigate ambiguous problems, prioritize recurring operations and incidents, and carry issues through to verified resolution&amp;nbsp;
-Experience with version control, code review, automated testing, monitoring, and safe deployment and reprocessing of data workflows
-Excellent problem-solving skills, with a track record of tracing data defects across systems and preventing recurrence
-Strong business judgment and communication skills; able to explain technical findings to Customer Service and Compliance and work effectively with Engineering&amp;nbsp;
-Fluent in English
-Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.
-
-Preferred Knowledge and Skills:
-
-
-Experience with credit reporting dispute workflows, e-OSCAR, Metro 2 format, and investigating escalations from customer support teams
-
-
-Experience with dbt, Redshift, PostgreSQL, AWS, and workflow scheduling or orchestration tools
-
-
-
-Experience in consumer lending, servicing, payments, financial services, banking, fintech, or BNPL
-
-
-The Tech You’ll Work With:
-
-Python
-Redshift, PostgreSQL
-Data build tool (dbt)&amp;nbsp;
-WS, G Suite, Mac
-Coding agents Claude, ChatGPT
-
-Interview Process:
-
-Application submitted (you are here)
-Wonderlic test (30-40 min)
-Interview with recruiters (30 min)
-Online coding assessment focused on SQL, Python, and debugging
-Verbal case study interview. Walk through a credit reporting discrepancy, trace the data and code, and explain how you would correct and prevent the issue.
-Verbal behavioral interview. Share examples of independently resolving data incidents, improving reliability, and partnering with Engineering and Customer Service.
-Offer
-
-About You:&amp;nbsp;
-
-You have relentlessly high standards - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.
-You’re not bound by convention - your success—and much of the fun—lies in developing new ways to do things
-You need action - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.
-You earn trust - you listen attentively, speak candidly, and treat others respectfully.
-You have backbone; disagree, then commit - you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.
-You deliver results - you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.
-
-What Makes Working at Sezzle Awesome?&amp;nbsp;
-At Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.
-#Li-remote #Full-time
-
-To apply: https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 11 Nov 2026 17:01:13 +0000</pubDate></item><item><title>Sezzle: Senior Data Engineer, Credit Reporting</title><link>https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Turkey
-    URL: https://sezzle.com
-
-
-The salary range for this role is&amp;nbsp;$4,500 - $6,000&amp;nbsp;per month (Gross in USD)
-About Sezzle:
-With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!
-About the Role:&amp;nbsp;
-We are seeking a talented and motivated, best-in-class Senior Data Engineer. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. This position will own the data pipelines, transformations, and reporting processes that support accurate, complete, and timely furnishing of customer account information to credit bureaus.
-This role presents an opportunity to work in a fast-paced, high growth environment while taking hands-on ownership of a critical customer-facing data function. You will dig into account data and code, debug SQL and Python workflows, and carry issues from investigation through verified resolution. You will partner with Customer Service to resolve technical dispute escalations, with Compliance to apply approved reporting requirements, and with Engineering when a fix is needed in production services or the consumer app. We are looking for an independent problem solver who can manage recurring reporting operations while improving the systems behind them.What You’ll Do:&amp;nbsp;
-
-Own recurring credit bureau furnishing operations, including data preparation,&amp;nbsp;validation, submissions, bureau feedback, exception resolution, and&amp;nbsp;reconciliation &amp;nbsp;
-Build, maintain, and debug SQL transformations, Python scripts, and data&amp;nbsp;pipelines that produce credit reporting data
-Trace discrepancies from account activity and source records through&amp;nbsp;transformation logic to furnished outputs; identify root causes and implement&amp;nbsp;lasting fixes &amp;nbsp;
-Investigate escalations from Customer Service, explain what happened to&amp;nbsp;account data and what should be reported under approved policies, and&amp;nbsp;provide evidence to support their dispute responses &amp;nbsp;
-Identify all accounts affected by reporting defects, implement corrections and &amp;nbsp;controlled reprocessing, and verify the resulting reporting outcomes &amp;nbsp;
-Develop automated tests, reconciliations, monitoring, and alerts to catch inaccurate, incomplete, duplicate, or unexpected reporting before submission &amp;nbsp;
-Partner with Engineering on defects in production services or the consumer&amp;nbsp;app, providing reproducible examples, affected-account analysis, and clear&amp;nbsp;requirements; validate fixes through the reporting pipeline &amp;nbsp;
-Work with Compliance to translate approved reporting requirements into&amp;nbsp;technical rules and escalate ambiguous reporting scenarios &amp;nbsp;
-Document reporting logic, data lineage, procedures, and incident resolutions so the process is repeatable and can be supported by others &amp;nbsp;
-
-What We Look For:&amp;nbsp;
-
-Degree in computer science, engineering, data science, or a related quantitative discipline
-5+ years of relevant experience in data engineering or software engineering, including hands-on ownership of production data pipelines and operational workflows
-Advanced SQL skills, including complex joins, account-level reconciliation, data profiling, and troubleshooting transformation logic
-Strong Python skills, including the ability to read unfamiliar code, debug existing scripts, and implement maintainable fixes
-Demonstrated ability to independently investigate ambiguous problems, prioritize recurring operations and incidents, and carry issues through to verified resolution&amp;nbsp;
-Experience with version control, code review, automated testing, monitoring, and safe deployment and reprocessing of data workflows
-Excellent problem-solving skills, with a track record of tracing data defects across systems and preventing recurrence
-Strong business judgment and communication skills; able to explain technical findings to Customer Service and Compliance and work effectively with Engineering&amp;nbsp;
-Fluent in English
-Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.
-
-Preferred Knowledge and Skills:
-
-
-Experience with credit reporting dispute workflows, e-OSCAR, Metro 2 format, and investigating escalations from customer support teams
-
-
-Experience with dbt, Redshift, PostgreSQL, AWS, and workflow scheduling or orchestration tools
-
-
-
-Experience in consumer lending, servicing, payments, financial services, banking, fintech, or BNPL
-
-
-The Tech You’ll Work With:
-
-Python
-Redshift, PostgreSQL
-Data build tool (dbt)&amp;nbsp;
-WS, G Suite, Mac
-Coding agents Claude, ChatGPT
-
-Interview Process:
-
-Application submitted (you are here)
-Wonderlic test (30-40 min)
-Interview with recruiters (30 min)
-Online coding assessment focused on SQL, Python, and debugging
-Verbal case study interview. Walk through a credit reporting discrepancy, trace the data and code, and explain how you would correct and prevent the issue.
-Verbal behavioral interview. Share examples of independently resolving data incidents, improving reliability, and partnering with Engineering and Customer Service.
-Offer
-
-About You:&amp;nbsp;
-
-You have relentlessly high standards - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.
-You’re not bound by convention - your success—and much of the fun—lies in developing new ways to do things
-You need action - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.
-You earn trust - you listen attentively, speak candidly, and treat others respectfully.
-You have backbone; disagree, then commit - you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.
-You deliver results - you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.
-
-What Makes Working at Sezzle Awesome?&amp;nbsp;
-At Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.
-#Li-remote #Full-time
-
-To apply: https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 11 Nov 2026 17:01:11 +0000</pubDate></item><item><title>University of the People: Adjunct Instructor - Multiple Disciplines</title><link>https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Nigeria
-    URL: https://uopeople.edu
-
-
-INTRODUCTION:&amp;nbsp;University of the People (UoPeople) is the first non-profit, tuition-free, American, accredited, 100% online university. Today, UoPeople has over 270,000 students enrolled from more than 200 countries and territories, including 50,000 students who are refugees. UoPeople is accredited by the WASC Senior College and University Commission (WSCUC).We believe that higher education is a basic human right and that it can transform not only the lives of students, but also their families' lives, their communities, their nations, and, by extension, the world. See President Reshef’s TED talk when he announced the founding of the University. [ TED talk ]&amp;nbsp;UoPeople is an innovative university, and we welcome team members who bring creativity and innovation to their roles. We’re a fast-paced organization with remote teams all around the globe. If you’re a self-starter who wants to succeed alongside a passionate team, we’d love to hear from you!&amp;nbsp;UoPeople is supported by the generosity of individuals and foundations, including the Gates, Hewlett, Ford Foundations, Fondation Hoffmann, and others. The University has been covered by the New York Times, BBC, NPR, Times Higher Education, US News and World Report, and more. President Reshef’s TED Talk and Nas Daily interview about the University have 30 million views combined.&amp;nbsp;Role:&amp;nbsp;Adjunct Instructor&amp;nbsp;Teaching Mode:Remote/OnlineCompensation:&amp;nbsp;The University will provide compensation to Adjunct Instructors at a rate of USD 250 per undergraduate course and USD 300 per graduate course, in recognition of their valuable contributions and commitment to advancing the University’s mission.&amp;nbsp;Position Description:&amp;nbsp;&amp;nbsp;University of the People (UoPeople) is currently seeking Adjunct Instructors to teach undergraduate and graduate level courses in following disciplines:Computer ScienceMathematics and StatisticsHistory and Art HistoryEconomicsPolitical ScienceLawSociologyYour service as an Adjunct Instructor will support UoPeople’s global mission to offer affordable, quality, online, degree-granting educational programs to any qualified student. UoPeople Adjunct Instructors must make a weekly commitment of about 15 hours to course-related activities, which consist of responding to student emails and messages, engaging with students in discussion forums, grading assignments and discussion forum posts. Each UoPeople course is nine weeks long and is taught fully online in the learning management system. Instructors must be able to teach in an online world and understand the needs of a very diverse student population.&amp;nbsp;&amp;nbsp;Essential Responsibilities:Devote approximately 15 hours per course per week.Maintain an instructor presence in the course with frequent check-ins and responsiveness to students.Communicate effectively with diverse student populations and an international administration.Teach course subject matter to ensure every student can master learning outcomes.Regularly check in with Academic Affairs and/or Office of Academic Operations administrators regarding any course issues.Monitor course grades and finalize grades by deadlines.Model sensitivity to a diverse student population, representing the full spectrum of cultural, political, socio-economic, and religious backgrounds.&amp;nbsp;Qualifications:Expertise in the subject area of the course.The minimum degree requirement is a master's degree in the discipline. A doctoral degree in the area is preferred.Online teaching experience preferred, but not necessary.Fluency in English.&amp;nbsp;&amp;nbsp;UoPeople is an equal opportunity employer and seeks applicants who share its values of quality, opportunity and access and who are representative of its diverse student body. More information about the institution can be found at https://www.uopeople.ed
-
-To apply: https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 11 Nov 2026 17:01:10 +0000</pubDate></item><item><title>Changing Lives Productions LLC: Assistant Editor</title><link>https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: India
-    URL: https://dharmannstudios.bamboohr.com/careers
-
-
-ABOUT CHANGING LIVES PRODUCTIONS:
-Changing Lives Productions is the in-house video production company of Dhar Mann Studios, the #1 creator of scripted positive content online. With over 163 million followers and 82+ billion views across YouTube, Facebook, Instagram, and TikTok, our videos receive more than 1 billion views each month.
-We produce several hours of original content weekly with messages of compassion, kindness, and altruism that resonate with viewers of all ages. Our stories tackle real-life challenges and deliver powerful life lessons that resonate with global audiences.
-Founded by Dhar Mann, named the “Moral Philosopher of YouTube” by The New York Times, a Time Top 100 Creator, and ranked #2 on Forbes’ 2025 Top Creators list—our founding principle is simple but ambitious: We’re not just telling stories. We’re changing lives.
-BIG PICTURE:
-We’re looking for an Assistant Editor who keeps our post-production pipeline organized and moving. You’ll collate and prep project files for our VFX and color teams, and manage the digital assets behind every episode we produce.
-This is a hands-on support role. You’ll make sure editors, VFX artists, and colorists get clean, complete, correctly structured files on time, and that every piece of footage, project file, and finished master is ingested, organized, backed up, and archived.
-Why this role matters
-We deliver several hours of original content every week. Missing media, broken links, or poorly prepped turnovers cost our VFX and color teams hours they don’t have.
-A well-run library, with clear naming, accurate metadata, and reliable archives, means faster turnarounds, easy re-versioning, and no lost work. You’ll be the person who makes handoffs between editorial, VFX, and color seamless.
-
-HOW YOU’LL SPEND YOUR TIME:Assistant editorial: file collation and handoffs
-
-Collating all project files, media, graphics, music, and SFX for each episode into a complete, correctly structured package
-Relinking offline media, consolidating projects, and making sure nothing is missing before a handoff
-Organizing project bins, sequences, and timelines so editors can pick up work without delays
-Syncing audio and video, and building stringouts or selects when requested
-Tracking each episode’s status and flagging missing assets or technical issues early
-
-VFX prep
-
-Preparing VFX turnovers: exporting plates with handles, reference clips, and EDL/XML files to spec
-Naming and numbering VFX shots consistently and logging them in the VFX tracker
-Packaging shot notes, reference frames, and editor instructions with each turnover
-Bringing returned VFX shots back into the timeline and checking them for sync, frame accuracy, and version
-
-Color prep
-
-Preparing locked cuts for color: simplifying timelines, flattening tracks, and removing unsupported effects
-Exporting XML/AAF/EDL files and reference videos for the colorist
-Confirming all source media is linked and accessible for the grade
-Conforming and patching graded media back into the edit, then QC’ing against the reference
-
-Digital asset management
-
-Ingesting and verifying camera footage, audio, graphics, and music using checksum-verified offloads
-Maintaining folder structures, file-naming conventions, and version control across raw footage, projects, and deliverables
-Logging and tagging assets with accurate, searchable metadata (series, episode, talent, shoot date, usage rights)
-Uploading all working files and backups to the server in the agreed path, so any editor can pick up a project
-Creating proxies, transcodes, and alternate versions (textless, clean, localized) as needed
-Exporting and QC’ing final masters to spec (resolution, codec, aspect ratio, captions, loudness)
-Archiving completed projects to long-term cloud and offline storage, and retrieving archived media on request
-Monitoring storage capacity and keeping drives and servers clean per retention guidelines
-Keeping asset trackers, delivery logs, and archive records up to date
-
-
-WHAT YOU HAVE:
-
-3–5+ years of experience as an assistant editor, media manager, or in post-production operations
-Strong proficiency in Adobe Premiere Pro, including Project Manager, consolidating and relinking media, and proxy workflows
-Hands-on experience preparing VFX turnovers and color handoffs (EDL, XML, AAF, plates with handles)
-Working knowledge of codecs, formats, frame rates, resolutions, and export settings, and the ability to spot technical issues during QC
-Exceptional organization and attention to detail, with the discipline to keep naming, folder structures, and metadata consistent under tight deadlines
-An understanding of backup and archival best practices (3-2-1 rule, checksum verification with tools like Hedge or ShotPut Pro, cloud and LTO storage)
-Proficiency with Google Sheets, Excel, or Airtable for tracking assets, turnovers, and deliveries
-Clear, proactive communication, especially when flagging missing files or delays
-
-
-Nice to have
-
-Familiarity with DaVinci Resolve and After Effects
-Experience with DAM/MAM and review platforms (Frame.io, Iconik, Air, CatDV, or similar) and shared storage (Google Drive, Dropbox, LucidLink)
-Basic understanding of music licensing, clearances, and usage rights
-Experience in a high-volume content studio or episodic workflow
-
-WHO OVERSEES YOU:
-The Assistant Editor reports to the Jr. Post Production Manager.
-WHO YOU OVERSEE:
-No direct reports at this time.
-WHERE IT ALL GOES DOWN:
-You’ll work remotely from home or a personal office and log hours in Dhar Mann Studios’ time-tracking software.
-WHEN THE MAGIC HAPPENS:
-The typical schedule is 40 hours per week. Specific hours and shift overlap with the US team will be discussed during interviews
-
-
-To apply: https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 11 Nov 2026 17:01:06 +0000</pubDate></item><item><title>ProArch: Data Platform Architect</title><link>https://weworkremotely.com/remote-jobs/proarch-data-platform-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: India
-    URL: https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch
-
-
-ESSENTIAL JOB FUNCTIONS:•&amp;nbsp;&amp;nbsp; &amp;nbsp;Lead the definition and evolution of the enterprise data platform strategy by developing, maintaining, and continuously evolving architecture standards, reference architectures, and design patterns aligned with business priorities, analytical requirements, and AI/ML enablement across data and ETL/ELT platforms.&amp;nbsp;•&amp;nbsp;&amp;nbsp; &amp;nbsp;Develop, maintain, and steward enterprise architecture artifacts and documentation—including current and target state designs, diagrams, standards, and decision records—ensuring accuracy, consistency, and accessibility within the architecture repository.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Evaluate, recommend, and govern the selection of data platforms and ETL/ELT tools, balancing scalability, performance, security, cost, and operational maturity while reducing unnecessary platform sprawl.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Review and guide data platform and pipeline designs to ensure consistency with enterprise standards, scalability requirements, and architectural best practices.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Provide technical leadership and guidance to data engineering teams, analytics teams, platform product owners to translate architecture standards into implementable solutions and influence technical direction across the organization.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Define architectural guardrails that ensure data platforms can scale reliably, meet performance expectations, and support high availability and disaster recovery requirements.&amp;nbsp;•&amp;nbsp;&amp;nbsp; &amp;nbsp;Establish architectural standards for platform operations, environment management, reliability, observability, deployment automation, and lifecycle management to ensure data platforms are production-ready and supportable.&amp;nbsp;•&amp;nbsp;&amp;nbsp; &amp;nbsp;Ensure data platform architectures incorporate security controls, data privacy requirements, and regulatory compliance (e.g., access controls, encryption, data lineage, and retention) by default.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Define and standardize ETL/ELT and data integration patterns, including batch, streaming, and event driven approaches, to support analytics, operational reporting, and downstream consumption.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Participate in enterprise architecture governance forums, providing clear architectural guidance and decision support for data platform and integration initiatives.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Incorporate financial discipline into platform architecture by guiding cost efficient design, platform right sizing, and lifecycle management in partnership with FinOps and platform teams.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Continuously assess emerging data platform and ETL technologies, recommending updates to standards and strategy as capabilities and business needs evolve.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Drive innovation in AI-powered data engineering workflows and automation.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Perform other duties as assigned.
-Bachelor’s degree in Information Technology, Data Science, Computer Science, or related field; or an equivalent combination of education and experience.•&amp;nbsp;&amp;nbsp; &amp;nbsp;7+ years in database engineering with 3+ years in database architecture design and support.Preferred Education, Additional Qualifications and Experience•&amp;nbsp;&amp;nbsp; &amp;nbsp;Master’s degree in Information Technology, Data Science, Systems Engineering, or Computer Science•&amp;nbsp;&amp;nbsp; &amp;nbsp;Familiarity with healthcare payer data domains such as claims, eligibility, provider, member, care management, utilization management, or regulatory reporting.&amp;nbsp;•&amp;nbsp;&amp;nbsp; &amp;nbsp;Experience designing API‑based data integration using Apigee•&amp;nbsp;&amp;nbsp; &amp;nbsp;Integration with enterprise systems including Salesforce, FACETS, and ServiceNowRequired Knowledge, Skills, and/or Abilities&amp;nbsp;•&amp;nbsp;&amp;nbsp; &amp;nbsp;Experience architecting enterprise data platforms across cloud environments (Azure, Google Cloud).•&amp;nbsp;&amp;nbsp; &amp;nbsp;Deep knowledge of Snowflake as an enterprise data warehouse platform.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Hands-on familiarity with modern data platforms and services (e.g. Azure Data Lake/ADLS, Fabric, Databricks, SQL Server, PostgreSQL, Oracle).•&amp;nbsp;&amp;nbsp; &amp;nbsp;Hands‑on experience with ETL/ELT orchestration platforms (Matillion).•&amp;nbsp;&amp;nbsp; &amp;nbsp;Strong hands‑on technical fluency with SQL and Python sufficient to prototype, review optimize, and guide engineering implementation of data pipelines and transformations.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Ability to design analytics‑ready datasets that support reporting, operational analytics, and AI/ML use cases.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Experience with data architecture patterns, including layered architectures (ingestion, transformation, repository, consumption).•&amp;nbsp;&amp;nbsp; &amp;nbsp;Experience with data modeling, analytics platforms, and data governance concepts.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Ability to design data platforms with security controls by default, including access controls, encryption, data lineage, and retention.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Experience integrating internal and external data sources using secure, governed ingestion methods.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Ability to translate architectural standards into implementable solutions with engineering teams.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Experience enabling AI/ML workloads through scalable, well‑governed data platforms.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Familiarity with infrastructure‑as‑code concepts, automation, and CI/CD for data platforms.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Understanding of observability, reliability, and operational readiness for data pipelines and platforms.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Ability to evaluate emerging data technologies and recommend adoption based on maturity, risk, and business value.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Communicate complex technical concepts to engineering with good diagramming hygiene for mutual understanding.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Proficient communication and presentation skills for inter-level audiences.•&amp;nbsp;&amp;nbsp; &amp;nbsp;Comfortable in agile or waterfall methodologies.
-
-To apply: https://weworkremotely.com/remote-jobs/proarch-data-platform-architect?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 11 Nov 2026 17:01:01 +0000</pubDate></item><item><title>ProArch: Business System Analyst</title><link>https://weworkremotely.com/remote-jobs/proarch-business-system-analyst?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: India
-    URL: https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch
-
-
-ESSENTIAL JOB FUNCTIONSPartner with product owners, product managers, business stakeholders, and SMEs to elicit, analyze, validate, and document functional and non-functional needs, business rules, product requirements, and acceptance criteria.Translate product objectives and business needs into clear, actionable user stories, acceptance criteria, supporting documentation, and technical specifications that are ready for Agile delivery teams.Analyze complex business and technical issues, existing system logic, dependencies, and opportunities to improve product outcomes, operational performance, and member or stakeholder experience.Support product teams in defining scope, sequencing work, and clarifying requirements based on user needs, business value, system dependencies, existing architecture, and enterprise technology direction.Conduct impact analysis and assessments for proposed product changes to evaluate system dependencies, risks, effort estimates, and traceability needs that inform prioritization, backlog refinement, and delivery planning.Map business data elements to backend data sources, using SQL skills for accurate querying, validation, and source-to-target mapping.Create and maintain lightweight, fit-for-purpose documentation that supports product decisions, Agile delivery, system understanding, and downstream development or testing activities; review and provide feedback on vendor designs and deliverables.Act as a liaison between product, business, engineering, architecture, and QA teams to clarify requirements, resolve questions, support backlog refinement, and ensure a shared understanding of business value, technical scope, and acceptance criteria.Support Agile delivery teams throughout discovery, sprint planning, development, testing, defect triage, user acceptance testing (UAT), release readiness, and post-release validation activities.Ensure product requirements, backlog items, and delivery artifacts adhere to BCBSRI policies, standards, and regulatory/compliance requirements (e.g., HIPAA, CMS, BCBSA).Perform other duties as assigned.  
-Bachelor’s degree in Computer Science, Information Systems, Business Administration, or related field; or an equivalent combination of education and related work experience.Three to five years of business analysis, systems analysis, or product delivery experience, working with business and product teams to define, refine, and document requirements for technology solutions Preferred Education, Additional Qualifications and Experience:Healthcare payer or health insurance industry experience.Experience with Facets or other healthcare payer adjudication systems.Experience with cloud-based platform integrations (Azure, Google Cloud, and Salesforce).Experience supporting Agile product delivery, including backlog refinement, user story development, acceptance criteria, sprint planning, and collaboration with product owners and cross-functional delivery teams.CCBA, CBAP, or PMI-PBA certification, or familiarity with BABOK / IIBA standards.Familiarity with regulatory and compliance requirements relevant to healthcare (HIPAA, CMS, BCBSA, SOC1/SOC2) Required Knowledge, Skills, and/or Abilities:Ability to elicit, analyze, and document business, user, and product requirements, including process flows, user stories, use cases, acceptance criteria, and conceptual data diagrams.Strong hands-on SQL skills for data mapping, querying, and validation across systems.Knowledge of requirements engineering, traceability matrices, and requirements management tools and techniques.Understanding of Agile delivery practices, software development lifecycles (SDLC), API and batch integration concepts, and modern web-based/client-server application design.Ability to create clear technical documentation and communicate complex technical concepts to both technical and non-technical stakeholders.Experience creating and validating Agile delivery artifacts and documentation for downstream teams, including developers, QA, deployment, operations, and product stakeholders.Proficiency with business process modeling and diagramming tools (e.g., Microsoft Visio) and the Microsoft Office suite.Strong analytical, critical thinking, and problem-solving skills, with strong business acumen and political savvy.Strong written and verbal communication, facilitation, and negotiation skills.Ability to work effectively with a wide variety of people in individual and group settings.Strong organizing and time management skills, with the ability to prioritize and respond to shifting deadlines and manage a diverse, deadline-oriented workflow.
-
-To apply: https://weworkremotely.com/remote-jobs/proarch-business-system-analyst?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 11 Nov 2026 17:00:59 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 13 Nov 2026 15:58:11 +0000</pubDate></item></channel></rss>
