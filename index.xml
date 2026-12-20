@@ -1,5 +1,367 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Cockroach Labs: Member of Technical Staff (Storage)</title><link>https://weworkremotely.com/remote-jobs/cockroach-labs-member-of-technical-staff-storage?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: New York, NY; Remote, United States; San Mateo, CA; Toronto, Canada
+<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>BeyondTrust: Principal Software Security Architect</title><link>https://weworkremotely.com/remote-jobs/beyondtrust-principal-software-security-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote Canada | Remote United States
+
+
+BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cyber security SaaS portfolio.
+Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.
+The Role
+The Principal Software Security Architect owns security architecture for BeyondTrust's product suite end to end, including endpoint agents, thick clients, SaaS platforms, APIs, identity systems, and cloud-native services. This is an engineering leadership role embedded within Engineering and Architecture teams in the Office of the CTO, accountable for designing security into products from first principles through to what ships and runs in production, rather than reviewing other teams' work from the outside.
+We operate AI-first: Claude and LLM-driven workflows are how the team performs threat modeling, secure design reviews, vulnerability analysis, and developer enablement today, and this role is expected to operate at that level from day one and help extend that practice further. The ideal candidate brings 10+ years of hands-on software engineering and security architecture experience, deep expertise in threat modeling and attack surface reduction at scale, and practical experience applying LLM platforms to security engineering work.
+What You’ll Do
+
+Own end-to-end security architecture for assigned product lines, from concept through production, defining the target-state architecture and secure-by-default patterns each product builds on.
+Lead threat modeling, attack surface analysis, and secure design reviews across products, platform services, endpoint agents, and cloud-native systems, driving the architectural decisions that eliminate unnecessary exposure rather than just documenting risk.
+Use LLM platforms (Claude, OpenAI) as core tools to scale threat analysis, abuse-case generation, architecture review, and remediation guidance, building the prompts, plugins, skills, and agent workflows that make the engineering org faster and more consistent.
+Embed secure-by-default patterns directly into product development, contributing reference architectures, reusable components, and automated guardrails, and building self-service security capabilities that let engineers make secure decisions without a bottleneck.
+Own and expand the Product Security handbook, a living system that feeds the team's AI workflows to enforce secure design standards, architecture guidance, and engineering best practices.
+Set technical direction for secure design across the org as a principal-level engineer, mentoring engineers, architects, and Security Champions on secure design, attack surface reduction, and AI-first security workflows.
+Help evolve BeyondTrust's AI-first Product Security Architecture strategy, identifying where AI workflows can replace manual processes, where they need human oversight, and where the next capability gaps are.
+
+What You’ll Bring
+
+10+ years in Software Engineering, Security Architecture, Product Security, or Application Security, with a track record of owning architecture for shipping products
+Deep, practical experience with threat modeling, attack surface analysis, secure design reviews, and architecture risk analysis at scale, not just in theory
+Strong hands-on engineering background, with the ability to read and contribute to the codebase, design systems, and earn credibility with senior engineers as a peer
+Strong understanding of cloud-native systems, APIs, endpoint agents, thick clients, and identity/security platforms
+Hands-on experience using LLM platforms (Claude, OpenAI, or similar) in engineering or security workflows
+Ability to influence engineering and product teams from within, acting as a persuasive, credible, and practical partner rather than a gatekeeper
+Builder mindset, having created scalable security workflows, frameworks, or enablement programs, not just consumed them
+Experience building AI-native security workflows, plugins, agents, or developer tooling
+
+What Success Looks Like
+
+Measurable reduction in product attack surface and recurring architecture risks, measured by risk eliminated, not findings produced
+Security architecture for owned product lines is defined, documented, and demonstrably adopted in shipping products
+Increased scale and consistency of secure design reviews through AI-first workflows
+Faster identification and remediation of design-level and architecture-level risks
+Engineering teams actively using self-service security capabilities that have been built
+Expansion of AI-first Product Security Architecture capabilities across the SDLC
+
+Nice To Have
+
+Background in securing endpoint technologies, identity systems, or enterprise security platforms
+Offensive security experience or adversarial testing background
+Cloud security experience across AWS, Azure, or Kubernetes environments
+
+Better Together
+Diversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected.
+We take care of our employees so they can take care of our customers. Customers who come from all walks of life just like us. We hire incredible people from diverse backgrounds because when we are different together, we are stronger together.
+About Us
+BeyondTrust is the global identity security leader protecting Paths to Privilege™. Our identity-centric approach goes beyond securing privileges and access, empowering organizations with the most effective solution to manage the entire identity attack surface and neutralize threats, whether from external attacks or insiders.
+BeyondTrust is leading the charge in transforming identity security to prevent breaches and limit the blast radius of attacks, while creating a superior customer experience and operational efficiencies. We are trusted by 20,000 customers, including 75 of the Fortune 100, and our global ecosystem of partners.
+Learn more at www.beyondtrust.com.&amp;nbsp;
+#LI-
+
+To apply: https://weworkremotely.com/remote-jobs/beyondtrust-principal-software-security-architect?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sat, 21 Nov 2026 18:31:16 +0000</pubDate></item><item><title>Oscar Health: Senior Manager, Network Medical Economics</title><link>https://weworkremotely.com/remote-jobs/oscar-health-senior-manager-network-medical-economics?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote
+    URL: https://oscarhealth.com
+
+
+Hi, we're Oscar. We're hiring a Senior Manager, Network Medical Economics to join our Actuarial team.
+Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family.
+About the role:
+The Senior Manager, Network Medical Economics leads financial analysis and provides actuarial insight to support Oscar's provider contracting and network strategy. You will own end-to-end financial evaluation of complex, high-impact provider negotiations and develops contracting guardrails, unit cost targets, and financial benchmarks to advance network affordability and performance.
+In close partnership with Network Strategy &amp;amp; Performance, Regional Actuarial, Medical Economics, and Data teams, the Senior Manager evaluates new network strategies, identifies financial risks and opportunities, and strengthens analytical methods and tools. You will translate complex analyses into clear recommendations and reporting, helping business and operational leaders make informed decisions about provider reimbursement and network initiatives.
+You will report into the Director, Actuarial.
+Work Location: This position is fully remote and open to candidates residing in the U.S., excluding Alaska; Delaware; Hawaii; Louisiana; Montana; North Dakota; Oklahoma; West Virginia; Wyoming; and U.S. Territories. Daily work is completed from your home office, with occasional travel required for team meetings and company events. #LI-Remote
+Pay Transparency: The base pay for this role in the states of California, Connecticut, New Jersey, New York, and Washington is: $163,944 - $215,176 per year. The base pay for this role in all other locations is: $147,549 - $193,658 per year. You are also eligible for employee benefits, participation in Oscar's unlimited vacation program and annual performance bonuses.
+Responsibilities:
+
+Own end-to-end financial analysis for complex, high-impact provider negotiations, evaluating proposed reimbursement rates, contract terms, and alternative structures to inform negotiation strategy and decision-making.
+In collaboration with Network Strategy &amp;amp; Performance, provide recommendations and thought partnership based on financial analysis and actuarial principles related to new network strategies and initiatives.
+Develop and maintain contracting guardrails, unit cost targets, and financial benchmarks aligned with business objectives.
+Strengthen analytical methods and processes for evaluating provider contracts, establishing consistent modeling standards and partnering with Regional Actuarial, Medical Economics, and Data teams to improve tools, reporting, and analytical efficiency.
+Identify and quantify financial risks and affordability opportunities through analysis of provider reimbursement, utilization, medical cost trends, and competitive benchmarks; recommend actions to improve network financial performance.
+Develop and deliver detailed reports, presentations, and dashboards that distill complex network medical economics insights for internal stakeholders, project teams, and business unit leaders.
+Maintain strong working relationships with key business and operational leaders (e.g., Network, Market P&amp;amp;L, Payment Integrity, Claim Operations) to ensure analytic solutions meet their needs.
+Other duties as assigned.
+
+Requirements:
+
+Bachelor's degree in a STEM field, or 4 years commensurate experience.
+7+ years of quantitative analysis in the healthcare industry.
+Proven experience in health insurance / payer analytics, with an understanding of medical claims data (e.g., CPT/HCPCS, ICD-10, DRGs) and standard healthcare industry data sources.
+
+Bonus points:
+
+Excellent communication, collaboration, and relationship-building skills.
+Strong process management skills, with experience streamlining workflows and driving operational efficiency.
+Experience translating between clinical, business, and analytic vocabularies.
+Familiarity with ACA-specific healthcare laws, regulations, and compliance requirements.
+Associate or Fellow of the Society of Actuaries (SOA), or on the track to become one.
+This is an authentic Oscar Health job opportunity.
+At Oscar, being an Equal Opportunity Employer means more than upholding discrimination-free hiring practices. It means that we cultivate an environment where people can be their most authentic selves and find both belonging and support. We're on a mission to change health care -- an experience made whole by our unique backgrounds and perspectives.
+Pay Transparency:&amp;nbsp; Final offer amounts, within the base pay set forth above, are determined by factors including your relevant skills, education, and experience. Full-time employees are eligible for benefits including: medical, dental, and vision benefits, 11 paid holidays, paid sick time, paid parental leave, 401(k) plan participation, life and disability insurance, and paid wellness time and reimbursements.
+Artificial Intelligence (AI): Our AI Guidelines outline the acceptable use of artificial intelligence for candidates and detail how we use AI to support our recruiting efforts.
+Reasonable Accommodation: Oscar applicants are considered solely based on their qualifications, without regard to applicant’s disability or need for accommodation. Any Oscar applicant who requires reasonable accommodations during the application process should contact the Oscar Benefits Team (accommodations@hioscar.com) to make the need for an accommodation known.
+California Residents: For information about our collection, use, and disclosure of applicants’ personal information as well as applicants’ rights over their personal information, please see our Privacy Policy.
+
+To apply: https://weworkremotely.com/remote-jobs/oscar-health-senior-manager-network-medical-economics?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sat, 21 Nov 2026 17:00:23 +0000</pubDate></item><item><title>Salesloft: Senior Commercial Account Manager</title><link>https://weworkremotely.com/remote-jobs/salesloft-senior-commercial-account-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States, Remote
+
+
+Job Title: Senior Commercial Account Manager
+Location: United States, Remote
+This is a fully remote opportunity and can be worked from any location in the United States.
+ABOUT THE COMPANY:
+Salesloft is building the next era of enterprise revenue — one where teams make confident decisions powered by AI and real signals. By combining our scale, insights, and AI innovation, we're building the industry's first Predictive Revenue System, enabling humans and AI to work together to make smarter decisions and drive consistent growth.
+With thousands of customers using our platforms every day, we have an unmatched view into how revenue is actually won — the Revenue Context that reveals what happens, when, and with what outcome. This gives us a unique opportunity to transform an entire category and set a new benchmark for how modern revenue teams operate.
+Join us to help transform how companies around the world run revenue — and build the platform that will guide leading revenue teams into the future.
+THE OPPORTUNITY:
+At Salesloft, our Senior Commercial Account Managers are pivotal to our company's success. You will be a key member of our fast-growing and high-performing sales team and will be our boots-on-the-ground solution to building personal relationships and making our customers successful. We believe that the most successful sellers have a passionate and supportive team behind them.
+On a day-to-day basis, you will be responsible for:
+
+Full-Cycle Account Ownership: Serving as the primary point of contact and ultimate owner of the account relationship, managing all commercial transactions including upsells, cross-sells, and the end-to-end renewal process.
+Driving Net-New Revenue: Actively prospecting within your assigned territory to identify, qualify, and close new ACV opportunities within your install base to expand your total book of business. Actively hunt for opportunities to introduce additional products or seat expansions to existing customers, maximizing the lifetime value (LTV) of your portfolio.
+Account Planning: Developing and executing success plans for high-value accounts to ensure long-term alignment between their business goals and our solutions.
+Proactive Retention Management: Monitoring account health and usage patterns to identify potential churn risks early, implementing "save" strategies to protect existing recurring revenue.
+Executive Relationship Building: Cultivating ties with VPs, C-suite executives and key stakeholders to move beyond a vendor relationship and become a trusted business advisor.
+Forecasting &amp;amp; Pipeline Accuracy: Provide leadership with accurate monthly, and quarterly revenue forecasts for both net new bookings and churn.
+Market &amp;amp; Competitive Intelligence: Staying up to date of industry trends and competitor movements to effectively position our value proposition against market alternatives.
+Collaborative Problem Solving: Partnering with Customer Success, Product, and Support teams to resolve complex client issues and ensure seamless post-sale transitions.
+Segmented Renewal Strategy: Partnering with Renewal Account Managers to streamline the execution of long-tail, lower-spend accounts, while simultaneously identifying and "cherry-picking" growth potential within that book to migrate into higher-value tiers.
+
+In addition to working with amazing colleagues who live our core values every day, you will also have the opportunity to sell an impactful and revolutionary software that is changing the way sellers sell. You will have an opportunity to make a difference.
+WHAT WE'RE LOOKING FOR:
+We are seeking a results-oriented, motivated, and strategic Senior Commercial Account Manager. You are a growth-minded advocate who is laser-focused on deepening and expanding relationships within our existing customer base. You don't just manage accounts; you hunt for untapped potential, identifying new use cases and scaling our footprint across organizations.
+Specifically, you will play a pivotal role in helping us become an anchor technology company by securing high-value renewals and winning expansion deals that propel you past your quota.
+If you're passionate about sales technology, obsessed with delivering a world-class customer experience, and thrive in a fast-paced, hyper-growth startup environment, then this is the career path for you!
+THE TEAM:
+Our Salesloft Senior Commercial Sales team is comprised of motivated sales professionals with a strong desire to win.
+Values: Move as One, Evidence over Ego, Lead from the Front, Make Your Mark, Customer-Inspired.
+The Senior Commercial Account Management team consists of results-oriented SaaS sales professionals with a strong desire to win. The AMs on our team share a few common traits: they are self-motivated, ambitious, and passionate about evangelizing the future of sales innovation.
+THE SKILL SET:
+
+4+ years of proven relationship building and closing experience in a sales environment.
+Experience establishing strategic C-level relationships
+Ability to run a full sales lifecycle, start to finish, within the SMB segment
+Experience executing detailed product presentations and web demonstrations of our software capabilities to C-level executives, directors, and sales managers
+Adept at identifying and utilizing internal resources (Sales Engineers, Customer Success, Support etc.) to build Salesloft brand awareness, assist in sales cycles, and close deals.
+Collaborative mentality by prioritizing 'we' and not focusing on 'me.'
+Superb listening skills; you must understand objections and defeat them by turning sceptics into ecstatic new customers
+High level of empathy - it's important for our AM's to be a good person to peers and prospects.
+Experience managing, expanding, and renewing customer relationships.
+Consistent overachievement of quota and revenue goals.
+Proven ability to make strong connections and overcome rejection to achieve results.
+Demonstrated ability to conduct compelling on-site and virtual presentations to C-Level executives.
+
+At Salesloft, we are committed to creating an inclusive and supportive workplace where everyone belongs and can thrive. We focus on culture add, not culture fit, and believe our teams are made stronger by the unique perspectives, experiences, and identities each person brings.
+We are proud to be an Equal Opportunity Employer and provide employment opportunities to all employees and applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, pregnancy, or any other characteristic protected by law.
+If you're excited about this role even though your experience may not perfectly match every requirement, we encourage you to apply. We are actively hiring across multiple geographies and would love to welcome passionate, curious, and mission-driven individuals to our growing team. Explore our open roles and consider joining us!
+#LI-Remote
+Please note that all official communication regarding job opportunities at Salesloft will come from an @salesloft.com email address. If you receive messages on LinkedIn or other job platforms claiming to be from Salesloft, they may not be legitimate. To verify the authenticity of any job-related communication, please visit our official Careers Page (https://salesloft.com/company/careers/).
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, notetaking, or summarizing responses. These tools assist our recruitment team but do not replace human judgment — all hiring decisions are made by people. If you would like more information about how your data is processed or prefer to opt out of any AI-assisted tools, please let your recruiter know. Opting out will not impact your experience or consideration.It is Salesloft’s intent to pay all Lofters competitive wages and salaries that are motivational, fair and equitable.&amp;nbsp; The goal of Salesloft’s compensation program is to be transparent, attract potential employees, meet the needs of all current employees and encourage employees to stay with our organization.&amp;nbsp;&amp;nbsp;
+Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to skill set, depth of experience, certifications, and specific work location.
+The total compensation package for this position may also include performance bonus, benefits and/or other applicable incentive compensation plans.&amp;nbsp;Base Pay Range$51,000—$72,500 USD
+
+To apply: https://weworkremotely.com/remote-jobs/salesloft-senior-commercial-account-manager?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sat, 21 Nov 2026 06:03:18 +0000</pubDate></item><item><title>Wrike: Senior Product Builder - Talent Pool</title><link>https://weworkremotely.com/remote-jobs/wrike-senior-product-builder-talent-pool?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs</link><description>Headquarters: European Union - Remote
+
+
+Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work.
+&amp;nbsp;
+Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, and the flexibility to do your best work your way. If that sounds like you, we'd love to hear from you.
+&amp;nbsp;
+Our vision:&amp;nbsp; A world where everyone is free to focus on their most purposeful work, together.&amp;nbsp;
+&amp;nbsp;About the Role:
+You'll help build the very AI-powered platform you use every day, with real autonomy over the features you ship. Wrike is opening a new talent track for builders- senior engineers who take a feature from a rough idea to a production system on their own, and who use AI as a genuine multiplier rather than a buzzword. This isn’t a backfill for an existing seat. It’s a newly created role for someone who already operates autonomously and wants to keep doing that inside a company with real scale, real users, and daily production deployments. You take a high-level idea, figure out what actually needs to be built by talking to the right people, and ship it end-to-end: backend logic, frontend touches where needed, automated and manual testing, infra, and the dozen adjacent things a real feature needs. You read the existing codebase with judgment- reusing what’s solid, rebuilding what isn’t, and refusing to leave tech debt for the next person.
+AI is not optional here. You’re expected to work AI-native: using it daily to move faster, and knowing when to push back when it suggests something that doesn’t hold up. If you’ve written your own automation, scripts, or internal tooling to remove friction from your own workflow, that’s exactly the instinct we’re hiring for.
+Your Impact:
+
+Take ambiguous, high-level product ideas and turn them into a concrete technical plan- by asking the right people the right questions, not waiting for a fully written spec
+Designed, built, and shipped end-to-end features across the full stack- including a Java/Spring backend, REST APIs, data layer, testing, infrastructure touches, and rollout- while utilizing modern frontend technologies like TypeScript, React 19,&amp;nbsp;Microfrontends, and Module Federation, alongside legacy Dart components.
+Navigate a real, living codebase- deciding what to reuse, what to rebuild, and holding the line against unnecessary tech debt
+Think in systems: anticipate second-order effects before they become incidents
+Make technical and product tradeoff calls yourself, manage the risk, and push things over the finish line
+Use AI tools (Cursor, Claude/Codex, our internal AI portal and MCP) as a daily part of how you build- including writing your own automations and skills where they save real time
+Challenge AI output and product asks alike when they don’t hold up- critical thinking is part of the job, not a side skill
+
+Your Qualifications:
+
+Strong full-stack engineering experience, with deep comfort in Java (21), Spring, REST APIs, and SQL, TypeScript, React 19
+A track record of owning features or systems end-to-end, not just executing a fully-specified ticket
+Experience navigating and improving an existing, non-trivial codebase- this isn’t a greenfield role
+Advanced, hands-on use of AI coding tools as part of your daily workflow- you’re past the learning curve already
+Comfort making decisions under ambiguity and owning the outcome, good or bad
+Backgrounds we tend to see succeed here: technical founders, early engineers at startups who built the first version, small-company CTOs/Heads of Engineering, or senior engineers with active, recent open-source or side-project work
+
+Our Stack:
+
+Java (21), Spring, REST APIs, SQL
+TypeScript, React 19, Redux, Dart
+PostgreSQL, Redis, RabbitMQ
+Unit/integration testing, Java web stack
+AI tooling: Cursor, Claude/Codex, Zencoder, internal AI portal, internal MCP
+
+Interested in joining Wrike when the right opportunity opens up? Apply to our Senior Builder today. We’ll reach out as soon as a suitable role becomes available, or simply to arrange a Meet &amp;amp; Greet call.
+Your recruitment buddy will be Alexander Chernev, Senior Recruiter.
+#LI-AC1Who Is Wrike and Our Culture
+We’re a team of innovators and creators who solve the complex work problems of today and tomorrow.
+&amp;nbsp;
+
+Hybrid work mode
+
+
+Wrike is our people, not a place. With 1,000+ employees collaborating across nearly every time zone, we support talent through 10 global hubs — Australia, Costa Rica, Cyprus, Czechia, Estonia, France, India, Ireland, Japan, and the United States — offering flexible ways of working that include remote work, hybrid environments, and co-working spaces across many locations.
+&amp;nbsp;
+While flexibility looks different across teams and regions, employees located near certain hubs — particularly in Prague (CZ), Nicosia (CY), Bangalore (IN), and Rennes (FR) — are generally expected to collaborate in person around 2–3 days per week, balancing the flexibility of distributed work with opportunities for in-person collaboration and connection.
+
+
+
+Our persona&amp;nbsp;
+&amp;nbsp; Smart: We love what we do, and we’re great at it because this is our domain. Our combined knowledge in this space is unmatched.
+&amp;nbsp; Dedicated: We get up every day focused on helping our customers win. We’re committed to helping our teammates win, too!
+&amp;nbsp; Approachable: We're friendly, easy to get along with, considerate, and helpful.&amp;nbsp;
+Our culture and Values&amp;nbsp;
+ Customer-Focused
+We care about our customers. We understand the customer journey, experience, and value derived from Wrike. Decision-making and action-taking are done with the customer in mind.
+ Collaborative
+We work as one and win together, each bringing unique strengths that contribute to diversity of thought for better outcomes. Leveraging our own work management platform, we foster an environment of creative collaboration and shared achievement.
+ Creative
+We strive to succeed through continuous innovation. It’s our pursuit of novel concepts that helped us create a market category. We continue to cultivate a workplace that fosters creative thinking as a means of transcending conventional boundaries and empowers us to break new ground to deliver extraordinary work management solutions.&amp;nbsp;
+ Committed
+We believe in ownership at all levels of the organization, by owning workflows from start to finish. Each member of our team is an integral part of this commitment, establishing work as a platform for personal growth and transformation, as well as collective success and growth.
+&amp;nbsp;
+
+Check out our&amp;nbsp;LinkedIn Life Page, Company culture page, Instagram, Wrike Engineering Team,&amp;nbsp;Medium, Meetup.com, Youtube for a feel for what life is like at Wrike.&amp;nbsp;
+
+
+
+To apply: https://weworkremotely.com/remote-jobs/wrike-senior-product-builder-talent-pool?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Sat, 21 Nov 2026 06:03:00 +0000</pubDate></item><item><title>Ritual: Growth Engineer</title><link>https://weworkremotely.com/remote-jobs/ritual-growth-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote
+
+
+About Ritual&amp;nbsp;
+Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies.About the role
+As a Growth Engineer at Ritual, you will spearhead integration of Ritual’s cutting-edge AI infrastructure with partner applications and protocols, expanding the network's reach and impact. Your efforts will allow technology partners in the web3 space and beyond to take advantage of Ritual’s AI infrastructure stack, in creating novel, first-of-their-kind applications.
+
+Support the full-scale partner integration lifecycle: including initial scoping, product integration and development, deployment, and maintenance
+Provide technical support to partners, develop reusable best practices and standards, and work with partners to identify and build new products and usage patterns tailored to their use cases
+Extend and maintain comprehensive documentation for our integration APIs and SDKs
+Interface with various technologies, including AI/ML, distributed systems, and blockchain, to deliver robust integration solutions
+Evaluate and adopt new tooling and technologies to improve any of the functionalities detailed above
+
+About you
+This role is for you if you have:
+
+Expertise in blockchain engineering, particularly in forward-deployed environments; familiarity with common web3 development libraries and tooling (think, Ethers, Viem, Foundry, etc.) is a strong signal
+Well-rounded understanding of the web3 landscape; experience interacting with protocols across the stack including in DeFi, different L1/L2 environments, bridges, and more is preferred
+Strong engineering foundation; fluency in at least one of Python or TypeScript and hands-on experience working with Solidity and EVM smart contract environments as well as Unix familiarity
+Desire to dive in at the lowest level; experience to know when not to
+Strong communication and collaboration abilities; emphasis on written communication
+
+Extras&amp;nbsp;
+
+Experience deploying scalable, secure, high-performance infrastructure and applications on AWS/GCP, especially using infrastructure-as-code tools like Terraform
+Past experience in contributing to or maintaining open-source projects
+
+Why join us&amp;nbsp;
+
+Join a passionate group of engineers, researchers, and operators on a mission to build the next generation of AI infrastructure&amp;nbsp;
+Highly competitive compensation package, including annual discretionary bonus &amp;amp; optimized tax structure compared to the vast majority of web3 startups
+Top 1% of benefits across the web3 startup space
+100% of premiums covered on highest quality healthcare&amp;nbsp;
+Aggressive company 401k match
+Fully remote and/or hybrid, up to you!
+Participate in virtual and in-person events
+Much much more!
+
+
+To apply: https://weworkremotely.com/remote-jobs/ritual-growth-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sat, 21 Nov 2026 06:02:45 +0000</pubDate></item><item><title>Ritual: Frontend Engineer</title><link>https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote
+
+
+About Ritual&amp;nbsp;
+Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies.About the role
+As a Frontend Engineer at Ritual, you'll build sophisticated interfaces that enable developers to interact with our AI and blockchain infrastructure, as well as rapidly build prototypes built on top of Ritual Chain. You'll create intuitive dashboards and monitoring tools that make complex distributed systems accessible and manageable, from tracking cross-chain transactions to monitoring AI compute nodes, and much more.
+
+Design and implement transaction monitoring interfaces that visualize the complete lifecycle across Ritual's infrastructure, including broker status, node operations, and cross-chain interactions
+Build and maintain dashboard interfaces for things like node deployment, monitoring, and management across cloud providers
+Develop web applications that enable users to provision and manage customized node infrastructure through intuitive interfaces
+Create responsive dashboards for real-time monitoring of distributed compute resources and container management
+Design and implement DeFi-style interfaces for protocol interactions, similar to DEX and vault management experiences
+Work closely with product, design, and backend teams to create seamless user experiences
+Participate in code reviews and provide constructive feedback to team members
+Writing efficient, high-quality code that maintains our high standards for user experience
+
+About you
+
+Robust fundamental understanding of HTML/CSS, TypeScript, and React
+Strong experience productionizing user interfaces for decentralized applications that interact directly with various EVM-based blockchains
+Strong experience with popular Web3 wallet integration libraries (wagmi, ethers, etc.) and blockchain interaction patterns
+Proven full-stack experience, with the ability to diagnose and resolve end-to-end issues independently from frontend to backend, including familiarity with API design and server-side architectures
+Proficiency with Linux and command-line environments for development and debugging
+Experience building responsive monitoring dashboards and data visualization interfaces
+Expertise in state management patterns and real-time data handling
+Strong understanding of cross-chain transaction flows and blockchain infrastructure
+Experience with modern frontend build tools and deployment pipelines
+Ability to act quickly under high pressure scenarios and context switch at a high frequency
+A high level of end-to-end ownership and self-direction, with excellent communication skills
+Hungry, high-energy and ability to work within and meet deadlines in a fast-paced environment
+
+Nice to have
+
+Proven track record developing multi-platform applications (web, desktop, mobile)
+Experience building interfaces for distributed systems or node management
+Background with AI/ML infrastructure monitoring and management
+Familiarity with container orchestration and cloud provider interfaces
+Experience with Electron or similar desktop application frameworks
+Knowledge of GraphQL and real-time data subscriptions
+Contributions to open-source projects in the web3 space
+
+Why join us
+
+Join a passionate group of engineers, researchers, and operators on a mission to build the next generation of AI infrastructure
+Highly competitive compensation package, including annual discretionary bonus &amp;amp; optimized tax structure compared to the vast majority of web3 startups
+Top 1% of benefits across the web3 startup space
+100% of premiums covered on highest quality healthcare
+Aggressive company 401k match
+Fully remote and/or hybrid, up to you!
+Participate in virtual and in-person events
+Much much more!
+
+
+To apply: https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sat, 21 Nov 2026 06:02:45 +0000</pubDate></item><item><title>Smartsheet: Software Engineer II - Full Stack (Remote Eligible)</title><link>https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters:  -REMOTE, USA-
+
+
+For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.As a Software Engineer II at Smartsheet, you will help build the next generation of our platform while tackling meaningful distributed systems challenges alongside a talented engineering team. You will collaborate closely with product managers and fellow engineers through code reviews and architectural discussions, and you will have the opportunity to mentor junior engineers as you grow in your own career. This role is a strong fit for someone with a couple of years of hands-on development experience who is ready to take on more ownership, sharpen their skills in cloud infrastructure, and help shape how the team uses AI tools to work smarter and faster.
+You Will:
+
+Build scalable back-end services for the next generation of applications at Smartsheet (Kotlin, Java)
+Solve challenging distributed systems problems and work with modern cloud infrastructure (AWS, Kubernetes)
+Take part in code reviews and architectural discussions as you work with other software engineers and product managers
+Mentor junior engineers on code quality and other industry best practices
+Forge a strong partnership with product management and other key areas of the business
+Actively use AI tools to improve personal and team efficiency across coding, testing, design, and troubleshooting, exploring AI integration opportunities within team processes and features, and coaching others on effective AI use
+
+You Have:
+
+2+ years software development experience building highly scalable, highly available applications
+2+ years of programming experience with full stack technologies such Java, Kotlin or TypeScript
+2+ years of experience with cloud technologies (AWS, Azure, etc.)
+Experience developing, documenting, and supporting REST APIs
+6+ months professional experience leveraging AI to improve personal productivity in service of building complex SaaS feature sets
+A degree in Computer Science, Engineering, or a related field or equivalent practical experience
+Legally eligible to work in the U.S. on an ongoing basis
+Current US Perks &amp;amp; Benefits:
+
+Employer subsidized medical/vision and dental coverage for full-time employees
+401k Match to help you save for your future (50% of your contribution up to the first 6% of your eligible pay)
+Monthly stipend to support your work and productivity
+Flexible Time Away Program, plus Sick Time Off
+US employees are automatically covered under Smartsheet-sponsored life insurance, short-term, and long-term disability plans
+US employees receive 12 paid holidays per year
+Up to 24 weeks of Parental Leave
+Personal paid Volunteer Day to support our community
+Opportunities for professional growth and development including access to Udemy online courses
+Company Funded Perks, including a counseling membership, local retail discounts, and your own personal Smartsheet account
+Teleworking options from any registered location in the U.S. (role specific)
+
+Smartsheet provides a competitive base salary range for roles that may be hired in different geographic areas we are licensed to operate our business from. Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills, and specific candidate location. In addition, this role will be eligible for a market competitive incentive opportunity.US Base Salary Pay Range$125,000—$175,000 USD&amp;nbsp;
+Get to Know Us:
+At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.
+Equal Opportunity Employer:
+Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.&amp;nbsp;
+If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.
+&amp;nbsp;
+&amp;nbsp;
+
+To apply: https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sat, 21 Nov 2026 06:02:26 +0000</pubDate></item><item><title>Cockroach Labs: Member of Technical Staff (Storage)</title><link>https://weworkremotely.com/remote-jobs/cockroach-labs-member-of-technical-staff-storage?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: New York, NY; Remote, United States; San Mateo, CA; Toronto, Canada
 
 
 
@@ -1059,403 +1421,4 @@ PMP, ITIL, or equivalent professional certification.
 Direct hands-on experience with Rocketlane.
 For US-based RolesAll applicants must be authorized to work for any US employer in the United States. Locality Media LLC is unable to sponsor or transition sponsorship ownership of employment visas at this time. Hiring is contingent upon candidates successfully passing a criminal background check. As part of the I-9 verification of authorization to work in the US, Locality Media participates in E-Verify.Physical Demands and Work EnvironmentReasonable accommodation may be made to enable qualified employees and applicants to perform the essential functions as outlined above. If you require an accommodation during the interview process, please reach out to people@firstdue.com.Working at First DueFirst Due offers a comprehensive compensation and benefits package for eligible employees, including competitive pay, medical, dental, and vision coverage, FSA/HSA, 401(k), flexible PTO, a fully remote workplace, a technology stipend, opportunities for advancement, and other benefits and perks that sets our team apart. Visit www.firstdue.com to learn more.If you are a resident of a state requiring wage transparency, please reach out to people@firstdue.com&amp;nbsp;for a reasonable estimate of annual base compensation and any eligible incentive compensation.&amp;nbsp;The actual compensation offered to successful candidates for roles may be higher or lower, based on non-discriminatory criteria including but not limited to relevant professional experience, geographic location, knowledge, skills, and abilities.&amp;nbsp;This range will be reviewed on a regular basis.First Due is an equal opportunity employer. We do not discriminate in any aspect of employment on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status, or any other protected status or class. We are committed to promoting an environment of respect, acceptance, diversity and inclusivity, and equal opportunity. Discrimination and harassment of any type in any form will not be tolerated.When you apply for a role at Locality Media, LLC d/b/a First Due, we collect personal information such as identifiers (e.g., name, email, phone number), professional and employment information, education information, and information you provide in your application materials. We use this information to evaluate your candidacy, communicate with you, and manage our recruiting process. We may share this information with our service providers who assist with recruiting and background screening. We do not sell or share applicant personal information for cross-context behavioral advertising. We retain applicant information in accordance with our data retention policies. California residents have rights under the California Consumer Privacy Act (CCPA), as amended by the CPRA. For more information, please review our Candidate Privacy&amp;nbsp;here.
 
-To apply: https://weworkremotely.com/remote-jobs/first-due-implementation-consultant-fire-prevention?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 20 Nov 2026 17:01:04 +0000</pubDate></item><item><title>Fin: Senior Manager, Solutions Engineering</title><link>https://weworkremotely.com/remote-jobs/fin-senior-manager-solutions-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: NYC, Remote; San Francisco, California
-
-
-Fin, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.
-Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.
-Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI.
-Ready to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce.What's the opportunity?&amp;nbsp;
-We’re seeking a transformational Solutions Engineering leader to lead our Mid Market and Enterprise SE teams in North America. You’ll be a pivotal figure in helping Intercom scale its AI-driven support platform to some of the world’s most well-known brands. This role will shape how we engage with large, complex organizations, defining our go-to-market, building a world-class team, and delivering tangible customer outcomes through innovation and credibility.
-This role is both strategic and hands-on. You will lead a Solutions Engineering team focused on winning complex deals, creating vertical-specific solution architectures, and building repeatable playbooks. We believe in leaders who are open to be a player and a coach, regardless of seniority. You’ll collaborate closely with Sales, Success, Product, Engineering, and Services to deliver customer transformation through Intercom’s AI-first platform – be it through strategic guidance as a senior leader on the team, or securing deals with your own technical credibility where needed.
-What will I be doing?&amp;nbsp;
-
-Define and evolve the strategic vision and go-to-market (GTM) approach for the Solutions Engineering function.
-Lead, coach, and scale a high-performing SE team across global regions and core verticals.
-Operate as a player-coach, actively engaging in strategic deals while developing team capabilities.
-Support complex, six-figure sales cycles with technical guidance, architecture, demos, and product evaluation support, as well as sales expertise.
-Serve as a trusted technical advisor and executive point of contact for large customers.
-Partner closely with Sales, Product, Marketing, and R&amp;amp;D to shape verticalized GTM motions and solution strategy.
-Champion a customer-obsessed culture across the pre-sales journey – from outbound to implementation.
-Lead discovery, design, and delivery of tailored technical solutions, including PoCs and business value assessments.
-Build reusable, scalable solution frameworks, and industry-specific technical assets.
-Advocate for customer needs and insights internally to influence product roadmap and prioritization.
-Represent Intercom and the SE function externally through executive meetings and strategic events.
-Foster strong relationships with C-level stakeholders, translating AI product capabilities into tangible business impact.
-
-What skills do I need?&amp;nbsp;
-
-5+ years of pre-sales experience as a Sales Engineer, Solutions Engineer/Architect, or related individual contributor role.
-Having 3+ years of experience leading technical pre-sales teams, with a proven track record of hiring, mentoring, and managing high-performing teams.
-Ideally, experience selling AI, data, or highly technical products; or at the very least, deep curiosity and utilization of AI on your day-to-day.
-Comfortable with ambiguity in environments with an ability to stay focused and thrive under pressure while working with customers to solve their most challenging issues.
-Have a humble attitude, and a passion to help others, with a willingness to learn whatever it takes to support the team and help our customers thrive.
-A track record of consistently delivering revenue numbers, producing accurate forecasts, while maintaining a focus on team development and growth
-Excellent communication and presentation skills
-
-The OTE salary range for candidates within the San Francisco Bay Area or NYC is $279,000-$333,250. Actual base pay will depend on a variety of factors such as education, skills, experience, location, etc. The base pay range is subject to change and may be modified in the future. All regular employees may also be eligible for the corporate bonus program or a sales incentive (target included in OTE) as well as stock in the form of Restricted Stock Units (RSUs).&amp;nbsp;&amp;nbsp;
-#LI-HybridUnleash Your Potential
-When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and be your best, and our AI agents accelerate your impact so you can do your best. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.
-In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits. At Fin, we want to give people what they need to do the best work of their careers. Our benefits and programs are designed to support your health and wellbeing, your family, your time away from work, and your financial future. Offerings vary by location in line with local practices and requirements. Learn more about working at Fin and the benefits we offer at fin.ai/careers. Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Salesforce will consider for employment qualified applicants with arrest and conviction records.&amp;nbsp;
-Policies&amp;nbsp;
-Fin has a hybrid working policy. We believe that working in person helps us stay connected, collaborate easier and create a great culture while still providing flexibility to work from home. We expect employees to be in the office at least three days per week.
-We have a radically open and accepting culture at Fin. We avoid spending time on divisive subjects to foster a safe and cohesive work environment for everyone. As an organization, our policy is to not advocate on behalf of the company or our employees on any social or political topics out of our internal or external communications. We respect personal opinion and expression on these topics on personal social platforms on personal time, and do not challenge or confront anyone for their views on non-work related topics. Our goal is to focus on doing incredible work to achieve our goals and unite the company through our&amp;nbsp;core values.&amp;nbsp;&amp;nbsp;
-Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination.&amp;nbsp;Know your rights: workplace discrimination is illegal. Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.
-&amp;nbsp;
-
-To apply: https://weworkremotely.com/remote-jobs/fin-senior-manager-solutions-engineering?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 20 Nov 2026 06:02:02 +0000</pubDate></item><item><title>Squarespace: Senior Security Engineer</title><link>https://weworkremotely.com/remote-jobs/squarespace-senior-security-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: New York City; Remote
-
-
-Squarespace is looking for a Software Engineer, Product Security to build security controls directly into our AI products as they grow. Our Product Security team ensures that customer-facing surfaces across Squarespace's expanding AI portfolio are protected from the ground up, not patched after the fact. We are a focused, embedded team that works at the intersection of platform engineering and security. You will work closely with AI product, platform engineering, and infrastructure teams. This is an opportunity to shape how security is practiced inside a rapidly scaling set of AI products at a critical point in their development. You will work remotely and report to the Security Engineering Manager.
-You'll Get To...
-
-Design and implement security controls for customer-facing AI product surfaces, including products currently in beta
-Identify and mitigate security risks in systems design before they reach production
-Build security tooling and processes that integrate into engineering workflows across product teams
-Review code and architecture for vulnerabilities and partner with engineers to resolve them
-Define standards for how security is applied across the product development lifecycle
-
-Who We're Looking For
-
-5 or more years of experience building and securing production software systems at scale
-Proficiency writing secure, maintainable code and identifying security flaws in code reviews across common languages and frameworks
-Demonstrated ability to evaluate and design systems with security requirements as a first-order constraint, not an afterthought
-Experience finding and remediating vulnerabilities across web, API, or platform-level surfaces
-Proven ability to communicate security risk and trade-offs clearly to engineering and product partners
-Nice to have: Experience securing AI or machine learning systems
-Nice to have: Familiarity with CI/CD pipeline security and integrating security tooling into deployment workflows
-
-Benefits &amp;amp; Perks
-
-A choice between medical plans with an option for 100% covered premiums&amp;nbsp;
-Fertility and adoption benefits
-Access to supplemental insurance plans for additional coverage
-Headspace mindfulness app subscription
-Global Employee Assistance Program
-Retirement benefits with employer match
-Flexible paid time off
-12 weeks paid parental leave and family care leave
-Pretax commuter benefit
-Education reimbursement
-Employee donation match to community organizations
-7 Global Employee Resource Groups (ERGs)
-Dog-friendly workplace
-Free lunch and snacks
-Private rooftop
-Hack week twice per year
-
-Cash Compensation Range: $118,000 - $207,000 USD
-The base salary for this position will vary based on job-related criteria including relevant skills, experience, and location, among other factors.
-In addition to the cash compensation above (which includes base salary and, where applicable for eligible roles, may include overtime pay), Squarespace employees are eligible to be granted an option to purchase our common stock. Sales positions generally offer a competitive On Target Earnings (OTE) incentive structure in addition to base salary.
-About Squarespace
-Squarespace is a design-driven platform helping entrepreneurs build brands and businesses online. We empower millions of customers in more than 200 countries and territories with all the tools they need to create an online presence, build an audience, monetize, and scale their business. Our suite of products range from websites, domains, ecommerce, and marketing tools, as well as tools for scheduling with Acuity and creating and managing social media presence with Bio Sites and Unfold. Our team of more than 1,700 is headquartered in New York City, with offices in Dublin, Ireland, and Aveiro, Portugal. For more information about our company, visit https://www.squarespace.com/about/careers.
-Our Commitment&amp;nbsp;
-Today, more than a million people around the globe use Squarespace to share different perspectives and experiences with the world. Not only do we embrace and celebrate the diversity of our customers, but we also work toward the same in our employees. At Squarespace, we are committed to equal employment opportunity regardless of race, color, ethnicity, ancestry, religion, national origin, gender, sex, gender identity or expression, sexual orientation, age, citizenship, marital or parental status, disability, veteran status, or other class protected by applicable law. We are proud to be an equal opportunity workplace.
-#LI-RemoteThank you in advance for providing the following details about your work history from your resume! This helps us ensure that your candidate information is accurate and consistent during the hiring process.
-&amp;nbsp;
-Squarespace will never solicit your personal banking information or ask you to transfer money in connection with a job offer or interview. We also will not reach out to you via phone or SMS without your permission or knowledge.
-&amp;nbsp;
-If you plan to use AI in any capacity during your candidate journey, please review our Candidate AI Policy.
-
-To apply: https://weworkremotely.com/remote-jobs/squarespace-senior-security-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 20 Nov 2026 06:01:35 +0000</pubDate></item><item><title>Postscript: Senior Fullstack Engineer, Customer Context</title><link>https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote
-
-
-Postscript is the AI messaging platform trusted by 20,000+ Shopify brands — including Brooklinen, Ruggable, True Classic, and Dr. Squatch.&amp;nbsp;
-With a mission to make SMS your number one revenue driving channel, we built the best-in-class SMS marketing platform and launched revenue-driving AI features not available on any other platform. And we're just getting started.&amp;nbsp;
-Backed by Greylock and Y Combinator, fully remote since 2018.We are looking for a polyglot Senior Fullstack Engineer to join the Customer Context&amp;nbsp; team. You’ll help build and scale the foundational services, APIs, and pipelines that power the Postscript product. This role blends strong backend engineering skills with a deep appreciation for data intensive systems, performance, and reliability. You’ll collaborate closely with other software engineers, data engineers, and product to help e-commerce marketers maximize their revenue with best-in-class targeting and context-driven AI.
-This is a high-autonomy role for engineers who are energized by ambiguity, take genuine ownership of their work, and bring a strong point of view on how to build things well, without sacrificing speed or pragmatism. AI isn't a nice-to-have here — it's central to how we work. We expect our engineers to be active practitioners of AI-first development: fluent with the latest agentic coding tools, curious about what's emerging, and constantly pushing the boundary of what's possible with AI in their day-to-day craft. If you're the kind of engineer who's already experimenting with new models and tooling before anyone asks you to, you'll feel at home here.
-As a senior engineer at Postscript, you’ll no longer be only writing code but orchestrating it.&amp;nbsp;
-This position is fully remote and can be based in the US or Canada.
-What You'll Do
-
-Take deep ownership of systems and product areas on your team, and become the go-to technical expert for what you own
-Independently investigate, design, and execute solutions across distributed systems with a high degree of ambiguity
-Architect, build, and maintain highly available, scalable REST APIs and backend services for internal and external use
-Drive system decoupling, modularization, and technical debt reduction.. Improve long-term maintainability without blocking near-term delivery
-Build agentically as your default: leveraging concurrent autonomous agent workflows, owning the output, and keeping a steady queue of aligned work moving
-Stay at the forefront of emerging AI tooling and practices, bringing new techniques back to the team and helping raise the floor for how Postscript engineers work
-Contribute to how we think about integrating AI into our systems and workflows. That means not just using AI tools, but helping shape where and how AI creates leverage across the engineering org
-Collaborate cross-functionally with product, data, and go-to-market teams by communicating clearly and proactively in an async-first environment
-Identify and eliminate single points of failure, improving system resilience and knowledge redundancy across your team
-Improve how engineering gets done: bring better tools, fix workflow friction, build internal utilities when the leverage compounds
-
-What We're Looking For
-
-6+ years of experience building large-scale data-intensive backend systems and APIs
-You are an active, daily user of AI coding tools and are using them to maximize your output — Claude Code, Codex, Cursor, Copilot, or equivalent — and can speak concretely to how they've changed your output and your workflow
-Some or all of these languages: Python, Go, Rust, React, and TypeScript
-You follow the AI tooling landscape closely: new model releases, emerging agentic workflows, and evolving best practices aren't things you catch up on eventually.
-You think critically about AI output and you know where it accelerates you, where it introduces risk, and how to verify what it produces
-You are able to context switch quickly across concurrent workstreams
-Experience working on both 0-to-1 initiatives and complex existing systems, and knowing how to balance building new things with improving what's there
-You have working knowledge of event-driven distributed systems, Kafka, and familiarity with distributed data processing technologies (Flink/Spark/etc)
-Experience growing systems under production customer load, ideally from early days to the multi-terabyte stage
-Experience building and designing high-scale systems AWS with a broad variety of database technologies (RDBMS, OLAP, NoSQL, etc.)
-You know how to intelligently model relational data and design index strategies. You write performant SQL for transactional and analytical workloads
-Experience with infrastructure as code (eg, Terraform). You are comfortable evaluating and applying your infra changes.
-Familiarity building and observing applications on AWS &amp;amp; Kubernetes, ideally with Datadog, Signoz, or comparable observability tooling
-Clear, direct communication. Cross-functional partners and async teams can count on you to surface information proactively
-Strong instincts for technical tradeoffs informed by both engineering best practices and business priorities
-
-What You'll Love About Us
-
-Salary range of USD $175,000–$220,000 base plus significant equity (we do not have geo-based salaries)
-High growth startup — plenty of room for you to directly impact the company and grow your career
-Work from home (or wherever in US / Canada)
-Fun — we're passionate and enjoy what we do
-Competitive compensation and opportunity for equity
-Flexible paid time off
-Health, dental, vision insurance
-For information about how we use your personal data, please see our U.S. Job Applicant&amp;nbsp;Privacy Notice
-You are welcome here. Postscript is an ever-evolving place of equal employment for talented individuals.
-
-To apply: https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 20 Nov 2026 06:01:27 +0000</pubDate></item><item><title>Mercury: Engineering Manager - Bank Accounts</title><link>https://weworkremotely.com/remote-jobs/mercury-engineering-manager-bank-accounts?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
-
-
-Roman aqueducts quietly carried water across cities and made daily life possible. Their value was not in the structures themselves, but in everything they enabled.
-The Bank Accounts team plays a similar role at Mercury. We build the foundation for depository accounts*: managing money held in Mercury accounts and helping customers move money between accounts they own.&amp;nbsp;
-The work ahead is especially exciting: as Mercury is opening its own bank, this team will build a major part of the foundation needed to manage customer accounts at that scale. The systems and capabilities we build will support how customers open, use, manage, and move money between their accounts.
-Your job as an engineering manager at Mercury is to make our banking* core run so smoothly that people barely notice it’s there.
-In this role, you will:
-
-Lead a team of 4 to 8 senior engineers to deliver high-availability banking services.
-Translate company and product direction into clear, measurable team objectives.
-Build a predictable delivery system that makes progress, risks, and tradeoffs visible.
-Balance customer-facing improvements with platform reliability, operational readiness, and long-term maintainability.
-Partner with Product, Design, Risk, Compliance, and Operations to make Mercury’s banking products reliable, understandable, and useful.
-Hire and onboard engineers while maintaining a consistent, high-quality interview process.
-Hold the team accountable for using AI-assisted development responsibly, with appropriate testing, evaluation, review, and production safeguards.
-Give clear, useful feedback to engineers at every level.
-Create an environment where engineers can do their best work and grow their technical and leadership skills.
-
-You should:
-
-Have demonstrated the ability to lead a technical team.
-Have experience building or operating reliable financial, banking, payments, or other high-integrity systems.
-Be comfortable working across product, policy, infrastructure, and operational boundaries.
-Be able to turn ambiguous problems into clear decisions, owners, and execution plans.
-Have strong technical judgment and the ability to engage deeply with system design and implementation.
-Have experience developing senior engineers and creating opportunities for engineers to lead.
-Care deeply about correctness, reliability, customer experience, and operational excellence.
-Be familiar with our tech stack (specifically, Haskell and TypeScript), or have an interest in learning it.
-
-We encourage you to try our demo site if you’re interested in applying for the role.
-*Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC.
-Mercury values diversity &amp;amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.
-#LI-ES1Total RewardsThe total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.
-Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.
-Our target new hire base salary ranges for this role are the following:US employees (any location):$200,700—$250,900 USDCanadian employees (any location):$189,700—$237,100 CAD
-
-To apply: https://weworkremotely.com/remote-jobs/mercury-engineering-manager-bank-accounts?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 20 Nov 2026 06:01:19 +0000</pubDate></item><item><title>Twilio: Architect</title><link>https://weworkremotely.com/remote-jobs/twilio-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote - US
-
-
-Who we are&amp;nbsp;
-At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to&amp;nbsp;hundreds of thousands of businesses&amp;nbsp;and empower millions of developers worldwide to craft personalized customer experiences.
-Our dedication to remote-first work, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands..
-Hiring and how we work
-We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&amp;nbsp;
-Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.. See yourself at Twilio
-Join the team as Twilio’s next Architect on our Data Substrate team
-&amp;nbsp;
-About the job
-Twilio runs on data, and the platform underneath it is entering a major shift. Open table formats, the convergence of lakes and warehouses, tightening privacy regulation, and AI workloads are all changing what a data platform has to do. We’re hiring an Architect to set our direction through that shift and to make sure the systems we build over the next 3-5 years are the right ones.
-&amp;nbsp;
-You’ll own the technical strategy for our data platform, spanning storage, lake and lakehouse architecture, catalog and governance, and privacy-by-design. You’ll work across org boundaries, setting standards that dozens of teams build on and raising the technical bar for the engineers around you.
-&amp;nbsp;
-Responsibilities
-In this role, you’ll:
-
-Own the architecture and multi-year technical strategy for the data platform, including the lake/lakehouse, ClickHouse, Elasticsearch, and governance, and keep them coherent as one platform rather than separate systems. Define where each engine fits (for example, ClickHouse versus open table formats on object storage) and the migration path between them.
-Make and document the major design decisions (ADRs, RFCs) on storage and open table formats, catalog strategy, compute engines, tenancy, data placement, and build-versus-adopt tradeoffs, with cost and performance at petabyte scale as explicit design constraints.
-Set the reference architectures for how our core storage and query engines (ClickHouse, Elasticsearch, and lake engines) are deployed, tuned, scaled and operated as shared platforms, including capacity, cost, tenant isolation, and upgrade strategy.
-Define the reliability model for the platform: availability targets, failure domains, disaster recovery, observability, and incident response patterns that teams can adopt.
-Build privacy and compliance into the architecture, not onto it. Design deletion and right-to-erasure, retention, data residency, and PII classification so they work across the platform’s storage layers, backups, and derived datasets, including data that arrives from upstream streaming systems.
-Drive data governance: classification, catalog and metadata, lineage, access control integrated with our authentication and authorization systems, data contracts, quality and integrity standards, and a catalog teams actually use.
-Review designs and technical direction across the org, and act as the escalation point on hard distributed-systems and performance problems.
-Mentor principal and senior engineers, and grow architectural judgment across the org, not only within one squad.
-Partner with product, security, infrastructure and consuming teams to turn business needs into platform roadmaps, and say no or re-sequence when the tradeoffs require it.
-Track emerging data technologies (such as streaming-first architectures, federated query, and AI-ready data layers) and bring forward the ones worth adopting, with evidence from prototypes or benchmarks.
-
-&amp;nbsp;
-Qualifications&amp;nbsp;
-Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table!
-&amp;nbsp;
-Required:
-
-Bachelor’s or Master’s degree in Computer Science, Engineering, or a related field, or equivalent practical experience.
-15+ years of experience in software development or a related field, with at least 8 years in an architecture or senior technical leadership role.
-Proven track record of architecting and delivering large-scale data platforms and setting their technical strategy, on cloud infrastructure such as AWS, deployed with Kubernetes, Terraform and Helm.
-Deep expertise in storage and compute for analytical data: columnar and open table formats, lake and lakehouse architecture, partitioning, indexing, query planning, and how the choices affect cost and performance at petabyte scale.
-Breadth across data storage and retrieval technologies, with hands-on depth in at least two of: analytical/OLAP engines (e.g., ClickHouse), search engines (e.g., ElasticSearch/OpenSearch), and lake or distributed processing engines (e.g., Spark, Trino, Flink). You can reason about when to use each, how they interoperate, and how to migrate between them.
-Working knowledge of streaming systems (e.g., Kafka) and how they interact with downstream storage.
-Practical experience designing data governance at scale: data classification, catalog and metadata management, lineage, and access control integrated with authentication and authorization systems.
-Practical experience implementing privacy and compliance requirements (deletion, retention, residency) across a large, heterogeneous data estate.
-Proficiency in one or more of Python, Java, and Go.
-Track record of writing and driving architecture decisions across multiple teams, and of changing the direction of an organization’s technical roadmap through influence rather than authority.
-Experience elevating engineering standards and mentoring senior engineers across teams.
-Demonstrated commitment to operational excellence: architecting for high availability, observability and incident response in distributed systems, and being credible when a platform is failing in production.
-Strong written and verbal communication, including making a complex tradeoff clear to engineers and to senior leadership.
-
-&amp;nbsp;
-Desired:
-
-Experience operating one of these engines (e.g., ClickHouse, ElasticSearch) at scale, including replication, sharding, ingestion behavior, and multi-tenant isolation.
-Experience with catalog and metadata systems (e.g., Unity Catalog, Glue, Polaris, DataHub) and open table format catalog strategy.
-Experience with a platform migration across domains or ownership models, such as moving from central to domain-owned data.
-A track record of measurable cost optimization on large data platforms.
-Networking and network security knowledge.
-
-&amp;nbsp;
-Location
-This role will be remote, and based in the United States.&amp;nbsp;
-&amp;nbsp;
-Travel&amp;nbsp;
-We prioritize connection and opportunities to build relationships with our customers and each other. For this role, you may be required to travel occasionally to participate in project or team in-person meetings.
-&amp;nbsp;
-What We Offer
-Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location
-Compensation
-*Please note this role is open to candidates outside of California, Colorado, Hawaii, Illinois, Maryland, Massachusetts, Minnesota, New Jersey, New York, Vermont, Washington D.C., and Washington State. The information below is provided for candidates hired in those locations only.
-&amp;nbsp;
-The estimated pay ranges for this role are as follows:
-
-Based in Colorado, Hawaii, Illinois, Maryland, Massachusetts, Minnesota, Vermont or Washington D.C. : $211,920 - $264,900.&amp;nbsp;
-Based in New York, New Jersey, Washington State, or California (outside of the San Francisco Bay area): $224,400 - $280,500.
-Based in the San Francisco Bay area, California: $249,360 - $311,700.
-
-&amp;nbsp;
-This role may be eligible to participate in Twilio’s equity plan and corporate bonus plan. All roles are generally eligible for the following benefits: health care insurance, 401(k) retirement account, paid sick time, paid personal time off, paid parental leave.
-The successful candidate’s starting salary will be determined based on permissible, non-discriminatory factors such as skills, experience, and geographic location.
-&amp;nbsp;
-Application deadline information
-Applications for this role are intended to be accepted until 1/4/2027 but may change based on business needs.&amp;nbsp;. 
-Twilio thinks big. Do you?
-We like to solve problems, take initiative, pitch in when needed, and are always up for trying new things. That's why we seek out colleagues who embody our values — something we call Twilio Magic. Additionally, we empower employees to build positive change in their communities by supporting their volunteering and donation efforts.
-So, if you're ready to unleash your full potential, do your best work, and be the best version of yourself, apply now! If this role isn't what you're looking for, please consider other open positions.. 
-Stay alert to recruitment fraud
-We care about your safety. Scammers sometimes impersonate Twilio recruiters through fake job postings, emails, websites, or messages. Please ensure you are engaging with an official @twilio.com email address. We will never ask for payment, gift cards, cryptocurrency, or banking information during the recruiting process. We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps.. 
-Twilio is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Qualified applicants with arrest or conviction records will be considered for employment in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Additionally, Twilio participates in the E-Verify program in certain locations, as required by law.
-
-To apply: https://weworkremotely.com/remote-jobs/twilio-architect?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 20 Nov 2026 06:01:19 +0000</pubDate></item><item><title>Bybit: Client Services Analyst - Swedish</title><link>https://weworkremotely.com/remote-jobs/bybit-client-services-analyst-swedish?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs</link><description>Headquarters: Europe - Remote
-
-
-About Us
-
-Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 80 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.
-&amp;nbsp;
-Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.
-&amp;nbsp;
-Today, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services.
-
-Please noted only Bilinguish speaker - English and Swedish acceptable for this role.
-&amp;nbsp;
-Responsibilites
-
-
-Assist clients on all inquiries via live chat or email
-
-
-Ensure efficient and excellent customer service experience provided
-
-
-Be well equipped with the Company's platform/product including keeping abreast of general market conditions
-
-
-Diligently and effectively manage and follow up on inquiries/complaints of current/prospective clients
-
-
-Possess a strong ability to understand what customers truly need and convert it to constructive feedback and suitable solutions for management
-
-
-Ensure frontline operations are smooth, including flagging out any necessary discrepancy or situational risk to management on time.
-
-
-Continuously seek improvement to enhance team’s performance and work efficiency including overall work process
-
-
-&amp;nbsp;
-Requirement
-
-
-Ideal candidate possess bachelor degree in finance / economics / mathematics or any related capacity
-
-
-Minimum diploma in business administration or business management with keen and sharp eye for numbers
-
-
-Preferably candidates with 2-4 years of customer service experience, trained in frontline operations (Livechat and Email)
-
-
-Advantageous for candidates with experience working in financial institutions, fintech
-
-
-Someone with sharp acumen and keen eyes with numbers and statistics is ideal for this position.
-
-
-Proficient in English &amp;amp; Swedish in communication and writing in order to liaise with dedicated market counterparts
-
-
-Possess great passion to develop knowledge and a long-term career in fintech/crypto trading firms
-
-
-Team player, who is committed and self-driven, with the ability to respond positively to a client's request for assistance
-
-
-Able to perform 5 days' shift work including weekends &amp;amp; Public Holidays (8am-5pm /4pm-1am /12am-9am)
-
-
-Why Join UsAt Bybit, we are committed to fostering a supportive and enriching work environment.&amp;nbsp;Our benefits include:- Study Growth Fund: We support your professional development and continuous learning.- Internal Events: Participate in regular team-building activities, workshops, and events designed to promote collaboration and innovation.- Global Collaboration: Be part of a diverse, international team, working alongside colleagues from around the world.- Career Advancement: Access opportunities for growth and advancement within a rapidly expanding global company.- Internal Mobility: Grow with us- Your long-term development is important to us. We offer internal job opportunities to help build your career path.
-
-To apply: https://weworkremotely.com/remote-jobs/bybit-client-services-analyst-swedish?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Fri, 20 Nov 2026 06:00:50 +0000</pubDate></item><item><title>Collibra: Senior Customer Support Engineer</title><link>https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote, Australia
-
-
-Joining Collibra’s Support team
-Collibra seeks to expand our Support Engineering team with the addition of a Senior Technical Support Engineer to support the company's growth.
-Collibra’s Senior Technical Support Engineers provide support that increases Collibra’s credibility as an organization with world-class personnel and processes that can be relied upon as customers increase their product usage.
-Senior Technical Support Engineers at Collibra are responsible for
-
-Managing all communication with customers and partners required to resolve support tickets.
-Assessing if support tickets are feature requests or product bugs.
-Resolving support tickets within the limits of contractual service level agreements (SLA).
-Replicating bugs.
-Training and mentoring junior support engineers.
-Coordinating and tracking the escalation of tickets.
-Maintaining a record of all communication and actions in Zendesk.
-Contributing frequently answered questions to the Collibra knowledge base.
-Participating in replying to Collibra community questions and discussions.
-
-You have
-
-You have 3-5 years in a customer facing role, ideally in a SaaS environment.
-Analytical and methodical problem solving skills.
-Must have: Hands on experience with Linux as well as experience with relational and non-relational database/data sources (MySQL, PostgreSQL).
-Experience troubleshooting web-based applications.
-Experience with Java and REST API.
-Experience working closely with software developers.
-Excellent knowledge of certificates - SSL, SSO, and LDAP.
-Bachelor's Degree in Computer Science or related field or equivalent experience.
-Demonstrated proficiency in leveraging AI tools (e.g., Claude, Gemini, ChatGPT, Copilot) to solve real-world business challenges, drive measurable outcomes, or streamline workflows.
-A bachelor’s degree or equivalent related working experience is required.
-
-You are
-
-Customer focused and willing to put the customer at the center of everything you do.
-Eager to learn and utilize new technologies and tools.
-Team player, you’re at ease to synchronize with a lot of people and always think as a team.
-Skilled in big data technologies such as Kubernetes, Spark, and Hadoop.
-Investigator, you like to solve problems and investigate technical issues.
-Communicator, you’re at ease to sum-up, document, or explain complex situations.
-
-Measures of Success Are
-
-Within your first month, you will gain a fundamental knowledge of the Collibra Product Suite and become familiar with Support processes and procedures.
-Within your third month, you will have a functional knowledge of the Collibra Product Suite and begin fielding support tickets in a limited capacity.
-Within your sixth month, you will handle a steady flow of standard support cases, contribute to our customer-facing knowledge base, and be able to handle urgent, product down support issues.
-
-&amp;nbsp;Benefits at Collibra
-Collibra recognizes and values that everyone has different needs, interests, and life goals. We built our benefits program with flexibility in mind to support you and your loved ones through a diverse range of circumstances and life events. These flexible offerings sit on a foundation of competitive compensation, health coverage, and time off. Learn more about Collibra’s benefits.
-We create inclusion and belonging through how we onboard, meet, connect, engage, and communicate. Learn more about&amp;nbsp;diversity, equity, and inclusion at Collibra.
-At Collibra, we’re proud to be an equal opportunity employer. We realize the key to creating a company with a world-class culture and employee experience comes from who we hire and creating a workplace that celebrates everyone.
-With this, we proudly consider qualified applicants without regard to race, color, religion, creed, gender, national origin, age, disability, veteran status, sexual orientation, pregnancy, sex, gender identity, gender expression, genetic information, physical or mental disability, HIV status, registered domestic partner status, caregiver status, marital status, veteran or military status, citizenship status or any other legally protected category. If you have a need that requires accommodation, let us know by completing our&amp;nbsp;Accommodations for Applicants form.
-
-To apply: https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 20 Nov 2026 06:00:44 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/first-due-implementation-consultant-fire-prevention?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 20 Nov 2026 17:01:04 +0000</pubDate></item></channel></rss>
