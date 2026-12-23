@@ -156,7 +156,399 @@ The above statements describe the general nature and level of work for this posi
 
 PI288024528
 
-To apply: https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Wed, 28 Oct 2026 21:42:43 +0000</pubDate></item><item><title>TransPerfect: Plumeria - Voice Message Collection Project - India</title><link>https://weworkremotely.com/remote-jobs/transperfect-plumeria-voice-message-collection-project-india?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: India
+To apply: https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Wed, 28 Oct 2026 21:42:43 +0000</pubDate></item><item><title>Ritual: Software Engineer Intern</title><link>https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote
+
+
+About Ritual&amp;nbsp;
+Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies.About the role&amp;nbsp;&amp;nbsp;
+
+Prototype rapidly, iterate and execute quickly based on technical guidance&amp;nbsp;
+Work at the frontier of modern cryptographic schemes and open-source AI
+Release your work into the open-source world and build alongside the Ritual community
+
+About you
+
+Intellectually curious around intersections of interdisciplinary fields ranging from game theory to cryptography to machine learning
+Quick iteration and development cycles on writing and/or proof-of-concept
+
+Extras
+
+Experience in cryptography,&amp;nbsp; machine learning software projects, ideally in open-source land
+
+Why join us&amp;nbsp;
+
+Join a passionate group of engineers, researchers, and operators on a mission to build the next generation of AI infrastructure hardened by cryptographic schemes
+We work completely in open-source and ship weekly
+Maximize your knowledge gradient around fields that typically would not intersect
+
+We’re open to exceptional people of all backgrounds for research (e.g. high school, undergraduate and postgraduate degree).
+
+To apply: https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Tue, 24 Nov 2026 18:32:09 +0000</pubDate></item><item><title>Twilio: DevOps Engineer (Observability)</title><link>https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote - Ireland
+
+
+Who we are&amp;nbsp;
+At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to&amp;nbsp;hundreds of thousands of businesses&amp;nbsp;and empower millions of developers worldwide to craft personalized customer experiences.
+Our dedication to remote-first work, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands..
+Hiring and how we work
+We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&amp;nbsp;
+Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.. See yourself at Twilio&amp;nbsp;
+Join the team as our next Software Engineer on Twilio’s platform engineering observability team.
+About the job
+This position is needed to help our platform engineering observability team. Twilio is undergoing a large-scale observability transformation—and you can help shape the foundation. Observability is a strategic pillar and a key enabler for faster incident response, deeper customer-centric insights, and more cost-effective platform operations.
+As a Software Engineer on the Platform Observability team, you’ll play a critical role in re-architecting how telemetry flows and is utilized through Twilio—making it structured, accessible, affordable, and actionable. Over the next 3 years, Twilio is rebuilding nearly every component of our observability platform, from data collection to real-time analytics. You will drive core initiatives that shift Twilio from fragmented tooling and wasteful data sprawl to a unified, OpenTelemetry-first observability stack built for scale.
+You’ll lead technically and strategically—designing platform components, influencing org-wide architectural decisions, mentoring engineers, and engaging directly with teams across Platform Engineering and R&amp;amp;D
+Responsibilities
+In this role, you’ll:
+
+Lead the end-to-end architecture and delivery of key observability platform components, with a focus on reliability, scalability, and usability.
+Drive consistency and quality across all observability signals—logs, metrics, traces, and continuous profiling—building intuitive workflows for engineers.
+Serve as a technical advisor and mentor across the platform org, guiding design decisions and aligning cross-team efforts with long-term architectural goals.
+Go deep in one or more problem areas (e.g., high-cardinality telemetry, distributed tracing correlation, compute cost insights), while ensuring the platform scales horizontally.
+Collaborate with product teams, SREs, and developer experience groups to deeply understand telemetry needs and integrate observability into core engineering workflows.
+Design and build developer-friendly tooling and APIs to support incident response, performance analysis, and platform debugging at scale.
+Leverage (and optionally contribute to) open-source standards like OpenTelemetry to ensure interoperability and extensibility.
+Champion a pragmatic approach to observability—balancing performance, cost, and user value across diverse engineering teams.
+
+Qualifications&amp;nbsp;
+Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table!
+*Required:
+
+Proven expertise in building and scaling observability systems (e.g., logging platforms, metrics pipelines, tracing infrastructure, or profiling tools).
+Lead technical execution for major components of Twilio’s observability overhaul, including our shift to centralized S3-based data lakes, OpenTelemetry instrumentation, and ClickHouse-backed query engines.
+Proficiency in at least one modern programming language (e.g., Go, Python, Java).
+Familiarity with high-cardinality data challenges and telemetry correlation techniques.
+Experience designing high-scale telemetry systems (e.g., Prometheus, ClickHouse, OpenTelemetry, Kafka, or equivalent).
+Solid understanding of distributed systems and the challenges of observability in complex, microservice-based environments.
+Experience with AWS, Kubernetes, and infrastructure-as-code tools.
+Provide architectural guidance and thought leadership across teams, helping to establish clear telemetry standards, efficient usage patterns, and scalable platform abstractions.
+Ability to make forward-looking technical decisions and lead others through ambiguity and chan
+
+Desired:
+
+Familiarity with ClickHouse, Grafana Mimir, Athena, or equivalent systems for log and metrics querying.
+Contributions to open-source observability tools or communities.
+Experience building cost visibility or FinOps tooling for cloud compute and telemetry pipelines.
+
+Location
+This role will be remote from Ireland.&amp;nbsp;
+Travel&amp;nbsp;
+We prioritize connection and opportunities to build relationships with our customers and each other. For this role, you may be required to travel occasionally to participate in project or team in-person meetings.
+What We Offer
+Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location.. 
+Twilio thinks big. Do you?
+We like to solve problems, take initiative, pitch in when needed, and are always up for trying new things. That's why we seek out colleagues who embody our values — something we call Twilio Magic. Additionally, we empower employees to build positive change in their communities by supporting their volunteering and donation efforts.
+So, if you're ready to unleash your full potential, do your best work, and be the best version of yourself, apply now! If this role isn't what you're looking for, please consider other open positions.. 
+Stay alert to recruitment fraud
+We care about your safety. Scammers sometimes impersonate Twilio recruiters through fake job postings, emails, websites, or messages. Please ensure you are engaging with an official @twilio.com email address. We will never ask for payment, gift cards, cryptocurrency, or banking information during the recruiting process. We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps.. 
+Twilio is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Qualified applicants with arrest or conviction records will be considered for employment in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Additionally, Twilio participates in the E-Verify program in certain locations, as required by law.
+
+To apply: https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Tue, 24 Nov 2026 18:32:02 +0000</pubDate></item><item><title>Datadog: Senior Sales Engineer - AI Accounts</title><link>https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-ai-accounts?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: California, USA, Remote
+
+
+As a Senior Sales Engineer on Datadog's AI Accounts team, you'll serve as the technical lead for a small portfolio of the world's leading AI labs — accounts that today represent a meaningful share of Datadog's revenue and are growing faster than any cohort in our business. You'll own the technical relationship end to end, work shoulder-to-shoulder with customer engineering teams in production, and help define how Datadog shows up for a cohort whose buying behavior looks nothing like traditional enterprise.
+This team was piloted earlier this year and is now being formalized. You'll be joining early enough to shape the playbook rather than inherit one.
+What You'll Do
+
+Own the technical relationship across a small portfolio of AI labs, go deep on how each customer trains, serves, and scales their models (and/or the downstream products and platforms), and become the person their engineers call first
+Partner with your AE to drive expansion inside accounts that grow unpredictably and fast: identify new workloads and teams as they spin up, and get in front of them before a need becomes a ticket
+Lead discovery inside flat, engineering-led organizations where influence sits with individual contributors rather than titles, and where there are no formal scoping calls to rely on
+Run full-scale POVs in production rather than controlled pilots: instrument real workloads at real scale, prove value against the customer's own success criteria, and work through the operational realities of doing that safely
+Act as an extension of the customer’s engineering/observability team rather than an external operator - this requires judgment about which standard gates serve the customer and which to break
+Work Slack-native and asynchronously as the default, with the responsiveness and proactive posture these accounts expect: flag new features, bugs, and incidents before they ask
+Bring product and engineering in early and often, and close the loop fast — leadership needs near-real-time signal from this cohort, and you'll be a primary source of it
+Deliver technical narratives that land with engineers who pay for capability first and rationalize cost second - savings is a downstream conversation, not an opener
+Build reusable assets and patterns from each engagement so the next lab onboards faster than the last
+Keep activity, deal progress, and customer context documented and current
+
+&amp;nbsp;
+Who You Are
+
+7+ years in Sales Engineering, Solutions Engineering, or a comparable technical customer-facing role; equivalent depth gained inside an AI lab, AI infrastructure company, or ML platform team is equally welcome
+Hands-on depth in the AI/ML infrastructure stack: GPU fleet management, distributed training, inference serving, model and agent evaluation, and the observability challenges specific to each
+Strong foundation in public cloud (AWS, Azure, GCP), Kubernetes, APM and distributed tracing, and modern, agentic observability practice and usage patterns (i.e. MCP)
+Comfortable in flat organizations - able to engage an IC and a founder in the same week and calibrate to both without reaching for hierarchy
+Biased toward doing: you'd rather solve a customer's problem and explain the shortcut afterward than ask permission first, and you have the judgment to know where that line sits
+Thrive in ambiguity and unpredictable growth - scoping, timelines, and account trajectories will change under you, repeatedly
+Actively coachable. The strongest people we hire ask for a dry run, take the feedback, and visibly change what they do on the next attempt
+Persistent about access. Getting time with people operating at this pace is hard, and you treat that as an interesting problem rather than a demoralizing one
+Demonstrated capability using AI tooling in your own workflow and scaling it to others — credibility with this cohort depends on being a practitioner, not an observer
+Experience mentoring peers or contributing to team enablement
+Willing to travel for multi-day onsites with customer engineering teams and for industry and research conferences
+
+Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about technology and want to grow your skills, we encourage you to apply.
+&amp;nbsp;Benefits and Growth:&amp;nbsp;
+
+Best-in-breed onboarding
+Generous global benefits
+Intra-departmental mentor and buddy program for in-house networking
+New hire stock equity (RSUs) and employee stock purchase plan (ESPP)
+Continuous professional development, product training, and career pathing
+An inclusive company culture, able to join our Community Guilds and Inclusion Talks&amp;nbsp;
+
+Benefits and Growth listed above may vary based on the country of your employment and the nature of your employment with Datadog.Datadog offers a competitive salary and equity package, and may include variable compensation. Actual compensation is based on factors such as the candidate's skills, qualifications, and experience. In addition, Datadog offers a wide range of best in class, comprehensive and inclusive employee benefits for this role including healthcare, dental, parental planning, and mental health benefits, a 401(k) plan and match, paid time off, fitness reimbursements, and a discounted employee stock purchase plan.The reasonably estimated yearly salary for this role at Datadog is:$149,000—$198,000 USD
+About Datadog:&amp;nbsp;
+Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram, LinkedIn, and Datadog Learning Center. 
+
+Equal Opportunity at Datadog:
+Datadog is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our Candidate Legal Notices for your reference.&amp;nbsp;
+Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete this form. This form is for accommodation requests only and cannot be used to inquire about the status of applications.&amp;nbsp;
+Privacy and AI Guidelines:
+Any information you submit to Datadog as part of your application will be processed in accordance with Datadog’s&amp;nbsp;Applicant and Candidate Privacy Notice. For information on our AI policy, please visit Interviewing at Datadog AI Guidelines.
+
+To apply: https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-ai-accounts?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Tue, 24 Nov 2026 18:31:42 +0000</pubDate></item><item><title>ZoomInfo Technologies LLC: Senior Employment Counsel</title><link>https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-employment-counsel?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote
+
+
+ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast.&amp;nbsp;
+ZoomInfo is looking for an experienced, pragmatic, and business-minded Senior Counsel, Labor &amp;amp; Employment to join our growing in-house legal team in a dynamic, fast-paced environment.
+In this role, you will own the full spectrum of employment matters across the company—from high-impact strategic advisory and executive consultation to the day-to-day, tactical support of our HR team. You will be responsible for providing practical advice across our U.S. workforce, as well as coordinating international employment matters across key regions (most notably the UK and India) in close partnership with the Human Resources team, business leaders, and executive stakeholders.
+While you will partner with senior leadership, you must also be ready and willing to roll up your sleeves on routine matters. Whether you are advising an experienced HR leader on a complex organizational issue or answering a granular, day-to-day question from an HRBP, you approach every issue with equal dedication and practical judgment. We need a trusted advisor who can communicate effectively with executive stakeholders, offer clear recommendations with appropriate guardrails, build repeatable structure, and help our business achieve its goals in a performance-first environment.
+&amp;nbsp;
+What You'll Do:
+Comprehensive Employment Support (From Tactical to Strategic)
+
+End-to-End Ownership: Own all employment matters across the company—no matter how small or routine. Provide reliable, day-to-day counseling and tactical execution on performance management, employee discipline, accommodations, leave, and terminations.
+Support Across All Levels: Partner with and support HR professionals at every level of the organization, from senior HR VPs to entry-level HRBPs. Meet HR partners where they are, providing patient, practical coaching and timely answers to operational questions.
+Deliver Recommendation-Oriented Advice: Provide actionable, pragmatic guidance that balances legal risk with commercial objectives, operational speed, and employee experience. Regularly present a clear point of view and recommended path forward rather than merely enumerating risks.
+Executive Communication: Translate complex employment-law issues into clear, concise, and business-oriented terms for senior leaders, distinguishing effectively between material exposure and manageable operational decisions.
+Support Decision-Making: Partner with the CHRO, Chief Business Officer, HR VPs, and finance/compensation executives to support key employment-related decisions and strategy. Recognize that business leaders own final personnel and business decisions, and provide robust operational and legal support for those decisions even when they differ from initial legal recommendations.
+Proactive Partnership: Maintain open-door collaboration and recurring alignment meetings with designated HR leaders to ensure seamless daily support.
+
+Global Compliance &amp;amp; Operations
+
+Global Employment Oversight: Oversee employment matters across all company jurisdictions (including the U.S., UK, Ireland, India, Canada, and Israel). Coordinate effectively with local outside counsel on international issues, building internal knowledge bases and repeatable playbooks rather than outsourcing oversight entirely.
+Policy &amp;amp; Agreement Maintenance: Review, update, and scale employment policies, procedures, handbooks, and agreements as the business evolves.
+Build Structure: Create and implement scalable processes, templates, and decision frameworks where current practices are informal, growing, or evolving.
+Outside Counsel Management: Effectively supervise and partner with outside counsel on litigation, administrative proceedings, and specialized matters, ensuring practical outcomes and cost efficiency.
+
+What Success Looks Like in Our Environment
+
+Pragmatic Risk Management: Comfortable supporting a fast-paced business that operates with a healthy and measured risk tolerance.
+Independent Judgment &amp;amp; Escalation: Capable of resolving most day-to-day matters independently while exercising strong judgment to immediately escalate issues with executive visibility, material financial impact, or significant reputational risk.&amp;nbsp;
+Influence Through Credibility: Able to build instant credibility and influence outcomes through strong relationships, clear communication, and business acumen.
+
+&amp;nbsp;
+What You Bring:
+Experience &amp;amp; Education
+
+8+ years of relevant employment law experience.
+In-House Experience: Strongly preferred. Candidates with significant law firm experience will be considered if they have served in an outside general counsel/embedded capacity or completed a corporate secondment.
+Company Environment: Experience in high-growth technology companies and/or public companies is highly valued.
+Licenses: Juris Doctor degree and active license to practice law in at least one U.S. jurisdiction.
+
+Skills &amp;amp; Competencies
+
+Communication &amp;amp; Judgment: Exceptional written, verbal, and executive-level communication skills, with the ability to explain complex legal ideas simply and make well-reasoned judgments under ambiguity.
+Project Management: Strong organizational skills with a proven track record of managing competing priorities, driving cross-functional projects, and building repeatable structure.
+Commercial Acumen: A performance-first mindset with a strong commitment to enabling business growth while protecting the organization from material exposure.
+Team Orientation: Ability to function independently as a self-starter while collaborating seamlessly across a diverse group of internal stakeholders.
+
+Travel
+
+Travel: Rare travel may be required (e.g., occasional on-site depositions, mediations, trials, or annual team off-sites in a U.S. office).
+
+&amp;nbsp;
+#LI-JH1 #LI-Remote
+&amp;nbsp;
+&amp;nbsp;Actual compensation offered will be based on factors such as the candidate’s work location, qualifications, skills, experience and/or training. Your recruiter can share more information about the specific salary range for your desired work location during the hiring process. We want our employees and their families to thrive.
+In addition to comprehensive benefits we offer holistic mind, body and lifestyle programs designed for overall well-being. Learn more about ZoomInfo benefits here.Below is the US base salary for this position. Additional compensation such as Bonus, Commission, Equity and other benefits may also apply.$154,000—$242,000 USDAbout us:&amp;nbsp;
+ZoomInfo (NASDAQ: GTM), the all-in-one AI GTM platform, enables sales, marketing, and customer success teams to execute their go-to-market strategy with confidence. Powered by the industry's most comprehensive B2B data, including more than 100 million companies, 500 million contacts, and billions of signals, ZoomInfo delivers the intelligence, automation, and integrations that modern revenue teams need to identify, engage, and convert their best buyers.
+ZoomInfo is committed to protecting your privacy when you apply for jobs with us. Please review our Job Applicant Privacy Notice for more details on how we handle your personal information.
+ZoomInfo may use a software-based assessment as part of the recruitment process. More information about this tool, including the results of the most recent bias audit, is available here.
+ZoomInfo is proud to be an equal opportunity employer, hiring based on qualifications, merit, and business needs, and does not discriminate based on protected status. We welcome all applicants and are committed to providing equal employment opportunities regardless of sex, race, age, color, national origin, sexual orientation, gender identity, marital status, disability status, religion, protected military or veteran status, medical condition, or any other characteristic protected by applicable law. We also consider qualified candidates with criminal histories in accordance with legal requirements.
+For Massachusetts Applicants: It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability. ZoomInfo does not administer lie detector tests to applicants in any location.
+
+To apply: https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-employment-counsel?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Tue, 24 Nov 2026 18:31:18 +0000</pubDate></item><item><title>Perdoceo Education Corporation: Adjunct Instructor- Cybersecurity- CTU Online</title><link>https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-cybersecurity-ctu-online?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
+    URL: https://myjobs.adp.com/pec/cx/job-listing
+
+
+Consistent with and supportive of CTU's mission (to provide industry-relevant higher education to a diverse student population through innovative technology and experienced faculty, enabling the pursuit of personal and professional goals), Adjunct Faculty members provide quality and innovative instruction and meaningful engagement with our students to successfully achieve the relevant course, program, and degree level outcomes and support their academic success.
+Responsibilities
+
+Prepare relevant, insightful, and engaging instructional materials and utilize existing course materials that support learning by CTU's student population.
+Provide instruction in assigned courses (including applicable laboratory or work that is integral to the courses) that aligns with CTU's curricula and outcomes, instructional modalities, course technologies, and faculty expectations.
+Engage and communicate with students to encourage their course participation and learning while maintaining mutual respect and professionalism.
+Relate professional/industry experience to CTU's Professional Learning Model by the continuation of professional/technical skills development, introduction of professional/industry perspectives into courses, and active awareness of professional/industry trends and opportunities.
+Maintain accessibility for and provide timely responsiveness to students, academic/faculty leadership, and University staff by telephone, CTU e-mail, and other appropriate means of communication.
+Establish and maintain weekly office hours for student questions/support.
+Assess student performance on course assignments and provide assignment feedback to support continued student growth and development.
+Maintain appropriate documentation of student course activities.
+Work with appropriate CTU teams (e.g., advising, academic/faculty leadership, and University staff) and leverage appropriate information to identify and support students who may be exceptional or challenged in their coursework and/or educational endeavors.
+Refer students to appropriate co-curricular and extra-curricular resources (e.g., advising, tutoring, library, learning centers, and career services).
+Participate in and contribute to CTU's academic governance through attendance at appropriate University/college/program meetings and participation in the academic assessment and institutional effectiveness process (including completion of appropriate surveys and participation in continuous improvement initiatives).
+Successfully complete required new faculty certification training, course-specific technology/pedagogical training, annual ethics and information technology policy training, and annual faculty development requirements.
+Provide periodic required documentation of ongoing and updated licensures, certifications, immunizations (as appropriate to the specific college/program), scholarship, and academic/professional experience (e.g., CVs/resumes).
+Work closely with Program Chair and/or Lead Faculty (as appropriate).
+Perform other responsibilities and abide by the appropriate policies and procedures contained in CTU's Faculty Handbook.
+
+Required Skills 
+
+Strong organizational and time management skills, with proficiency in meeting deadlines and urgency in responding to questions/requests.
+Strong interpersonal and oral presentation/written communication skills.
+Proficiency in working effectively, cooperatively, and flexibly in a team environment.
+Proficiency with standard office and mobile applications (i.e., word processing, presentations, e-mail, calendaring, teleconferencing, text messaging, personal computers, and smart phones/tablets).
+
+Required Experience 
+
+Master’s (or higher) in cybersecurity / closely related field or&amp;nbsp;any discipline + 18 grad credits in cyber
+3 + years recent&amp;nbsp;hands-on security experience aligned to NICE work roles
+At least one&amp;nbsp;major certification (CISSP, CISM, GIAC, CEH, or Security+)
+Proven online-teaching skills: daily LMS check-ins, 24-hr response to questions, grades posted ≤ 5 days
+Commit to lead one live virtual chat each week and maintain webcam/audio presence
+Comfortable delivering pre-built content and enriching with fresh, real-world examples
+Demonstrated commitment to staying current (conferences, new certifications, threat-intel contributions)
+Adhere to FERPA, accessibility and academic-integrity policies
+Inclusive, adult-learning-focused pedagogy that supports diverse, non-traditional learners
+
+Preferred Experience
+
+Doctorate or multiple advanced certifications (e.g., OSCP, GCFA, SC-100)
+Specialties in Cloud, OT/ICS, forensics, or threat intel for elective coverage
+Experience coaching CTF/CCDC teams
+
+What we offer*
+CTU generally compensates its Adjunct Faculty on a per quarter credit hour rate that takes into consideration a variety of factors, including campus (online and campus), degree level (undergraduate and graduate), and faculty rank (Instructor, Assistant Professor, Associate Professor, and Professor).
+Job Type: Part-time
+Pay: $331.50 - &amp;nbsp;$603.64 credit hour
+Benefits:
+Flexible schedule
+Tuition reimbursement (possible)
+*Most benefits apply to full-time employees. Some benefits apply to part-time employees as well. Benefits may vary by location and position and are subject to change at any time. Ask your recruiter for full details and information about eligible dependents.
+&amp;nbsp;
+About Colorado Technical University (CTU)
+For 55 years, Colorado Technical University has helped students fit a real-world education into their busy daily lives. With nearly 80 degree programs and concentrations in which students can pursue a variety of degrees at the Associate, Bachelor's, Master's and Doctoral level. CTU provides&amp;nbsp;flexible online classes, accessible through the Virtual Campus and the innovative, award winning CTU Mobile app. CTU has two brick and mortar campus locations in Colorado Springs and Denver South, Colorado. With the help of faculty and industry professionals, CTU has awarded over 109,000 degrees to traditional campus and online students since 1965. For more information about CTU, visit www.coloradotech.edu.
+Equal Opportunity Employer
+Colorado Technical University is committed to a policy of equal employment opportunity and considers all persons without regard to age, color, disability, genetic information, marital status, national origin, race, religion, sex, sexual orientation, veteran status or any other status protected by applicable federal, state or local law.
+&amp;nbsp;
+
+To apply: https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-cybersecurity-ctu-online?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Tue, 24 Nov 2026 17:00:54 +0000</pubDate></item><item><title>Perdoceo Education Corporation: Adjunct Instructor- Artificial Intelligence- CTU Online</title><link>https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-artificial-intelligence-ctu-online?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
+    URL: https://myjobs.adp.com/pec/cx/job-listing
+
+
+Position Description
+Consistent with and supportive of CTU's mission (to provide industry-relevant higher education to a diverse student population through innovative technology and experienced faculty, enabling the pursuit of personal and professional goals), Adjunct Faculty members provide quality and innovative instruction and meaningful engagement with our students to successfully achieve the relevant course, program, and degree level outcomes and support their academic success.
+Responsibilities
+
+Prepare relevant, insightful, and engaging instructional materials and utilize existing course materials that support learning by CTU's student population.
+Provide instruction in assigned courses (including applicable laboratory or work that is integral to the courses) that aligns with CTU's curricula and outcomes, instructional modalities, course technologies, and faculty expectations.
+Engage and communicate with students to encourage their course participation and learning while maintaining mutual respect and professionalism.
+Relate professional/industry experience to CTU's Professional Learning Model by the continuation of professional/technical skills development, introduction of professional/industry perspectives into courses, and active awareness of professional/industry trends and opportunities.
+Maintain accessibility for and provide timely responsiveness to students, academic/faculty leadership, and University staff by telephone, CTU e-mail, and other appropriate means of communication.
+Establish and maintain weekly office hours for student questions/support.
+Assess student performance on course assignments and provide assignment feedback to support continued student growth and development.
+Maintain appropriate documentation of student course activities.
+Work with appropriate CTU teams (e.g., advising, academic/faculty leadership, and University staff) and leverage appropriate information to identify and support students who may be exceptional or challenged in their coursework and/or educational endeavors.
+Refer students to appropriate co-curricular and extra-curricular resources (e.g., advising, tutoring, library, learning centers, and career services).
+Participate in and contribute to CTU's academic governance through attendance at appropriate University/college/program meetings and participation in the academic assessment and institutional effectiveness process (including completion of appropriate surveys and participation in continuous improvement initiatives).
+Successfully complete required new faculty certification training, course-specific technology/pedagogical training, annual ethics and information technology policy training, and annual faculty development requirements.
+Provide periodic required documentation of ongoing and updated licensures, certifications, immunizations (as appropriate to the specific college/program), scholarship, and academic/professional experience (e.g., CVs/resumes).
+Work closely with Program Chair and/or Lead Faculty (as appropriate).
+Perform other responsibilities and abide by the appropriate policies and procedures contained in CTU's Faculty Handbook.
+
+Required Skills
+
+Strong organizational and time management skills, with proficiency in meeting deadlines and urgency in responding to questions/requests.
+Strong interpersonal and oral presentation/written communication skills.
+Proficiency in working effectively, cooperatively, and flexibly in a team environment.
+Proficiency with standard office and mobile applications (i.e., word processing, presentations, e-mail, calendaring, teleconferencing, text messaging, personal computers, and smart phones/tablets).
+
+Required Experience 
+
+A Master’s or PhD degree in Computer Science, or Electrical Engineering, or Computer Engineering.
+Deep Knowledge of GPU Architecture: In-depth understanding of GPU architecture, including parallel computing, memory management, and performance optimization.
+Experience with NVIDIA Technologies: Familiarity with NVIDIA technologies such as CUDA, TensorRT, and other tools and frameworks provided by NVIDIA.
+Practical experience in the industry, particularly in roles involving GPU programming, AI, and machine learning applications.
+Previous teaching experience at the university level, especially in courses related to computer architecture, parallel computing, or AI.
+Strong verbal and written communication skills to effectively convey complex concepts to students.
+Curriculum Development: Ability to develop and update course materials, including lectures, assignments, and exams, to keep pace with advancements in GPU technology and AI.
+Research Contributions: Active involvement in research, particularly in areas related to GPU architecture and AI, can be a plus.
+NVIDIA Certification: Certification from NVIDIA, such as becoming an NVIDIA-Certified Instructor, can be highly beneficial. This certification demonstrates proficiency in NVIDIA technologies and the ability to teach them effectively.
+
+
+
+
+&amp;nbsp;
+
+What we offer*
+CTU generally compensates its Adjunct Faculty on a per quarter credit hour rate that takes into consideration a variety of factors, including campus (online and campus), degree level (undergraduate and graduate), and faculty rank (Instructor, Assistant Professor, Associate Professor, and Professor).
+Job Type: Part-time
+Pay: $331.50 - &amp;nbsp;$603.64 credit hour
+Benefits:
+Flexible schedule
+Tuition reimbursement (possible)
+&amp;nbsp;
+*Most benefits apply to full-time employees. Some benefits apply to part-time employees as well. Benefits may vary by location and position and are subject to change at any time. Ask your recruiter for full details and information about eligible dependents.
+About Colorado Technical University (CTU)
+For 55 years, Colorado Technical University has helped students fit a real-world education into their busy daily lives. With nearly 80 degree programs and concentrations in which students can pursue a variety of degrees at the Associate, Bachelor's, Master's and Doctoral level. CTU provides&amp;nbsp;flexible online classes, accessible through the Virtual Campus and the innovative, award winning CTU Mobile app. CTU has two brick and mortar campus locations in Colorado Springs and Denver South, Colorado. With the help of faculty and industry professionals, CTU has awarded over 109,000 degrees to traditional campus and online students since 1965. For more information about CTU, visit www.coloradotech.edu.
+Equal Opportunity Employer
+Colorado Technical University is committed to a policy of equal employment opportunity and considers all persons without regard to age, color, disability, genetic information, marital status, national origin, race, religion, sex, sexual orientation, veteran status or any other status protected by applicable federal, state or local law.
+
+
+
+
+
+
+&amp;nbsp;
+
+
+
+To apply: https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-artificial-intelligence-ctu-online?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Tue, 24 Nov 2026 17:00:52 +0000</pubDate></item><item><title>Perdoceo Education Corporation: Adjunct Instructor - Healthcare Information Technology - CTU Online</title><link>https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-healthcare-information-technology-ctu-online?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States
+    URL: https://myjobs.adp.com/pec/cx/job-listing
+
+
+
+Position Description
+Consistent with and supportive of CTU's mission (to provide industry-relevant higher education to a diverse student population through innovative technology and experienced faculty, enabling the pursuit of personal and professional goals), Adjunct Faculty members provide quality and innovative instruction and meaningful engagement with our students to successfully achieve the relevant course, program, and degree level outcomes and support their academic success.
+Responsibilities
+
+Prepare relevant, insightful, and engaging instructional materials and utilize existing course materials that support learning by CTU's student population.
+Provide instruction in assigned courses (including applicable laboratory or work that is integral to the courses) that aligns with CTU's curricula and outcomes, instructional modalities, course technologies, and faculty expectations.
+Engage and communicate with students to encourage their course participation and learning while maintaining mutual respect and professionalism.
+Relate professional/industry experience to CTU's Professional Learning Model by the continuation of professional/technical skills development, introduction of professional/industry perspectives into courses, and active awareness of professional/industry trends and opportunities.
+Maintain accessibility for and provide timely responsiveness to students, academic/faculty leadership, and University staff by telephone, CTU e-mail, and other appropriate means of communication.
+Establish and maintain weekly office hours for student questions/support.
+Assess student performance on course assignments and provide assignment feedback to support continued student growth and development.
+Maintain appropriate documentation of student course activities.
+Work with appropriate CTU teams (e.g., advising, academic/faculty leadership, and University staff) and leverage appropriate information to identify and support students who may be exceptional or challenged in their coursework and/or educational endeavors.
+Refer students to appropriate co-curricular and extra-curricular resources (e.g., advising, tutoring, library, learning centers, and career services).
+Participate in and contribute to CTU's academic governance through attendance at appropriate University/college/program meetings and participation in the academic assessment and institutional effectiveness process (including completion of appropriate surveys and participation in continuous improvement initiatives).
+Successfully complete required new faculty certification training, course-specific technology/pedagogical training, annual ethics and information technology policy training, and annual faculty development requirements.
+Provide periodic required documentation of ongoing and updated licensures, certifications, immunizations (as appropriate to the specific college/program), scholarship, and academic/professional experience (e.g., CVs/resumes).
+Work closely with Program Chair and/or Lead Faculty (as appropriate).
+Perform other responsibilities and abide by the appropriate policies and procedures contained in CTU's Faculty Handbook.
+
+Required Skills 
+
+Strong organizational and time management skills, with proficiency in meeting deadlines and urgency in responding to questions/requests.
+Strong interpersonal and oral presentation/written communication skills.
+Proficiency in working effectively, cooperatively, and flexibly in a team environment.
+Proficiency with standard office and mobile applications (i.e., word processing, presentations, e-mail, calendaring, teleconferencing, text messaging, personal computers, and smart phones/tablets).
+
+Required Experience
+
+DHA or PhD in Information Systems, Information Technology, or a closely related field
+Registered Health Information Technician (RHIT) or Registered Health Information Administrator preferred
+Minimum of 3 years of work experience in the field of Health Information Management
+Working knowledge of the HIM field including current research methodologies, tools and applications.
+Teaching experience and/or equivalent occupational experience in the field of health information technology
+Have demonstrated excellence in teaching and scholarship.
+The selected candidate should be able to teach both core and elective courses in information systems, and health/clinical IS/IT/analytics/informatics
+
+What we offer*
+CTU generally compensates its Adjunct Faculty on a per quarter credit hour rate that takes into consideration a variety of factors, including campus (online and campus), degree level (undergraduate and graduate), and faculty rank (Instructor, Assistant Professor, Associate Professor, and Professor).
+Job Type: Part-time
+Pay: $331.50 - &amp;nbsp;$603.64 credit hour
+Benefits:
+Flexible schedule
+Tuition reimbursement (possible)
+*Most benefits apply to full-time employees. Some benefits apply to part-time employees as well. Benefits may vary by location and position and are subject to change at any time. Ask your recruiter for full details and information about eligible dependents.
+&amp;nbsp;
+About Colorado Technical University (CTU)
+For 55 years, Colorado Technical University has helped students fit a real-world education into their busy daily lives. With nearly 80 degree programs and concentrations in which students can pursue a variety of degrees at the Associate, Bachelor's, Master's and Doctoral level. CTU provides&amp;nbsp;flexible online classes, accessible through the Virtual Campus and the innovative, award winning CTU Mobile app. CTU has two brick and mortar campus locations in Colorado Springs and Denver South, Colorado. With the help of faculty and industry professionals, CTU has awarded over 109,000 degrees to traditional campus and online students since 1965. For more information about CTU, visit www.coloradotech.edu.
+Equal Opportunity Employer
+Colorado Technical University is committed to a policy of equal employment opportunity and considers all persons without regard to age, color, disability, genetic information, marital status, national origin, race, religion, sex, sexual orientation, veteran status or any other status protected by applicable federal, state or local law.
+
+
+To apply: https://weworkremotely.com/remote-jobs/perdoceo-education-corporation-adjunct-instructor-healthcare-information-technology-ctu-online?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Tue, 24 Nov 2026 17:00:50 +0000</pubDate></item><item><title>TransPerfect: Plumeria - Voice Message Collection Project - India</title><link>https://weworkremotely.com/remote-jobs/transperfect-plumeria-voice-message-collection-project-india?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: India
     URL: https://community.transperfect.com
 
 
@@ -933,490 +1325,4 @@ Upstart is a proud Equal Opportunity Employer. Just as we are dedicated to impro
 If you require reasonable accommodation in completing an application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please email candidate_accommodations@upstart.com
 https://www.upstart.com/candidate_privacy_policy
 
-To apply: https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Mon, 23 Nov 2026 06:00:57 +0000</pubDate></item><item><title>Doximity: Senior Software Engineer, Data Platform</title><link>https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: San Francisco, CA or Remote (U.S.)
-
-
-Location: This role is remote in the United States, Canada, or some countries in South America.
-Visa sponsorship is not available for this role.&amp;nbsp;
-Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered workflow platform is trusted by over 85% of U.S. physicians and 300+ health systems. Doximity's mission is to help clinicians be more productive so they can provide better care for their patients.&amp;nbsp;
-At Doximity, we value curiosity, ownership, inclusion, and a commitment to making a meaningful impact. If you're excited about solving complex problems that improve healthcare, we'd love to hear from you.&amp;nbsp;
-How you’ll make an impact
-You will join the Data Services team - one of three teams in a data platform group of about ten engineers, alongside infrastructure and developer productivity.
-
-Work closely with data analysts, data engineers, and machine learning engineers to understand their needs - and evolve the Doximity data stack to meet them.
-Build the foundations that make client-facing data delivery safe and repeatable - per-client data isolation, access controls, and auditability.
-Build and operate the MCP-based tooling and agentic workflows through which analysts and clients interact with the data platform - and the data it manifests - by conversation rather than tickets.
-Work in a HIPAA-regulated environment where the right people and systems reach the data they need and nothing more - masking policies, scoped roles, audit trails, and approval gates that hold up to scrutiny from auditors and clients alike.
-Understand what our data product teams are trying to achieve, and design solutions that maximize the time they spend on their goals and minimize the time lost to technical hurdles.
-Help strengthen our software engineering culture within the data organization, leading by example.
-Diagnose development, performance, and stability issues in our core data pipelines and Python libraries, and help product data teams resolve problems that need platform-level expertise.
-
-What we’re looking for
-
-We’re seeking a strong Python engineer who brings deep professional experience in data engineering and internal tooling, with a track record of supporting multiple product teams simultaneously.
-Especially valuable experience:
-
-Snowflake beyond querying - governance features, cloning, Time Travel and Fail-safe, hybrid tables, streams, and data lifecycle capabilities, Cortex suite of AI tools, Snowpark Container Services, or data sharing.
-Kafka, change data capture (CDC) like Debezium, and database internals - a significant portion of our pipeline work lives here.
-Operating under HIPAA, SOC 2, or similar - least-privilege design, masking and de-identification, audit logging.
-Building or operating agentic and MCP-based tooling.
-Apache Airflow and AWS.
-Container-based development workflows (Kubernetes, Docker) - useful, but secondary to the above.
-We don’t expect all of these. Depth in Python, SQL, and data engineering is the requirement; the rest tells us where you’ll ramp fastest.
-
-
-The ideal candidate will demonstrate expert fluency in Python and an understanding of programming language internals.
-Advanced knowledge of software engineering practices and testing methodologies is a must; you are foremost an engineer, making you passionate about high-quality code, automated testing, and software engineering best practices. You demonstrate this both within your own team and with colleagues beyond it.
-You have deep fluency in SQL, using analytical databases, and are able to practically employ and orchestrate user defined functions, stored procedures, and other database-oriented solutions to deliver performant and cost-effective database-driven solutions.
-You have worked with data that carries real handling obligations - PHI, PII, or client-confidential data - under a framework like HIPAA, SOC 2, or GDPR. You design for least-privilege access by default, you think in terms of blast radius and auditability, and you treat these as engineering problems rather than paperwork.
-Your ability and drive to self-manage, prioritize tasks, and deliver functional solutions will be crucial to succeeding in this role.
-You treat AI-driven engineering as part of the craft, not a novelty - agentic coding tools, MCP-based tooling, and automation that removes toil - and you invest in keeping your practice current as the tools evolve. You communicate clearly in writing and in person, and you keep your work legible through practices like clear change management and well-documented code. You see your teammates as your first customer.
-
-About Us
-
-Explore our stack
-We have over 500 private repositories in Github containing our pipelines, our own internal multi-functional tools, and open-source projects
-We have worked as a distributed team for a long time; we're currently about 65% distributed
-Find out more information on the Doximity engineering blog
-Our company core values
-Our recruiting process
-Our product development cycle
-Our on-boarding &amp;amp; mentorship process
-
-&amp;nbsp;
-Compensation
-The anticipated total compensation for this role is $165,000 - $227,000, depending on factors such as experience, skills, location, and internal equity.
-Our total compensation package may include:
-
-Base salary
-Equity (where applicable)
-
-Specific compensation details will be discussed during the interview process.
-&amp;nbsp;
-Benefits
-In addition to competitive compensation, Doximity offers a comprehensive benefits package for full time employees. Some of our offerings include:
-
-Medical, dental, and vision insurance
-401(k) with company match
-Flexible paid time off and company holidays
-Paid parental leave
-Professional development and learning opportunities
-Wellness and mental health resources
-Remote work support and home office stipend (where applicable)
-
-Why You'll Love Working Here
-At Doximity, you'll join a mission-driven company where your work has a meaningful impact on healthcare. We believe great ideas come from empowered teams, and we're committed to creating an environment where people can do their best work.
-
-Make a real impact. Help build products that support over a million healthcare professionals and ultimately improve patient care.
-Work with exceptional teammates. Collaborate with thoughtful, talented colleagues who value curiosity, humility, and continuous learning.
-Enjoy flexibility and trust. We support flexible ways of working and empower employees with the autonomy to own their work.
-Grow your career. Take on meaningful challenges, develop new skills, and shape your career through mentorship and professional development.
-Bring your authentic self. We're committed to fostering an inclusive culture where diverse perspectives are welcomed, respected, and celebrated.
-
-Our Hiring Process &amp;amp; AI Tools
-Doximity may use artificial intelligence (AI)-enabled tools throughout the hiring process to help improve the candidate experience and support our recruiting team. These tools may assist with administrative tasks such as scheduling, general communication, interview coordination, note-taking, or summarizing interview feedback. Human recruiters and hiring managers make all hiring decisions. We are committed to using AI responsibly, transparently, and in accordance with applicable laws.
-Equal Employment Opportunity
-Doximity is proud to be an Equal Opportunity Employer. We are committed to creating an inclusive workplace where everyone can thrive. We consider all qualified applicants without regard to race, color, religion, creed, sex, gender identity or expression, sexual orientation, national origin, ancestry, age, disability, veteran status, genetic information, marital status, or any other characteristic protected by applicable federal, state, or local law.
-If you require a reasonable accommodation during the application or interview process, please let us know so we can support your participation.
-
-To apply: https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sun, 22 Nov 2026 18:32:04 +0000</pubDate></item><item><title>Smartsheet: Sr. Software Engineer I (Remote Eligible)</title><link>https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs</link><description>Headquarters:  -REMOTE, USA-
-
-
-For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.Are you looking to solve challenging engineering problems impacting Enterprise customers with 10,000+ employees? How about building a platform that contributes to mission-critical projects such as launching a rover to Mars, reducing carbon footprint by launching energy-efficient warehouses, launching critical life-saving medicines in International markets, or planning a brick-and-mortar store deployment?
-The Smartsheet Portfolio Management Pillar is looking for curious and passionate Frontend and Fullstack Software Engineers. You will help us build enterprise-grade applications within the Portfolio Collaborative Work Management space, an area that grew 4x year-over-year. Our applications manages three areas that serve our customers: A feature-rich config management tool that allows power users the ability to create their business processes; A fast and reliable orchestration engine that runs millions of distributed transactions per day; A global management service that alters the attributes of Project assets and ensures the state of the Portfolio is running and updates are managed at-scale.
-Our Engineering team members are passionate about working on multiple projects using several technologies. We are a self-operating service team and use a diverse set of Frontend (JavaScript, TypeScript, React), Backend (Ruby/Java), and Cloud-native services(AWS).
-In 2005, Smartsheet was founded on the idea that teams and millions of people worldwide deserve a better way to deliver their very best work. Today, we deliver a leading cloud-based platform for work execution, empowering organizations to plan, capture, track, automate, and report on work at scale, resulting in more efficient processes and better business outcomes.
-You will report to our Sr. Manager, Engineering, and may work remotely from anywhere in the US where Smartsheet is a registered employer.
-You Will:
-
-Design, implement, and deliver production complete solutions.
-Promote best practices in Software development and Software methodologies.
-Automate repetitive tasks to increase productivity and efficiency.
-Contribute concise documentation.
-Promote Agility as much as Reliability and Scalability.
-
-You Have:
-
-5+ years of engineering experience in a team environment.
-3+ years of experience in service-oriented architecture, deployment systems, and cloud infrastructure.
-Proficient in at least one high-level programming language, such as Ruby, Java, Go, Python, and TypeScript.
-Experience with modern client JS libraries, like React, and Redux.
-Experience in application migration patterns and tradeoff scenarios.
-You have a knowledge of OOP and REST design principles.
-Clear and objective writing and in-person communication.
-Curiosity to learn new technologies and systems.
-A degree in Computer Science, Engineering, or a related field or equivalent practical experience.
-Legally eligible to work in the U.S. on an ongoing basis.
-Current US Perks &amp;amp; Benefits:
-
-Employer subsidized medical/vision and dental coverage for full-time employees
-401k Match to help you save for your future (50% of your contribution up to the first 6% of your eligible pay)
-Monthly stipend to support your work and productivity
-Flexible Time Away Program, plus Sick Time Off
-US employees are automatically covered under Smartsheet-sponsored life insurance, short-term, and long-term disability plans
-US employees receive 12 paid holidays per year
-Up to 24 weeks of Parental Leave
-Personal paid Volunteer Day to support our community
-Opportunities for professional growth and development including access to Udemy online courses
-Company Funded Perks, including a counseling membership, local retail discounts, and your own personal Smartsheet account
-Teleworking options from any registered location in the U.S. (role specific)
-
-Smartsheet provides a competitive base salary range for roles that may be hired in different geographic areas we are licensed to operate our business from. Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills, and specific candidate location. In addition, this role will be eligible for a market competitive incentive opportunity.US Base Salary Pay Range$145,000—$210,000 USD&amp;nbsp;
-Get to Know Us:
-At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.
-Equal Opportunity Employer:
-Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.&amp;nbsp;
-If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.
-&amp;nbsp;
-&amp;nbsp;
-
-To apply: https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Sun, 22 Nov 2026 18:32:04 +0000</pubDate></item><item><title>Ritual: Smart Contract Engineer</title><link>https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote
-
-
-About Ritual&amp;nbsp;
-Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies.About the role
-We are looking for an experienced smart contract engineer to join our team to help build and maintain our open-source smart contract libraries and frameworks. Working closely with product, engineering, and research, you will play a critical role in architecting and implementing the core protocol, useful libraries and tooling, and adjacent prototypes.
-We are a lean and agile organization. The ideal candidate thrives in autonomous environments, has a mastery of smart-contract engineering, and enjoys building new products from scratch.
-
-Building and maintaining core smart contract frameworks and libraries
-Managing smart-contract release lifecycles; from architecting to audit to post-release
-Spearheading research into novel smart contract functionality beyond the EVM
-Collaborating with a cross-functional team of engineers, designers, researchers, product managers, and operations teammates to create best-in-class products
-
-About you
-
-General mastery of software engineering principles
-Strong proficiency in Solidity and at least one other non-smart-contract language
-Deep understanding of the EVM and differences across L1/L2/L3 environments
-Familiarity with network node architectures (geth, reth, op-stack, orbit, etc.)
-Experience participating in past smart contract code audits (maintainer or auditor)
-Desire to dive in at the lowest level; experience to know when not to
-Strong communication and collaboration abilities; emphasis on written communication
-
-Extras
-
-Experience with alternative, non-EVM-based execution environments
-Past experience in contributing to or maintaining open-source projects
-
-Why join us&amp;nbsp;
-
-Join a passionate group of engineers, researchers, and operators on a mission to build the next generation of AI infrastructure&amp;nbsp;
-Highly competitive compensation package, including annual discretionary bonus &amp;amp; optimized tax structure compared to the vast majority of web3 startups
-Top 1% of benefits across the web3 startup space
-100% of premiums covered on highest quality healthcare&amp;nbsp;
-Aggressive company 401k match
-Fully remote and/or hybrid, up to you!
-Participate in virtual and in-person events
-Much much more!
-
-
-To apply: https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sun, 22 Nov 2026 18:32:04 +0000</pubDate></item><item><title>Reddit: Engineering Manager, Ads Product Catalogs</title><link>https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ads-product-catalogs?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link><description>Headquarters: Remote - The Netherlands
-
-
-
-
-
-
-
-Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com.
-
-
-
-
-This role is open to candidates based in the UK or the Netherlands.&amp;nbsp;
-Reddit is where people come to discover, research, and discuss products that inform their purchasing decisions. Shopping, across advertising and organic experiences, is a high priority for the company, and product catalogs are foundational to that work.
-We are looking for an Engineering Manager to lead Reddit’s Product Catalogs team. You will lead a full-stack engineering team responsible for the infrastructure and advertiser-facing experiences that help thousands of advertisers onboard, organize, and manage millions of products. Your team will build intuitive UIs, robust APIs, and scalable backend systems for catalog ingestion, storage, and product data management.
-These systems power Dynamic Product Ads (DPA) and organic shopping, connecting users with relevant products in the context of their interests and conversations. Someone browsing r/golf might discover popular golf clubs, while someone reading a discussion about sunglasses in r/BuyItForLife might see the exact models being discussed. Your team will make it easier for advertisers to bring their products to Reddit and participate in these moments of discovery.
-In this role, you will set technical direction, develop engineers, and drive execution across the catalog platform and advertiser experience. You will work closely with cross-functional partners to understand customer needs and make catalog onboarding and management seamless. You will also partner with Reddit’s Knowledge Graph teams to support organic shopping experiences.
-This role calls for strong technical judgment, people leadership, and a focus on customer needs. It is based in Reddit’s Amsterdam or London office, with a team working across European time zones.
-Responsibilities:
-
-Create a world class catalogs system that can scale to support billions of products
-Work closely with product managers and designers to craft compelling user experiences
-Collaborate with a wide range of teams from Ad Formats to Ad Delivery to ensure successful end-to-end delivery of product ads
-Establish and manage to SLAs within your team
-Be a strong mentor and cross-functional advocate for your team
-Contribute meaningfully to team strategy. We give everyone a seat at the table and encourage active participation in planning for the future. Don’t just come along for the ride.
-
-Required Qualifications:
-
-7+ years of experience in backend or full stack product development
-2+ years of experience managing engineering teams
-You're highly technical, enough to solve almost any problem your team has yourself, but you prefer to guide your team into solving them.
-Ability to work independently. You’ll be working with stakeholders that are mostly based in North America. You need to be able to make decisions and solve problems autonomously.
-Excellent communication skills. You must be able to collaborate effectively with teams in a fully-remote environment and discuss complex topics with technical and non-technical audiences.
-
-Benefits:
-
-Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support
-Family Planning Support
-Gender-Affirming Care
-Mental Health &amp;amp; Coaching Benefits
-Private Pension plan with Employer-matching
-100% employer-sponsored group medical plan
-Income Replacement Programs
-Flexible Vacation &amp;amp; Paid Volunteer Time Off
-Generous Paid Parental Leave
-In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.
-During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable.&amp;nbsp; We will not sell your personal information or disclose it to any third party for their marketing purposes.&amp;nbsp; We will delete any recording of your interview promptly after making a hiring decision.&amp;nbsp; For more information about how we will handle your personal information, including our retention of it, please refer to our Candidate Privacy Policy for Potential Employees and Contractors.
-Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve.&amp;nbsp; Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.
-
-To apply: https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ads-product-catalogs?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs</description><pubDate>Sun, 22 Nov 2026 18:31:25 +0000</pubDate></item><item><title>OKX: Compliance Analyst / Senior Compliance Analyst (Special Investigations)</title><link>https://weworkremotely.com/remote-jobs/okx-compliance-analyst-senior-compliance-analyst-special-investigations?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs</link><description>Headquarters: APAC; EMEA; Remote Roles - EMEA
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Who We Are
-
-
-
-
-At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.
-OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.
-Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things Done. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er.
-
-
-
-
-About the Team&amp;nbsp;
-
-The Compliance function at OKX is responsible for the overall compliance program and culture of the company. We’re a team of risk-minded problem solvers who advise the business on the company’s regulatory obligations and enterprise risk.
-
-About the Opportunity
-
-
-The successful candidate will have prior transaction monitoring/investigations experience in the financial services, FinTech or cryptocurrency industries. You will help support the Special Investigations team, focusing on analyzing blockchain data to identify potential illicit activities, money laundering and terrorist financing, involving cryptocurrencies. The job requires a mix of technical expertise, investigative skills, and knowledge of crypto markets and blockchain technology.
-
-
-&amp;nbsp;
-What You’ll Be Doing 
-
-
-
-Conduct in-depth investigations of complex AML cases, ensuring thorough analysis and adherence to regulatory requirements, through investigation of blockchain transactions to track and identify suspicious or illicit activities such as money laundering, and other criminal activities.
-
-
-Analyze data to identify process gaps and opportunities, and partner with Compliance, Training and other FIU stakeholders to recommend mitigating activities for risk and close process gaps.
-
-
-Evaluate AML transaction monitoring and suspicious activity reporting requirements for all countries where applicable.
-
-
-Collaborate with external partners, including financial institutions, government agencies, and blockchain companies, to share intelligence and insights. Work closely with law enforcement agencies, regulators, and legal teams to provide insights and evidence for criminal investigations.
-
-
-Stay abreast of changes to the cryptocurrency industry, financial crime trends, and regulatory requirements to assess impact to Transaction Monitoring.
-
-
-Support team training and knowledge sharing, fostering a collaborative environment focused on ongoing learning and professional growth.
-
-
-
-What We Look For In You&amp;nbsp;
-
-
-
-3-5 years of direct and strong technical experience in BSA/AML investigations and operations in relevant financial crimes, transaction monitoring and investigation roles.
-
-
-Demonstrated knowledge of BSA/AML, KYC regulations, risks and controls implementation globally.
-
-
-Strong understanding of blockchain technology, cryptocurrency protocols, and decentralized networks.
-
-
-Experience performing in a fast-paced environment and proven ability to meet deadlines.
-
-
-Self-motivated, critical thinker and adept at working independently and in a dispersed team environment covering multiple and varied tasks.
-
-
-Intuitive, highly ethical, and comfortable to question and challenge the status quo.
-
-
-Strong communication and presentation skills, both verbal and written. Proficiency in writing detailed investigative reports and communicating complex technical findings to non-technical stakeholders.
-
-
-Experience working independently and with team members of all levels.
-
-
-
-&amp;nbsp;
-Nice to Haves&amp;nbsp;
-
-
-
-
-Prior experience working in a multi-national or matrix environment.
-
-
-Familiarity with commonly used transaction monitoring &amp;amp; reporting tool(s), such as Solidus Labs, Chainalysis, or Elliptic.
-
-
-Relevant certifications in blockchain technology, digital forensics, or financial crime investigations such as CAMS, CFCS are a plus.
-
-
-
-
-Perks &amp;amp; Benefits 
-
-
-Competitive total compensation package
-
-
-L&amp;amp;D programs and Education subsidy for employees' growth and development
-
-
-Various team building programs and company events
-
-
-Wellness and meal allowances
-
-
-Comprehensive healthcare schemes for employees and dependents
-
-
-More that we love to tell you along the process!
-
-
-
-
-
-
-
-
-
-
-
-&amp;nbsp;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Notice:
-All official OKX vacancies are published on this website. While roles may appear on selected third-party platforms from time to time, information on other sites may be inaccurate or outdated. If in doubt, please apply directly through our official careers website.
-
-Information collected and processed as part of the recruitment process of any job application you choose to submit is subject to&amp;nbsp;OKX's Candidate Privacy Notice.
-
-To apply: https://weworkremotely.com/remote-jobs/okx-compliance-analyst-senior-compliance-analyst-special-investigations?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Sun, 22 Nov 2026 18:31:25 +0000</pubDate></item><item><title>Reddit: Engineering Manager, Ads Product Catalogs</title><link>https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ads-product-catalogs?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link><description>Headquarters: Remote - United Kingdom
-
-
-
-
-
-
-
-Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com.
-
-
-
-
-This role is open to candidates based in the UK or the Netherlands.&amp;nbsp;
-Reddit is where people come to discover, research, and discuss products that inform their purchasing decisions. Shopping, across advertising and organic experiences, is a high priority for the company, and product catalogs are foundational to that work.
-We are looking for an Engineering Manager to lead Reddit’s Product Catalogs team. You will lead a full-stack engineering team responsible for the infrastructure and advertiser-facing experiences that help thousands of advertisers onboard, organize, and manage millions of products. Your team will build intuitive UIs, robust APIs, and scalable backend systems for catalog ingestion, storage, and product data management.
-These systems power Dynamic Product Ads (DPA) and organic shopping, connecting users with relevant products in the context of their interests and conversations. Someone browsing r/golf might discover popular golf clubs, while someone reading a discussion about sunglasses in r/BuyItForLife might see the exact models being discussed. Your team will make it easier for advertisers to bring their products to Reddit and participate in these moments of discovery.
-In this role, you will set technical direction, develop engineers, and drive execution across the catalog platform and advertiser experience. You will work closely with cross-functional partners to understand customer needs and make catalog onboarding and management seamless. You will also partner with Reddit’s Knowledge Graph teams to support organic shopping experiences.
-This role calls for strong technical judgment, people leadership, and a focus on customer needs. It is based in Reddit’s Amsterdam or London office, with a team working across European time zones.
-Responsibilities:
-
-Create a world class catalogs system that can scale to support billions of products
-Work closely with product managers and designers to craft compelling user experiences
-Collaborate with a wide range of teams from Ad Formats to Ad Delivery to ensure successful end-to-end delivery of product ads
-Establish and manage to SLAs within your team
-Be a strong mentor and cross-functional advocate for your team
-Contribute meaningfully to team strategy. We give everyone a seat at the table and encourage active participation in planning for the future. Don’t just come along for the ride.
-
-Required Qualifications:
-
-7+ years of experience in backend or full stack product development
-2+ years of experience managing engineering teams
-You're highly technical, enough to solve almost any problem your team has yourself, but you prefer to guide your team into solving them.
-Ability to work independently. You’ll be working with stakeholders that are mostly based in North America. You need to be able to make decisions and solve problems autonomously.
-Excellent communication skills. You must be able to collaborate effectively with teams in a fully-remote environment and discuss complex topics with technical and non-technical audiences.
-
-Benefits:
-
-Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support
-Family Planning Support
-Gender-Affirming Care
-Mental Health &amp;amp; Coaching Benefits
-Group Personal Pension Scheme with Employer match
-Private Medical and Dental Scheme
-Income Replacement Programs
-Bike to Work scheme
-Flexible Vacation &amp;amp; Paid Volunteer Time Off
-Generous Paid Parental Leave
-In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.
-During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable.&amp;nbsp; We will not sell your personal information or disclose it to any third party for their marketing purposes.&amp;nbsp; We will delete any recording of your interview promptly after making a hiring decision.&amp;nbsp; For more information about how we will handle your personal information, including our retention of it, please refer to our Candidate Privacy Policy for Potential Employees and Contractors.
-Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve.&amp;nbsp; Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.
-
-To apply: https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ads-product-catalogs?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs</description><pubDate>Sun, 22 Nov 2026 18:31:25 +0000</pubDate></item><item><title>Coinbase: Compliance, International Investigations Associate</title><link>https://weworkremotely.com/remote-jobs/coinbase-compliance-international-investigations-associate?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote - Ireland
-
-
-Ready to do the most impactful work of your career? At&amp;nbsp;Coinbase, we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits. If you're ready to build the future of finance alongside people who refuse to settle for "good enough," you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for intense in-person working sessions called “surges.”&amp;nbsp;Learn more about working at Coinbase.
-As a Senior Investigator in Coinbase’s Financial Intelligence Unit within Compliance (2LoD), you’ll help drive Coinbase’s financial crime investigations capability across multiple jurisdictions. This team leads complex reactive and proactive investigations, develops intelligence on emerging typologies and risk patterns, and translates investigative insights into high-quality SAR/STR decisions, escalations and programme improvements. You’ll work on high-impact matters across Coinbase’s global platform, partnering closely with MLROs, local compliance teams, operations teams and cross functional stakeholders to protect Coinbase and its customers from financial crime.&amp;nbsp;
-What you’ll do:&amp;nbsp;
-
-Own end-to-end investigations into complex AML/CFT matters, from alert review or referral, through case development, disposition and SAR/STR submission to relevant FIUs.&amp;nbsp;
-Conduct delegated MLRO reviews of Suspicious Transaction Reports and Suspicious Activity Reports prior to filing, ensuring accuracy, quality and regulatory defensibility.
-Lead proactive investigations, using transaction data, on-chain activity, trading behaviour and cross functional intelligence and OSINT to identify emerging typologies, threat patterns and high-risk activity.
-Develop actionable intelligence from casework and analytics to inform escalations, regulatory reporting, control enhancements and improvements to detection and investigation workflows.
-Partner internally with Country MLROs, local compliance teams, operations teams and other stakeholders on high-risk matters, information sharing and investigation strategy.&amp;nbsp;
-Partner with law enforcement agencies and external stakeholders on suspicious activity reporting, information requests, and intelligence sharing.
-Support investigation quality through case review, structured feedback and contributions to policies, procedures, training and programme maturity.
-
-Required Skills and Experience:
-
-4+ years conducting and reviewing complex crypto financial crime investigations including experience across a range of products such as retail and institutional transfers, spot trading and derivatives.
-Experience preparing, reviewing and filing SARs/STRs with strong understanding of multi-jurisdiction AML/CTF regulatory obligations and reporting expectations.&amp;nbsp;
-Demonstrated ability to perform data-driven investigations using SQL, blockchain analytics tools and other research techniques to extract investigative insights, identify suspicious behaviour and develop defensible conclusions.
-Strong investigative judgement and the ability to produce clear, structured long-form reports tailored to technical, compliance, leadership, and cross-functional audiences.
-Experience identifying financial crime typologies, contributing to proactive investigations and turning investigative findings into programme or control improvements.
-Utilises generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.
-
-P78210Pay Transparency Notice: The target annual base salary for this position can range as detailed below. Total compensation may also include equity and bonus eligibility and benefits (including medical, dental, and vision).Annual base salary range (excluding equity and bonus):€67.000—€67.000 EUR
-Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period.
-Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.
-US Applicants: View Employee Rights, Know Your Rights, and E-Verify Notice of Participation.
-Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com.&amp;nbsp;Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial.
-Data Privacy &amp;amp; Arbitration: By submitting your application, you agree to our Candidate Privacy Notice. US applicants: By submitting your application, you agree to Arbitration of Disputes.
-
-
-
-To apply: https://weworkremotely.com/remote-jobs/coinbase-compliance-international-investigations-associate?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sun, 22 Nov 2026 18:31:11 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Mon, 23 Nov 2026 06:00:57 +0000</pubDate></item></channel></rss>
