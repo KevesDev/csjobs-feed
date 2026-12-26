@@ -1,5 +1,234 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>Vultr: Principal Engineer, Network Security</title><link>https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-security?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote - United States
+<rss version="2.0"><channel><title>CS Jobs Feed</title><link>https://kevesdev.github.io/csjobs-feed/</link><description>Remote computer science and programming jobs</description><language>en-us</language><item><title>OKX: Head of Tax Information Reporting</title><link>https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs</link><description>Headquarters: Remote Roles - EMEA
+
+
+
+
+Who We Are
+
+
+
+
+At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.
+OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.
+Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things Done. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er.
+
+About the Opportunity
+OKX is hiring a Head of Tax Information Reporting to build and run our global tax information reporting function. The function covers the OECD Crypto-Asset Reporting Framework (CARF), the EU's DAC8 directive, the amended Common Reporting Standard (CRS 2.0), FATCA, and US Form 1099-DA across multiple reporting entities and a large global user base, with annual reporting across the EU, Brazil, and other CARF jurisdictions.
+Most of the work is data: getting the right user, transaction, and balance data out of our platform, reconciling it, and turning it into accurate filings. You will own the relationship with our reporting vendor, the data specification that feeds it, and the quality checks that decide whether a file goes out.
+You will run a central function that owns policy, data, vendor, QA, and submission for every entity in scope. Each reporting entity names an accountable signatory. Local compliance and entity leads are consulted on local requirements and support registration where the law requires a local filer. You will work closely with Product, Data Engineering, Finance Operations, Group Tax, Legal, Data Privacy, and the local entity leads.
+Location: remote available, with a strong preference for the US or EU. Some travel to OKX offices.
+
+What You'll Be Doing
+
+
+Own the end-to-end CARF, DAC8, CRS 2.0, FATCA, and 1099-DA reporting cycle for every OKX entity in scope: population definition, self-certification coverage, data extraction and reconciliation, file production, QA, filing, corrections, and tax authority queries.
+
+
+Define and own the data specification that feeds the tax platform vendor: which users, which transactions, which balances, how they are aggregated by user and jurisdiction, and how they reconcile to the ledger. Work with Product and Data Engineering to build and test the pipeline.
+
+
+Build and run the QA framework. Reconcile every file to source, validate it against the OECD XML schema and local variants, sample-test self-certification reasonableness checks, and run cross-entity consistency checks for users who hold accounts with more than one OKX entity. Nothing files without your release.
+
+
+Manage the tax platform vendor: contract scope, delivery calendar, test cycles, output validation, issue resolution, and the annual renewal decision.
+
+
+Set the group reporting policy and interpret the regimes for OKX: reportable crypto-assets, transfers to unhosted wallets, staking and reward income, retail payment thresholds, residency tie-breakers, and TIN rules, exercising independent technical judgment, supported by Legal and external tax advisers.
+
+
+Own the global tax self-certification design in onboarding, including validation rules, refresh triggers, and the backlog remediation program for existing users, working with Compliance and Product.
+
+
+Define the process for restricting undocumented accounts under DAC8 and CARF, including reason codes and customer communications, with restrictions applied automatically in Product and monitored by the central team.
+
+
+Maintain the entity-by-entity readiness tracker covering domestic enactment, registration, self-certification coverage, and deadlines. Report weekly to the CCO and monthly to the CARF steering committee.
+
+
+Hands-on leader. Build a small, senior team, scaled through the reporting vendor and outside advisers. Coordinate with and train local compliance and entity leads.
+
+
+Support independent testing by Compliance Monitoring, Risk, and Internal Audit, and support tax authority examinations with complete, reproducible records.
+
+
+
+What We Look For In You
+
+
+7+ years in tax information reporting, tax operations, or regulatory data reporting at a global exchange, broker, bank, fintech, or digital asset platform, including at least 3 years leading a team.
+
+
+Hands-on experience in a global, distributed digital asset business: you have worked with exchange or wallet transaction data, multiple legal entities, and users spread across many jurisdictions. This is required.
+
+
+Strong data skills. You can write SQL, define data specifications for engineers, reconcile large transaction datasets to a ledger, and find the gap when the numbers do not tie. You have built or run data quality controls on reporting output.
+
+
+Working knowledge of CARF, DAC8, CRS, and FATCA, including due diligence rules, self-certification requirements, reportable transaction categories, and the XML schemas used for exchange. Direct CARF or DAC8 implementation experience is strongly preferred given live DAC8 obligations and upcoming CARF reporting.
+
+
+Experience managing a tax reporting vendor or reporting platform, including scoping, testing, and holding the vendor to a delivery calendar. the tax platform vendor experience is a plus.
+
+
+Experience building a function from a small base: writing the policy, designing the controls, hiring the team, and running the first cycle.
+
+
+Ability to explain data and tax issues plainly to executives, engineers, and local compliance officers, and to run a steering committee.
+
+
+Judgment on when to escalate, comfort working across US, EU, and Asia time zones, and a record of meeting hard filing deadlines.
+
+
+
+Nice to Haves
+
+
+Experience with US Form 1099-DA or 1099-B production, backup withholding, or Qualified Intermediary reporting.
+
+
+Experience with the DAC8 60-day account restriction process or equivalent undocumented account remediation at scale.
+
+
+Familiarity with GDPR requirements for sharing customer data with tax authorities, including data protection impact assessments.
+
+
+Python or similar scripting for data validation, and experience with data warehouse tools such as Databricks.
+
+
+Experience working inside a Three Lines Model, including supporting second-line monitoring and Internal Audit.
+
+
+A CPA, chartered tax adviser, or equivalent; or a degree in data science, computer science, or accounting.
+
+
+Perks &amp;amp; Benefits
+
+
+Competitive total compensation package
+
+
+L&amp;amp;D programs and Education subsidy for employees' growth and development
+
+
+Various team building programs and company events
+
+
+Comprehensive healthcare schemes for employees and dependants
+
+
+More that we love to tell you along the process!
+
+
+OKX Statement:
+OKX is committed to equal employment opportunities regardless of race, color, genetic information, creed, religion, sex, sexual orientation, gender identity, lawful alien status, national origin, age, marital status, and non-job related physical or mental disability, or protected veteran status. Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+
+
+
+
+
+
+Notice:
+All official OKX vacancies are published on this website. While roles may appear on selected third-party platforms from time to time, information on other sites may be inaccurate or outdated. If in doubt, please apply directly through our official careers website.
+
+Information collected and processed as part of the recruitment process of any job application you choose to submit is subject to&amp;nbsp;OKX's Candidate Privacy Notice.
+
+To apply: https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Fri, 27 Nov 2026 18:31:59 +0000</pubDate></item><item><title>Maven Clinic: Senior Client Success Manager</title><link>https://weworkremotely.com/remote-jobs/maven-clinic-senior-client-success-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote
+
+
+Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com
+An award-winning culture working towards an important mission –&amp;nbsp; Maven Clinic is a recipient of over 30 workplace and innovation awards, including:&amp;nbsp;
+
+TIME 100 Most Influential Companies (2023, 2026)
+Fortune Change the World (2024)
+CNBC Disruptor 50 List (2022, 2023, 2024)
+Fortune Best Workplaces for Millennials (2024)
+Fortune Best Workplaces in Health Care (2024)
+Fast Company Most Innovative Companies (2020, 2023)
+Fortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)
+Maven is looking for a commercially-minded and strategic Senior Client Success Manager to join our Client Success team, to own relationships with our highest-value employer accounts. In this role, you will manage relationships with large employer clients introduced through Maven’s health plan channel partnerships, working in close coordination with the health plan team who co-owns the broader strategic relationship.&amp;nbsp;
+The Senior Client Success Manager will be the main point of contact for some of our larger accounts - driving enrollment and engagement while taking direct accountability for net revenue retention, renewal health, and expansion readiness.&amp;nbsp; You’ll translate member outcomes into quantifiable business value for clients, orchestrate cross-functional motions with Sales, Renewals, Product, and Analytics, and build the strategic account plans that protect and grow Maven’s revenue. This is not a reactive support role — it’s a commercial leadership position that requires equal parts relationship depth, analytical rigor, and business acumen.
+As Senior Client Success Manager at Maven, you will:
+
+Own the net revenue retention outcome for your portfolio of large employer clients with direct accountability for renewal rates, expansion pipeline, and risk mitigation Build and maintain strategic account plans, including expansion opportunities, competitive threats (e.g., vendor consolidation, competitor displacement), and renewal milestones
+Forecast renewal health on a defined cadence, proactively monitor client risk on an ongoing basis and establish documented risk mitigation plans as needed, flagging risk&amp;nbsp; and develop Client Success Qualified Leads (CSQLs) by surfacing expansion signals — new populations, benefit line additions, geographic growth — and building the internal business case before handing to Sales
+Partner with Renewals and Sales as the account quarterback: own the quality and completeness of every commercial handoff, ensuring these teams inherit a fully developed narrative with quantified ROI, stakeholder alignment, and a clear path to close
+Own member enrollment and engagement campaigns that deliver measurable client business outcomes, developed in coordination with health plan partners and executed in adherence to channel-specific communication protocols and payer approval requirements.
+Deliver Quarterly Business Reviews and data-driven business cases that translate Maven's clinical outcomes and member engagement into quantifiable ROI, tailoring messaging by stakeholder persona — cost containment and claims data for CFOs, utilization and engagement for Benefits leaders, retention and attraction narratives for CHROs
+Proactively consult clients on program optimization and strategies to better support family building and their working parents, leveraging Maven’s industry expertise, benchmark data, and clinical outcomes to continuously demonstrate measurable business impact
+Maintain high level of client engagement, satisfaction and loyalty, as measured by high client satisfaction scores and revenue retention
+Partner with health plan Account Executives to align on strategy, enrollment goals, and renewal timing while maintaining Maven’s distinct presence and value proposition within the partnership.
+Collaborate with client leadership, broker and consultant partners, and other internal and external stakeholders to unlock additional business opportunities within your portfolio
+Serve as the primary cross-functional point of contact — leading initiatives with Product, Engineering, Data, and Marketing to deliver exceptional client outcomes, and managing escalations in partnership with Member Support, Operations, Analytics, and Sales — with ownership of project timelines and accountability for deliverables
+Convert clients into Maven advocates, leveraging their successes for references, case studies, blogs, etc.
+Provide strategic analysis of member engagement performance and program metrics
+Own communications to meet mutually agreed upon goals including but not limited to quarterly business reviews, external client meetings/events and other project plans
+Serve as the voice of the client internally by bringing insights to enhance product development and program marketing efforts
+Identify and address root causes of challenges, recommending scalable improvements to processes and systems to enhance client outcomes.
+Act as a trusted decision-maker, balancing multiple perspectives and ensuring alignment with company priorities to drive key decisions forward.
+
+We’re looking for you to bring:
+
+7+ years of experience in account management, customer success, or client services role in digital health, healthcare company, benefits or SaaS companies, with demonstrated ownership of commercial outcomes (client retention, expansion, NRR), and a deep understanding of the employee benefits and healthcare landscape.
+Demonstrate a proactive approach to adopting AI tools and technology, applying them to streamline workflows, generate insights, and elevate the client experience — with a mindset of continuous learning as the landscape evolves.
+Experience working with large employer clients (10,000+ employees) is required
+Experience working within or alongside channel partner or payer-distributed model is preferred.&amp;nbsp;
+Proven track record of positioning and executing marketing strategies that drive enrollment to drive to measurable client business outcomes
+Passion for healthcare and influencing organizational change
+Serve as a strategic partner to internal stakeholders, collaborating to deliver a seamless experience for Maven clients and partners, translating insights into product, process, and market improvements.&amp;nbsp; Demonstrated history of contributing directly to net revenue retention through proactive renewal management, risk mitigation, and expansion pipeline development&amp;nbsp;
+Proven ability to broaden and deepen multi-threaded executive relationships (VP, CHRO, CFO, Benefits leaders, consultants), within client relationship, specific experience managing the relationships across both the individual employer group and health plan/channel partner stakeholder simultaneously.&amp;nbsp;
+Track record of partnering with Sales and/or Renewals teams to progress commercial opportunities, including developing CSQLs and building business cases for expansion
+Strong interpersonal and verbal, written, and presentation skills, ability to communicate clearly and persuade, and influence internal and external stakeholders
+Ability to prioritize and manage multiple tasks while holding yourself and others accountable for deadlines and deliverables
+Possess analytical skills and strategic thinking- you’re strong on both IQ and EQ, with the ability to translate data, client performance into market insights and action planning in partnership with clients.
+Experience in working with the full lifecycle of customer success post sales (implementation, adoption, product training, renewals, and account management)
+Willingness to travel 25-30% of the time for key client meetings and participate occasionally in our NYC office for relationship building and key meetings (quarterly basis)
+Comfort operating in high-growth environments with evolving processes — you build the plane while flying it and see ambiguity as opportunity, not friction
+
+Helpful experiences and skills (if you don’t have them, you can learn them with us!):
+
+Experience at a digital health company in the health, wellness, or family health space is preferred
+Experience supporting health benefit programs for employer or payer clients is a bonus
+Salesforce, Looker and/or Microsoft suite experience
+
+The base salary range for this role is $128,000 - 145,000 per year. You will also be entitled to receive equity and benefits. Individual pay decisions are based on qualifications, experience, and skillset.
+New York, NY; Remote, US (Hub cities)&amp;nbsp;Maven embraces a flexible hybrid work model. Our teams primarily operate from the New York Metropolitan area, NY, San Francisco/Bay Area, CA, and&amp;nbsp; Seattle, WA.&amp;nbsp;This role is exclusively open to candidates in these locations.&amp;nbsp;For those in our New York City office, we encourage in-person collaboration by requiring team members to work onsite three days a week&amp;nbsp; (Tuesday, Wednesday, Thursday). For those based in San Francisco/Bay Area, CA or Seattle, WA we encourage in-person collaboration by requiring team members to attend Work Together Days within these cities. This policy aims to balance remote work flexibility with the benefits of face-to-face interaction.Remote Mavens in a commutable distance (~90 minutes driving or on public transit) to our hub cities with more than 20 employees (currently Boston, DC, Chicago, Seattle, and San Francisco) are&amp;nbsp;expected to attend local Maven hosted Work Together Days.
+This role requires active work authorization in the US.At Maven we believe that a diverse set of backgrounds and experiences enrich our teams and allow us to achieve above and beyond our goals. If you do not have experience in all of the areas detailed above, we hope that you will share your unique background with us in your application and how it can be additive to our teams.
+Benefits That Work For You
+Our benefits are designed to support your health, well-being and career development, helping you thrive both personally and professionally. We remain focused on providing a competitive benefits package for our employees. On top of standards such as employer-covered health, dental, and insurance plan options, we offer an inclusive approach to benefits:
+
+Maven for Mavens: access to the full platform and specialists, including care for mental health, reproductive health, family planning and pediatrics.
+Whole-self care through wellness partnerships
+Hybrid work, in office meals, and work together days&amp;nbsp;
+16 weeks 100% paid parental leave and new parent stipend (for Mavens who've been with us for 1 year+)
+Annual professional development stipend and access to a personal career coach through Maven for Mavens
+401K matching for US-based employees, with immediate vesting
+
+These benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.&amp;nbsp;
+Maven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone. If you receive a scam issue or a security issue involving Maven Clinic please notify us at: security@mavenclinic.com. For general and additional inquiries, please contact us at&amp;nbsp;careers@mavenclinic.com.&amp;nbsp;
+
+To apply: https://weworkremotely.com/remote-jobs/maven-clinic-senior-client-success-manager?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 27 Nov 2026 18:31:59 +0000</pubDate></item><item><title>Oscilar: VP of Engineering</title><link>https://weworkremotely.com/remote-jobs/oscilar-vp-of-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote
+
+
+Vice President of EngineeringShape the future of trust in the age of AIAt Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place.Why join us:Mission-driven teams: Work alongside industry veterans from Meta, Uber, Citi, and Confluent, all united by a shared goal to make the digital world safer.Ownership and impact: We believe in extreme ownership. You'll be empowered to take responsibility, move fast, and make decisions that drive our mission forward.Innovate at the cutting edge: Your work will shape how modern finance detects fraud and manages risk.BackgroundOscilar is seeking a US-based Vice President of Engineering to lead and scale our international engineering organization. In this role, you will own the technical strategy, execution, and organizational design of the engineering team, partnering closely with product, go-to-market, and executive leadership to deliver the Agentic Risk™ Platform.This is a senior leadership role for someone who has built and led high-performing software engineering organizations in fast-moving technical environments, ideally in fintech, risk, or other regulated domains. Entrepreneurial instincts are important. The right person should be energized by setting technical direction, developing leaders, creating scalable operating systems, and driving predictable high-quality delivery as the company grows.ResponsibilitiesEngineering leadership: Serve as the senior leader of Oscilar’s engineering organization, setting technical direction, organizational structure, and the standard for excellence across backend, frontend, AI, infrastructure, and related teams.Team leadership and scaling: Lead engineering managers and senior individual contributors. Build a strong leadership bench, hire and develop high-caliber talent, and scale the organization effectively (including distributed teams).Technical strategy and quality: Define and evolve the architecture, platform reliability, observability, security, and engineering practices that enable the Agentic Risk™ Platform to operate at scale. Raise the bar on technical judgment, design quality, and service ownership.Operational excellence: Establish and refine scalable planning, execution, quality, and incident processes that drive predictable delivery without unnecessary overhead.Cross-functional partnership: Partner closely with product, design, and executive leadership to align technical roadmaps with business goals through strong estimation, prioritization, sequencing, and trade-off decisions.Distributed team effectiveness: Design operating rhythms that improve collaboration across time zones, clarify ownership, and increase engineering effectiveness as the organization scales.Talent development: Hire, coach, and retain exceptional engineers and managers while fostering a high-trust, high-performance culture.RequirementsSignificant experience leading international software engineering organizations during hockey-stick growth at a Series B–D or comparable scale-up phase.Strong track record of building, scaling, and developing engineering teams and leaders.Demonstrated technical depth. We will have multiple System Design and Technical discussions during our interview process.Demonstrated operational excellence, including disciplined planning processes and a high bar for predictable, high-quality execution.Deep technical judgment and engineering credibility sufficient to evaluate architecture, execution risk, reliability, and technical quality.Strong product engagement and an opinionated engineering voice on scaling, quality and platform investments.Strong product sense and comfort partnering on roadmap, prioritization, trade-offs, and customer/business impact.Excellent written and verbal communication, with experience leading or partnering across distributed teams.Evidence of team building and talent development appropriate to the international remit.Experience building organizations and operating effectively in ambiguous, fast-changing environments.Experience working at an AI native company.Prior founder, startup, or entrepreneurial experience is a plus.BenefitsCompensation: Competitive salary and equity packages, including a 401kFlexibility: Remote-first culture — work from anywhereHealth: Comprehensive health, dental, and vision insurance with a top tier plan for you and your dependents (US)Balance: Unlimited PTO policyTechnical: AI First company; both Co-Founders are engineers at heart; and over 50% of the company is Engineering and ProductCulture: Family-Friendly environment; Regular team events and offsitesDevelopment: Unparalleled learning and professional development opportunitiesImpact: Making the internet safer by protecting online transactions
+
+To apply: https://weworkremotely.com/remote-jobs/oscilar-vp-of-engineering?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 27 Nov 2026 15:44:08 +0000</pubDate></item><item><title>Tilt: Senior iOS Engineer</title><link>https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote - US
+
+
+Join the Tilt teamAt Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide, we're not just changing how people access financial products — we're creating a new credit system that backs the working, whatever they're working toward.The Opportunity: Senior Mobile Engineer (iOS focus)The Cash Advance team owns Tilt’s flagship product, which helps users cover the gap between paychecks. Users get an advance based on their cash flow, pay no interest and no mandatory fees, and repay automatically on their next payday. Cash Advance is often the first thing a new subscriber does with Tilt, so it shapes whether they stay. It’s a live product at scale, with real users, real regulatory obligations and plenty of room to grow.Our next chapter is making Cash Advance more useful in people’s everyday financial lives. That means getting users to their first advance faster, helping them come back with confidence, and building the foundation for what they graduate to next. Getting there requires validating ideas through focused experimentation before committing to full implementation. You’ll help lead that work on mobile. The team is lean and high-ownership. You’ll work closely with our product managers and backend engineers as you take on the mobile experience for these products.Travel for company offsites is expected at a minimum 2 times a year. How You'll Make an ImpactDrive the growth of Cash Advance: Own the mobile experience from sign-up to first advance to repeat use. You’ll optimize onboarding, conversion and repeat usage, and keep raising the bar on how users move from subscribing to taking their first advance and coming back.Run experiments that shape what Cash Advance becomes: Test different product constructs and UX approaches that make Cash Advance more useful in users’ everyday financial lives. You’ll work from hypothesis to launch, validating what works before we scale it.Operate at the outcome level: You’ll be trusted with an outcome, such as 40% conversion, and expected to improve it through your own problem-solving. That means working with design and product to find the right levers, not waiting for a spec that tells you exactly what to build.Hold the line on precision in a regulated product: In a regulated financial product, errors don’t just create bugs. They can trigger fee refunds, regulatory exposure and lost user trust. Your attention to detail is as much a product requirement as your engineering skill.Collaborate across the full stack: Partner with PMs, designers, data science and backend engineers to build financial experiences that hold up at every layer: technically, experientially and from a regulatory standpoint.Build across iOS and Android: iOS is your home base, but you’ll regularly ship on Android too. You’ll own features end to end on both platforms and keep the Cash Advance experience consistent for every user.Why You're a Great Fit5+ years of experience as an iOS engineer building consumer-facing iOS products. You’re strong enough to own technical tradeoffs and quality without close oversight.A consumer product background is non-negotiable. You’ve built products that real users interact with daily. Candidates who are mainly interested in mobile infrastructure (such as app load time or build systems) or internal tooling might not be the right fit for this role.Product experimentation and analytics experience. You’ve worked with A/B testing frameworks such as Statsig or LaunchDarkly, and analytics platforms such as Amplitude or FullStory. The specific tools matter less than your ability to instrument experiments, analyze user behavior and turn what you learn into product decisions.Outcome-oriented, not ticket-oriented. You can take a problem and drive an improvement on your own: thinking through the user journey, partnering with design, designing experiments and iterating, without needing someone to prescribe the exact path.Attention to detail that goes beyond code quality. You understand that in a regulated product, the gap between what you meant to ship and what you actually shipped has real downstream consequences. You build accordingly.Comfortable working cross-platform. You’re excited to work in Android code as a regular part of your job, not just now and then. Hands-on experience shipping on both iOS and Android is a strong plus.Don’t meet every qualification? We care about potential over your past. If you're bringing ambition and drive to what we're building, we want to hear from you.What you'll get at TiltVirtual-first teamwork: The Tilt team is collaborating across 14 countries, 12 time zones, and counting. You’ll get started with a WFH office reimbursement.Competitive pay: We're big on potential, and it's reflected in our competitive compensation packages and generous equity.Complete support: Find flexible health plans at every premium level, and substantial subsidies that stand up to global standards.Visibility is yours: You can count on direct exposure to our leadership team — we’re a team where good ideas travel quickly.Paid global onsites: Magic happens IRL: we gather twice yearly to reconnect over shared meals or kayaking adventures. (We’ve visited Vail, San Diego, and Mexico City, to name a few.)Impact is recognized: Growth opportunities follow your contributions, not rigid promotion timelines.The Tilt WayWe're looking for people who chase excellence and impact. Those who stand behind their work, celebrating the wins and learning from the missteps equally. We foster an environment where every voice is valued and mutual respect is non-negotiable — brilliant jerks need not apply. We're in this together, working to expand access to fair credit and prove that people are incredible. When you join us, it's not just another day at the [virtual] office, you're helping millions of hardworking people reach better financial futures.You’re pushing ahead in your career? We can get behind that. Join us in building the credit system that people deserve.
+
+To apply: https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 27 Nov 2026 14:20:38 +0000</pubDate></item><item><title>DuckDuckGo: Senior Product Partnerships Manager (Remote within USA or Canada)</title><link>https://weworkremotely.com/remote-jobs/duckduckgo-senior-product-partnerships-manager-remote-within-usa-or-canada?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: USA (Remote)
+
+
+Who We AreHi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use our browser on Mac, Windows, iOS, and Android, our search engine, and the DuckDuckGo subscription. We also offer private, useful, and optional AI, including Duck.ai, which lets you chat privately with ChatGPT, Claude, and other AIs, all in one place. &amp;nbsp;Our culture of trust, inclusivity, and empowered project management underpins everything we do, where each team member takes full ownership of their projects, from scoping and execution to postmortem. If you're seeking end-to-end ownership of your work, you've come to the right place!Your Team and RoleAs a Senior Product Partnerships Manager on the Partnerships team, you’ll lead DuckDuckGo’s most complex Product partnerships and drive strategy — sourcing, negotiating, and scaling high-impact deals with partners that can materially enhance our entire portfolio of products (search, Duck.ai, Privacy Pro subscriptions, etc) and work on related projects. Many of these partnerships will be the first-of-their-kind where you will have to create playbooks from 0-to-1 — you'll be structuring deals where the product, economics, and strategic value need to be figured out together, and you’ll be working cross-functionally with Product, Engineering, and Finance to make them real. &amp;nbsp;You'll manage a portfolio of competing and complementary partner relationships, forging partnerships with leading organizations while, in the case of AI, navigating the strategic tradeoffs of a market where pricing, capabilities, and competitive dynamics shift quarterly. Your work will directly shape how our products evolve, including Duck.ai and Assist, and reach millions of users.&amp;nbsp;What Projects Might Look Like Figuring out further partnerships that could enhance our Duck.ai and Search Assist offeringsIdentifying opportunities for Partnerships to drive product enhancement and user engagement/retention.Creating new distribution channels to help grow our AI related servicesAbout You8+ years of Strategic Partnerships experience.Significant experience leading complex product partnerships end-to-end — from identifying the opportunity through deal close and beyond. These should be partnerships where you've created something new together and navigated real product and technical complexity, not sales deals or API licensing.Self-sufficiency on the commercial details — you don’t wait for someone else to draft terms, build financial models, or pressure-test deal structures — you can handle these details on your own while partnering with Legal and Finance.Experience with consumer internet or user-facing software business with an understanding of the AI/LLM ecosystem and how AI capabilities are being integrated into consumer products.Experience managing a portfolio of complex strategic partner relationships and an understanding of the tradeoffs that come with balancing competing and complementary providers.2+ years of cross-functional leadership on partnership projects and teams, including legal and engineering.You build trust quickly with internal teams, partners, and stakeholders you've never worked with before. You're collaborative by default and decisive when it counts.Located in US or Canada.CompensationThis role is paid on a regional pay scale, in local currency:United States: $214,767 USD annuallyCanada: C$284,417 CAD annuallyCompensation also includes stock options. Compensation is transparent across the organization, and all team members within the same professional level and region receive the same compensation.&amp;nbsp;Eligibility for company-sponsored health benefits is limited to team members based in the United States. This program does not extend to team members located in other countries, such as Canada or the UK.&amp;nbsp;Our Team Member Support Guide explains how we prioritize your wellbeing including paid parental leave, office setup, and co-working allowances.Hiring ProcessHiring works best when it's a two-way street. Learn how we help you get to know DuckDuckGo, envision your future role here, and find out more about how we hire.Diversity, Equity and InclusionDuckDuckGo provides equal work opportunities to all team members and applicants, and it prohibits discrimination and harassment of any type&amp;nbsp;on the basis of race, color, ethnicity, caste, religion, age, sex (including pregnancy), national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by our policies or federal, state, or local laws.We want to ensure that our hiring process is accessible. If you need reasonable accommodation for any part of the application process because of a medical condition or disability, please send an email to careers@duckduckgo.com to let us know the nature of your request.Please note that:You’ll be required to attend meetings on camera via video conferencingExpect to travel at least two times a year: once for our all-hands meetup and again for a team retreat (each around 4-5 days). While extenuating circumstances may impact attendance, everyone is strongly encouraged to attend.While we offer a flexible work arrangement with no core hours, expect an average full-time commitment of 40 hours per week.A successful candidate must pass a background check as a condition of joining the team.By applying for this role, you confirm that all information submitted is accurate and complete. You further acknowledge that providing false or fraudulent information during the application process is cause for denial of an offer, revocation of any existing offer, or other adverse action, up to and including termination after the start of your commencement of work.Disclosure Statement: Use of AI in Hiring ProcessAs part of our commitment to enhancing our recruitment process, we utilize artificial intelligence (AI) technology to assist in reviewing and summarizing job applications and test projects, including those tools integrated into our recruitment vendor platforms. We use AI to flag potentially fraudulent applications, analyze and summarize applicants’ experience, interviews, and project performance, and help streamline our selection process.Key Principles:Data Privacy: All information provided in your application will be handled in accordance with our Recruiting Privacy Policy. We ensure that your personal information is protected and used solely for recruitment purposes.Human Oversight and Accountability: The AI technology is designed to support our hiring team by providing insights and summaries of applications and evaluations of test projects against scoring rubrics. All final evaluations and hiring decisions, however, will be made by our hiring team, who will consider the AI's input alongside other factors.Transparency: We believe in transparency regarding our hiring practices. If you have any questions about how AI is used in our recruitment process, please feel free to reach out to us.By submitting your application, you acknowledge and consent to the use of AI technology in our review process. If you would like to request an alternative selection process, please contact us at careers@duckduckgo.com. Thank you for your interest in joining DuckDuckGo!
+
+To apply: https://weworkremotely.com/remote-jobs/duckduckgo-senior-product-partnerships-manager-remote-within-usa-or-canada?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 27 Nov 2026 13:20:42 +0000</pubDate></item><item><title>Oscilar: Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)</title><link>https://weworkremotely.com/remote-jobs/oscilar-engineering-manager-ai-agents-agent-platform-llms-evals?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote
+
+
+Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)Shape the future of trust in the age of AIAt Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place.Why join us:Mission-driven teams: Work alongside industry veterans from Meta, Uber, Citi, and Confluent, all united by a shared goal to make the digital world safer.Ownership and impact: We believe in extreme ownership. You'll be empowered to take responsibility, move fast, and make decisions that drive our mission forward.Innovate at the cutting edge: Your work will shape how modern finance detects fraud and manages risk.BackgroundOscilar is seeking a US-based Manager of AI Agents to lead a team of engineers building and operating the production agent systems at the heart of our Agentic Risk Platform.In this role, you will own the technical and people leadership for a team focused on agent orchestration, tool-calling, evaluation frameworks, reliability, and observability. You will partner closely with product, FDE and core platform engineering to raise the bar on what production-grade agents can deliver for fraud, AML, credit, and onboarding use cases.This is a hands-on leadership role for someone who has been a software engineer, has shipped real agent systems in production, and has successfully built and managed engineering teams at a growing start-up or scale-up. The right person is energized by technical depth, operational excellence, and turning ambitious agent ideas into reliable, customer-facing systems.ResponsibilitiesTeam leadership: Build, lead, and grow a high-performing team of engineers focused on AI agent systems. Hire, coach, and develop talent while establishing strong technical and cultural standards. Create an environment where strong engineers want to stay and grow.Production agent systems: Drive the design, development, and continuous improvement of production agent capabilities including orchestration, tool-calling (including MCP and related protocols), evaluation frameworks, reliability, observability, and safe failure modes. Agents are built on a governed platform where every new agent inherits shared evals, guardrails, and auditability.Technical quality and judgment: Raise the bar on architecture, design quality, reliability, and service ownership for agent systems that operate in high-stakes, regulated environments.Cross-functional impact: Partner with Forward-Deployed Engineers and customer teams to ship agents into customer environments and turn field feedback into platform improvements.Operational excellence: Establish clear planning, execution, and incident processes that support predictable delivery without unnecessary overhead. Own reliability and post-incident learning for agent systems.Talent and leadership development: Recruit senior individual contributors and emerging leaders. Create an environment where strong engineers want to stay and grow.Scale and reliability: Ensure AI agent systems meet the performance, security, auditability, and reliability standards required by financial institutions that rely on our platform to process billions of risk decisions.RequirementsSignificant hands-on software engineering experience, with a track record of shipping production systems.Proven experience building and shipping agent systems in production, including hands-on work with tool-calling, orchestration, evaluation frameworks (evals), and reliability engineering.Experience managing and building engineering teams of 5+ people (direct reports or equivalent), including hiring, coaching, and raising technical standards.Experience at a growing startup or scale-up, with comfort operating in fast-moving, ambiguous environments and creating structure where needed.Strong technical judgment and enough depth to evaluate agent architectures, system design, failure modes, and engineering quality with credibility.Excellent written and verbal communication skills, with experience partnering across product, data science, and distributed teams.Experience with reliability, observability, and production operations for complex AI or distributed systems.Experience in fintech, fraud, credit risk, AML, compliance, or other regulated industries is a strong plus.Prior experience with Model Context Protocol (MCP), multi-agent orchestration, or large-scale agent evaluation systems is highly valued.Our Tech stack: LangGraph (or similar agent frameworks), AWS Bedrock, Python + Java, MCPThis is a remote senior engineering leadership role based in the US. You will report into engineering leadership and have direct ownership of a critical part of Oscilar’s agent platform.BenefitsCompensation: Competitive salary and equity packages, including a 401kFlexibility: Remote-first culture — work from anywhereHealth: Comprehensive health, dental, and vision insurance with a top tier plan for you and your dependents (US)Balance: Unlimited PTO policyTechnical: AI First company; both Co-Founders are engineers at heart; and over 50% of the company is Engineering and ProductCulture: Family-Friendly environment; Regular team events and offsitesDevelopment: Unparalleled learning and professional development opportunitiesImpact: Making the internet safer by protecting online transactions
+
+To apply: https://weworkremotely.com/remote-jobs/oscilar-engineering-manager-ai-agents-agent-platform-llms-evals?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 27 Nov 2026 12:40:39 +0000</pubDate></item><item><title>Vultr: Principal Engineer, Network Security</title><link>https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-security?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote - United States
 
 
 Who We AreVultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world’s largest privately-held cloud infrastructure company.Vultr Cares100% company-paid insurance premiums for employee medical, dental and vision plans.401(k) plan that matches 100% up to 4%, with immediate vestingProfessional Development Reimbursement of $2,500 each year11 Holidays + Paid Time Off Accrual + Rollover Plan Commitment matters to Vultr! Increased PTO at 3 year and 10 year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year$500 stipend for remote office setup in first year + $400 each following yearInternet reimbursement up to $75 per monthGym membership reimbursement up to $50 per monthCompany paid Wellable subscriptionJoin VultrVultr is seeking a Principal Engineer, Network Security to build the infrastructure and policy framework that detects and stops abuse on the Vultr network. This is a key role which sits at the intersection between network engineering, security, and distributed systems, working cross-functionally to drive successful outcomes for the business.  You will design and lead systems that find intrusion activity, botnet command-and-contro, spam, and proxy farming across our global footprint, using our flow platform and AI/ML-based analytics. You will also strengthen our DDoS defenses by developing sensors, detection analytics, and backbone best practices that work with our scrubbing infrastructure. We are looking for someone who has built network abuse detection at a large service provider or hyperscaler. Your work protects the reputation of Vultr IP space and ASN, and gives enterprise and AI customers proof that their network is protected. This is your opportunity to join our fast growing team and build network security that customers can see and trust.Key ResponsibilitiesArchitect and build a comprehensive network abuse detection platform covering intrusion activity, botnet C2, outbound spam, scanning, proxy farming, and compromised or malicious tenant workloadsDevelop detections from flow telemetry (NetFlow/IPFIX/sFlow), BGP, DNS, and platform metadata; design for a distributed, large-scale, backbone network with hundreds of egress points Apply AI/ML and statistical methods (anomaly detection, behavioral baselining, graph analysis, classification) to find abuse at scale, with clear handling of false positive and false negative trade-offsDefine the abuse and security policy framework: detection thresholds, automated response actions (rate limiting, null routing, Flowspec, port blocking, tenant suspension), escalation paths, and appeal processesBuild DDoS sensors and detection analytics that feed our scrubbing infrastructure; improve time-to-detect and time-to-mitigate for volumetric and application-layer attacksSet backbone network security best practices, such as RTBH, BGP Flowspec, uRPF/BCP38 anti-spoofing, RPKI/ROV, control-plane protection, and edge ACL standardsIntegrate threat intelligence feeds, IP reputation sources, and abuse reports into automated detection and response workflowsProtect and restore the reputation of Vultr IP space; work with email providers, CDNs, and blocklist operators to delist legitimate customers quickly and programmaticallyReduce manual work for the abuse and support teams through automation, tooling, and clear signals they can act onIdentify and build revenue-generating security features, such as customer-facing DDoS and threat visibility, security add-ons, and compliance evidence for enterprise and AI customersMentor engineers, lead design reviews, and partner with Network Engineering, Operations, Trust &amp;amp; Safety, Legal, and ProductQualifications10+ years in network security or infrastructure engineering, including 5+ years building abuse, threat, or DDoS detection at a large service provider, CDN, or hyperscaler Proven track record of detecting botnet C2, spam, scanning, proxy/residential-proxy abuse, and compromised hosts from flow and metadata at scaleExpert in flow telemetry (NetFlow, IPFIX, sFlow) and its limits, including sampling, and in using it for security analytics without relying on full packet captureDeep knowledge of DDoS attack types and mitigation: volumetric, protocol, and application-layer attacks; scrubbing center architecture; RTBH and BGP FlowspecStrong grasp of IP networking and routing security, including BGP, RPKI/ROV, uRPF/BCP38, MPLS, Segment Routing, and Traffic Engineering; SLOs and SLAs; peering and transitExperience applying ML and data science to security problems, such as anomaly detection, clustering, and supervised classification, and running them in productionStrong programming skills in Go, Python, Rust, or similar, with experience building high-volume data pipelines (Kafka, ClickHouse, or similar) and real-time detection servicesFamiliarity with threat intelligence, IP reputation and blocklist ecosystemsStrong experience working cross-functionally with peers in other teams and functions, driving successful outcomesExcellent written and verbal communication - able to produce crisp briefs for executives and detailed design docs for engineering teamsWillingness to take part in escalations for major security incidentsCompensation$150,000-$185,000Final compensation will vary depending on years of experience, background/skill set, location, and applicable laws.Inclusion &amp;amp; PrivacyWe are an equal opportunity employer and are committed to creating an inclusive environment for all employees. We welcome applications from individuals of all backgrounds and experiences, and we prohibit discrimination based on race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other protected status under applicable laws. Vultr will consider qualified applicants with arrest or conviction records in accordance with applicable laws and will not conduct a background check until after an offer of employment has been extended and accepted.We also take your privacy seriously. We handle personal information responsibly and follow applicable laws, including U.S. privacy rules and India’s Digital Personal Data Protection Act, 2023. Your data is used only for legitimate business purposes and is protected with proper security measures.Where allowed by law, applicants may request details about the data we collect, access or delete their information, withdraw consent for its use, and opt out of nonessential communications. For more details, please see our Privacy Policy.
@@ -1005,360 +1234,4 @@ Annual professional development stipend and access to a personal career coach th
 These benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.&amp;nbsp;
 Maven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone. If you receive a scam issue or a security issue involving Maven Clinic please notify us at: security@mavenclinic.com. For general and additional inquiries, please contact us at&amp;nbsp;careers@mavenclinic.com.&amp;nbsp;
 
-To apply: https://weworkremotely.com/remote-jobs/maven-clinic-regional-vice-president-taft-hartley-labor?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Thu, 26 Nov 2026 06:02:20 +0000</pubDate></item><item><title>Volga Partners: Transcriptionist Reviewer - Telugu (Freelance)</title><link>https://weworkremotely.com/remote-jobs/volga-partners-transcriptionist-reviewer-telugu-freelance?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Singapore
-    URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners
-
-
-Company Overview&amp;nbsp;Volga Partners, a U.S.-based company, specializes in Artificial Intelligence and machine learning, catering to top technology giants and multinational corporations. Beyond that, we offer a spectrum of services including IT, business process outsourcing, advanced professional services, and crowd sourcing in both established and emerging markets.&amp;nbsp;Our client is seeking experienced language professionals for an ongoing project. This is a freelance/task-based engagement, and all work will be coordinated with the project team.&amp;nbsp;Please review the mandatory requirements before applying:&amp;nbsp;Must have professional fluency in English and the Telugu, including strong listening comprehension, grammar, and orthography.&amp;nbsp;Must be comfortable and understand this is a task-based, short-term project role. &amp;nbsp;The project is expected to run for approximately 15–20 days, and candidates must be available for at least 4 hours per day, based on their preferred working hours. The final schedule and delivery timeline will be confirmed before engagement.&amp;nbsp;All required NDAs and onboarding documentation must be completed before access to project data is granted.&amp;nbsp;&amp;nbsp;&amp;nbsp;Mandatory Requirements:&amp;nbsp;Must have reliable high-speed internet and a functioning device (laptop, desktop, etc.) to ensure seamless communication and productivity.&amp;nbsp;·Urgency: Due to the nature of the role, it is essential that all candidates have these resources in place from day one to avoid any delays in onboarding or task completion.&amp;nbsp;&amp;nbsp;About the Project&amp;nbsp;We're looking for experienced language professionals to create and check highly accurate, word-for-word transcripts of real call center recordings. These transcripts will be used as a trusted reference to test how well speech recognition software performs. &amp;nbsp;The work happens in two stages: one person creates and edits the transcript, and a second person independently reviews it.&amp;nbsp;We'll provide the speaker labels, audio segments, and timestamps for you. The finished transcripts will be delivered in a structured file format.&amp;nbsp;Openings&amp;nbsp;Languages: TeluguOpenings per language: 3 Editors and 3 Reviewers&amp;nbsp;Total positions: 12 across two languages (6 per language)&amp;nbsp;&amp;nbsp;Areas of Expertise We're Seeking&amp;nbsp;We are recruiting language professionals with knowledge and experience in one or more of the following areas:&amp;nbsp;Audio transcription and linguistic editing.&amp;nbsp;Verbatim transcription of natural conversational speech.&amp;nbsp;Telugu linguistics, grammar, orthography, and language conventions.&amp;nbsp;Call center and customer support conversation transcription.&amp;nbsp;Regional accents, dialects, colloquial expressions, and informal speech.&amp;nbsp;Multi-speaker conversations and overlapping speech.&amp;nbsp;Linguistic quality assurance and transcription review.&amp;nbsp;Audio annotation and speech recognition dataset development.&amp;nbsp;Application of detailed transcription and annotation guidelines.&amp;nbsp;Identification and correction of linguistic inaccuracies, omissions, and inconsistencies.&amp;nbsp;Onboarding &amp;amp; Compliance Requirements&amp;nbsp;All global contractors will be onboarded through our platform, Deel.com, to ensure alignment with international compliance standards. Successful completion of onboarding is required to begin work, which includes submitting the necessary documentation within the specified timeline. Candidates should be prepared to provide accurate and compliant documents according to the requirements of their region.&amp;nbsp;This role is a 1099 independent contractor position. Please note that this classification may vary based on your location and local regulations. We encourage applicants outside of the US to familiarize themselves with their country's tax laws and regulations regarding independent contracting. For most candidates outside of the US, a W-8 BEN form is provided.&amp;nbsp;Compensation&amp;nbsp;Compensation varies by language and expertise&amp;nbsp;level.&amp;nbsp;$5 to $7 USD/Per Hour&amp;nbsp;This is a remote freelance opportunity. Please note that available hours depend on the volume of tasks provided by the client. We look forward to receiving your application.&amp;nbsp;
-POSITION 1: Transcription Editor&amp;nbsp;Experience: 4+ years of relevant transcription, linguistic review, language interpretation, or language quality assurance experience&amp;nbsp;Key Responsibilities&amp;nbsp;Transcription: Listen to call center recordings and produce strictly verbatim transcripts in the original spoken language.&amp;nbsp;Verbatim Accuracy: Capture filler words and preserve spoken wording without paraphrasing or correcting grammar.&amp;nbsp;Speaker Handling: Work accurately with single-speaker recordings, multiple speakers, and overlapping speech.&amp;nbsp;Unintelligible Speech: Mark completely indiscernible speech with the prescribed unintelligible tag instead of guessing.&amp;nbsp;Tool Compliance: Complete all transcription and editing within uLabel, following project annotation guidelines.&amp;nbsp;Feedback Incorporation: Incorporate reviewer feedback and resolve transcription issues before submission.&amp;nbsp;Confidentiality: Maintain confidentiality and follow approved data access and handling procedures.&amp;nbsp;Required Qualifications&amp;nbsp;Advanced&amp;nbsp;proficiency in Telugu, including strong listening comprehension, grammar, and orthography.&amp;nbsp;4+ years of relevant transcription, linguistic review, language interpretation, or language quality assurance experience.&amp;nbsp;Strong attention to detail and the ability to interpret conversational speech, varied accents, and challenging audio.&amp;nbsp;Ability to follow detailed annotation guidelines and apply feedback consistently.&amp;nbsp;Comfort working with digital transcription or annotation tools.&amp;nbsp;Ability to work remotely while complying with confidentiality and data security requirements.&amp;nbsp;Preferred Qualifications&amp;nbsp;Experience transcribing call center or customer support conversations.&amp;nbsp;Experience preparing or reviewing datasets for speech recognition or AI evaluation.&amp;nbsp;Familiarity with verbatim transcription and multi-stage quality review.&amp;nbsp;POSITION 2: Transcription Reviewer&amp;nbsp;Experience: 7+ years of relevant transcription, linguistic review, language interpretation, or language quality assurance experience&amp;nbsp;Key Responsibilities&amp;nbsp;Review: Review editor-prepared transcripts against the source audio for accuracy, completeness, and adherence to verbatim guidelines.&amp;nbsp;Error Identification: Identify and correct omissions, substitutions, unsupported additions, and inconsistent treatment of filler words or unclear speech.&amp;nbsp;Linguistic Resolution: Resolve difficult linguistic cases and provide clear, actionable feedback to Editors.&amp;nbsp;Consistency: Maintain consistent transcription standards.&amp;nbsp;Workflow Management: Complete the review stage within uLabel and support quality checks and rework before final delivery.&amp;nbsp;Escalation: Escalate unresolved audio ambiguities and guideline questions to the project team.&amp;nbsp;Required Qualifications&amp;nbsp;Advanced proficiency in Telugu, including strong listening comprehension, grammar, and orthography.&amp;nbsp;7+ years of relevant transcription, linguistic review, language interpretation, or language quality assurance experience.&amp;nbsp;Strong attention to detail and the ability to interpret conversational speech, varied accents, and challenging audio.&amp;nbsp;Ability to follow detailed annotation guidelines and apply feedback consistently.&amp;nbsp;Comfort working with digital transcription or annotation tools.&amp;nbsp;Ability to work remotely while complying with confidentiality and data security requirements.&amp;nbsp;Preferred Qualifications&amp;nbsp;Experience transcribing call center or customer support conversations.&amp;nbsp;Experience preparing or reviewing datasets for speech recognition or AI evaluation.&amp;nbsp;Familiarity with verbatim transcription and multi-stage quality review.&amp;nbsp;Workflow and Deliverables&amp;nbsp;Two-stage human workflow: transcription/editing followed by independent review.&amp;nbsp;uLabel provides speaker diarization, segmentation, and timestamps.&amp;nbsp;Final transcripts support downstream ASR scoring, with JSON as the proposed delivery format.&amp;nbsp;Availability and Engagement Terms&amp;nbsp;Candidates should be available for onboarding, production, review, and rework during a short-term project.&amp;nbsp;Planning currently assumes a 15–20 day window with availability of at least 4 hours per day, based on preferred working hours; the final schedule and delivery timeline will be confirmed before engagement. The project is expected to begin promptly once resources are confirmed.&amp;nbsp;This is a freelance/task-based engagement; work availability depends on project volume and may vary.&amp;nbsp;All required NDAs and onboarding documentation must be completed before access to project data is granted.&amp;nbsp;
-
-To apply: https://weworkremotely.com/remote-jobs/volga-partners-transcriptionist-reviewer-telugu-freelance?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Thu, 26 Nov 2026 03:20:10 +0000</pubDate></item><item><title>Bybit: Country Manager, Germany</title><link>https://weworkremotely.com/remote-jobs/bybit-country-manager-germany?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs</link><description>Headquarters: Germany - Remote
-
-
-About Us
-
-Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.
-&amp;nbsp;
-Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.
-&amp;nbsp;
-Today, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services.
-
-Country Manager - Germany
-&amp;nbsp;
-Position Overview:
-As the Country Manager for Germany, your role involves spearheading growth, overseeing operations, and fostering relationships within the German cryptocurrency market. Ideal candidates should possess hands-on marketing experience and partnering with KOLs, prior experience in crypto management, and fluency in both German and English. Knowledge of German and EU regulatory frameworks (particularly Austrias FMAs and MiCA) are a distinctive advantage.
-&amp;nbsp;
-Responsibilities:
-&amp;nbsp;
-
-
-Develop and execute the strategic business plan for the German market, including market expansion, user acquisition, and revenue growth.
-
-
-Lead and manage all aspects of local operations such as marketing campaigns, industry events and partnership development.
-
-
-Drive brand awareness and engagement through targeted marketing initiatives, social media channels (including German-language platforms), and community events.
-
-
-Build and maintain relationships with key stakeholders, local financial institutions, and industry partners.
-
-
-Navigate and ensure compliance with EU regulatory requirements (MiCAR, MiFID, EMI)
-
-
-Monitor market trends, competitor activities, and regulatory developments in Germany to identify opportunities and mitigate risks.
-
-
-Collaborate with cross-functional teams, including product, engineering, and compliance, to ensure alignment with company goals and objectives.
-
-
-Provide leadership, mentorship, and support to the local team, fostering a culture of excellence, innovation, and collaboration.
-
-
-&amp;nbsp;
-Qualifications:
-&amp;nbsp;
-
-
-Bachelor's degree in Business Administration, Marketing, or related field; MBA preferred.
-
-
-Proven track record of success in a similar role, with at least 10 years of experience in marketing and/or business development.
-
-
-Prior experience as a crypto country manager or in the cryptocurrency industry is highly desirable.
-
-
-Strong understanding of the German market, consumer behavior, and regulatory landscape (MiCA, MiFID, EMI).
-
-
-Established network within the DACH crypto and fintech ecosystem is a strong plus.
-
-
-Excellent communication and interpersonal skills, with the ability to build rapport and influence stakeholders at all levels.
-
-
-Results-oriented business mindset with a focus on driving measurable business outcomes.
-
-
-Ability to thrive in a fast-paced, dynamic environment and adapt to changing priorities and challenges.
-
-
-Fluent in German and English, with exceptional written and verbal communication skills in both languages.
-
-
-
-Why Join Us
-&amp;nbsp;
-At Bybit, we are committed to fostering a supportive and enriching work environment.&amp;nbsp;Our benefits include:
-
-
-Study Growth Fund: We support your professional development and continuous learning.
-
-
-Internal Events: Participate in regular team-building activities, workshops, and events designed to promote collaboration and innovation.
-
-
-Global Collaboration: Be part of a diverse, international team, working alongside colleagues from around the world.
-
-
-Career Advancement: Access opportunities for growth and advancement within a rapidly expanding global company.
-
-
-Internal Mobility: Grow with us- Your long-term development is important to us. We offer internal job opportunities to help build your career path.
-
-
-
-
-To apply: https://weworkremotely.com/remote-jobs/bybit-country-manager-germany?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Wed, 25 Nov 2026 18:32:43 +0000</pubDate></item><item><title>Celonis: Senior AI Applied Value Architect</title><link>https://weworkremotely.com/remote-jobs/celonis-senior-ai-applied-value-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote, Canada
-
-
-Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.
-The Team: Value Engineering is responsible for our largest Fortune 500 customers and owns their transformation journey by working on the very frontier of what’s possible with data and AI on the Celons Platform. Partnering closely with the Sales team, Value Engineering is responsible for ensuring that the Celonis Platform is deployed to tackle the most strategic business challenges, fits into the right place in our customers’ technology stack and most importantly, generates strong ROI through deep and broad deployments.
-The Role: As a Senior AI Applied Value Architect, you will spearhead AI and data-driven business transformation supporting customers in North America, by contributing to your customer’s end-to-end value journey using the Celonis Context Model. Working alongside Lead and Principal VEs, you will combine technical execution with consulting and project management. As an AI-fluent operator, your core mandate is to orchestrate complex roadmaps and execute targeted transformation initiatives that improve how these businesses operate across their Order-to-Cash (O2C), Procure-to-Pay (P2P), Inventory Management, and Supply Chain ecosystems.
-The work you’ll do:
-
-Value Selling &amp;amp; Realization: Uncover the real issues by peeling back layers of organizational complexity. Own the Outcome from first discovery through realized ROI for your process areas. Tell the Value Story by crafting powerful executive narratives and leading business value workshops.
-Stakeholder Management: Cultivate powerful executive sponsorship across core business units to champion transformation programs. Co-own change management with customer leaders and design CoE roadmaps that build self-sufficiency.
-Program Management: Steer Global Transformations across complex workstreams. Own and implement AI-driven account planning and AI-assisted project management. Automate executive governance (QBRs, SteerCos) with minimal manual friction.
-Platform &amp;amp; AI Fluency: Act as an AI-fluent operator, utilizing AI tools for rapid technical outputs while partnering with Applied Value Engineers for deep-dive solution builds. Champion platform adoption.
-Scale Value &amp;amp; Innovation: Build a strategic expansion roadmap embedding Celonis as a strategic platform to drive adoption. Provide feedback to R&amp;amp;D based on evolving customer use cases.
-
-The qualifications you need:
-
-Experience: 5+ years of experience taking ownership of complex workstreams, process areas, and customer relationships in Value Engineering, Consulting, or Pre-Sales.
-AI &amp;amp; Technical &amp;amp; Fluency: Solid background in enterprise IT and business software (e.g., SAP, Workday, Salesforce, Oracle). You operate primarily as an AI-fluent operator, utilizing AI copilots to generate outputs and automations, avoiding heavy manual coding.
-Builder Mentality: Comfortable setting your own direction within an account team. Driven to live for customer value, proactively hunting and ideating for highest-impact solutions.
-Process Improvement &amp;amp; Value Realization: Proven expertise in executing process improvements.&amp;nbsp;
-Strategic Program &amp;amp; Stakeholder Management: Demonstrated expertise orchestrating multi-region or business unit transformation programs. Expert at mobilizing VP/Director-level sponsorship. Flawless English communication with commanding executive presence.
-Domain &amp;amp; Industry: Deep understanding of the Finance/Supply Chain domains. You stay continuously updated on business-critical use cases.
-Degree: Engineering, Computer Science, Mathematics, Business Analytics,&amp;nbsp; comparable technical degree or a Business/Economics degree paired with a technical minor
-Travel Requirement: Frequent US travel is required. Candidates must be eligible for TN status under CUSMA. Continued employment is contingent upon successfully obtaining and maintaining valid TN status.&amp;nbsp;
-
-Candidates must be currently legally authorized to work in Canada on a full-time basis. Must be legally eligible to work in Canada without requiring company sponsorship, LMIA support, or employer-assisted work permits.Celonis is committed to providing an accessible and inclusive candidate experience. In accordance with the Accessibility for Ontarians with Disabilities Act (AODA) and the Ontario Human Rights Code, accommodations are available upon request for candidates taking part in all aspects of the selection process. If you require accommodation at any point during your application or interview process, please contact accessiblity@celonis.com.
-Visa sponsorship is not offered for this role.The base salary range below is for the role in the specified location, based on a Full Time Schedule.
-The total compensation package includes base salary, [bonus / commission], equity, and a comprehensive benefits package (health, dental, life insurance, and paid time off). Please note that the base salary range is a guideline, and that the actual total compensation offer will be determined based on various factors, including, but not limited to, applicant's qualifications, skills, experiences, and location.The base salary range below for this full-time,  Remote, Toronto-based position is$179,000—$204,000 CADWhat Celonis can offer you:
-
-Pioneer Innovation: Work with the global leader in Process Mining and the Process Intelligence Graph to shape the future of AI-driven business operations.
-Ownership from Day 1: Every full-time "Celonaut" is an owner, receiving Restricted Stock Units (RSUs) and merit-based refresh grants.
-Unrivaled Family Support: Benefit from our inclusive parental leave policy—24 weeks of fully paid leave for primary carers and 12 weeks for supporting carers, available from your first day of employment.
-Work-Life Integration: Enjoy Unlimited PTO (in applicable regions) and generous PTO globally, as well as a flexible hybrid work model that balances remote focus with vibrant office collaboration.
-Continuous Growth: Elevate your skills through our 70-20-10 learning framework, mentorship programs, and access to a dedicated learning platform.
-Holistic Well-being: Prioritize your health with subsidized Wellhub memberships, mental health counseling, and dedicated "Wellness Weeks" that prioritize work/life balance.
-Drive Sustainability: Participate in annual Impact Days, where you receive paid time off to volunteer for community and environmental causes with your local office, or virtually.
-Global Inclusion &amp;amp; Belonging: Find community through our Inclusion Think Tank and participate in our annual Inclusion Days, ensuring every voice is heard and valued.
-Value-Driven Impact: Join a mission-led organization where our core values—Live for Customer Value, The Best Team Wins, We Own It, and Earth Is Our Future—drive every decision.
-
-About Us:
-Celonis is the trusted platform to industrialize Enterprise AI, empowering organizations to analyze, design, and operate AI-driven processes. The Celonis Platform is powered by the Celonis Context Model, which combines process data, business knowledge, and intelligence to create a living digital twin of the enterprise that AI can understand — turning AI’s operational blind spots into operational clarity. Industry-leading companies around the world trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. Celonis is headquartered in Munich, Germany, and New York City, USA, with more than 20 offices worldwide.
-Get familiar with the Celonis Process Intelligence Platform by watching this video.
-Celonis Inclusion Statement:
-At Celonis, we believe our people make us who we are and that “The Best Team Wins”. We know that the best teams are made up of people who bring different perspectives to the table. And when everyone feels included, able to speak up and knows their voice is heard - that's when creativity and innovation happen.
-Your Privacy:
-Any information you submit to Celonis as part of your application will be processed in accordance with Celonis’ Accessibility and Candidate Notices
-By submitting this application, you confirm that you agree to the storing and processing of your personal data by Celonis as described in our Privacy Notice for the Application and Hiring Process.
-Use of Artificial Intelligence ToolsWe rely on an artificial intelligence tool to match the information from your resume to the relevant Celonis job descriptions. This processing is limited to the information provided in your resume or in your candidate profile. The tool produces a match score per candidate for a role, suggests preliminary ranking, and provides recommendations.The tool is only used for support in parts of the job application process, including to facilitate the identification of the relevant Celonis Jobs for candidates and recruiters. All final decisions are made by hiring managers and the Celonis talent acquisition team. Hiring managers and HR specialists use this tool responsibly, are aware of the risk of potential bias, and are equipped to mitigate it.
-Please be aware of common job offer scams, impersonators and frauds. Learn more here.
-
-To apply: https://weworkremotely.com/remote-jobs/celonis-senior-ai-applied-value-architect?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 25 Nov 2026 18:32:00 +0000</pubDate></item><item><title>Databricks: Lakebase Associate Director Specialist-Manufacturing</title><link>https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-specialist-manufacturing?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link><description>Headquarters: Atlanta, Georgia; Chicago, Illinois; Florida, United States; Kansas; New York City, New York; Remote - Illinois; Remote - Michigan; Remote - Ohio; Remote - Virginia
-
-
-SLSQ327R329
-East Coast
-Midwest
-Databricks is seeking a Lakebase Associate Director Specialists to help customers modernize their operational data foundation with Databricks Lakebase, our fully-managed Postgres offering for intelligent applications. This high-impact role sits within the Lakebase Go-To-Market team and partners closely with regional Account Executives within our Retail vertical to drive adoption of Lakebase with platform, application, and data teams.
-Lakebase gives customers a unified, governed foundation for operational workloads and AI-native applications, helping them move away from a fragmented estate of point databases toward a modern, scalable, serverless Postgres service. If you want to be at the forefront of operational databases for AI and intelligent applications at one of the fastest-growing data and AI companies in the world, this is your opportunity.
-The impact you will have
-
-Drive new Lakebase revenue by identifying, qualifying, and driving Lakebase activations and consumption within a defined territory, in partnership with regional Account Executives and the broader account team.
-Lead with outcomes for key Lakebase personas — including platform teams and developers, data teams, and central IT — articulating how Lakebase helps them ship features faster, simplify operational data architectures, and improve governance and cost efficiency.
-Sell the value of fully-managed Postgres for intelligent applications, positioning Lakebase as the optimal choice for operational workloads that power real-time, AI-driven experiences.
-Run complex, multi-threaded sales cycles from discovery and value hypothesis through commercial negotiation and close, navigating executive, technical, and line-of-business stakeholders.
-Orchestrate proof-of-value and POCs that validate Lakebase’s benefits for OLTP-style workloads, reverse ETL, and AI/ML-driven applications, in partnership with solution architects and specialists.
-Compete and win against legacy and cloud-native operational databases by leveraging our compete assets, benchmarks, and customer references.
-Align to measurable business outcomes such as performance, developer productivity, time-to-market for new features, cost reduction, and simplification of the operational data landscape.
-Partner cross-functionally with Product Management, Marketing, Customer Success, and Partner teams to shape territory plans, launch plays, and co-selling motions with key ISVs and GSIs.
-Enable the field by sharing Lakebase best practices, success stories, and sales motions with broader sales teams, helping scale Lakebase proficiency across the organization.
-
-What success looks like in this role
-This role requires the ability to operate across two key motions simultaneously:
-
-Establish top strategic focus accounts by engaging application development teams to create net-new intelligent applications leveraging Lakebase.
-Drive longer-term Postgres standardization and migration within Databricks' most strategic accounts.
-
-Candidates should demonstrate how they can act as a force multiplier across multiple dimensions of the business.
-Success in this role requires strength in four areas:
-
-Business ownership – Operate at a business-unit level by tracking revenue, pipeline, and key observations, and by identifying areas needing additional focus or support.
-Strategic account engagement – Partner with account teams to engage priority accounts across the global DB700, driving strategic opportunities from initial engagement through successful outcomes.
-Field, account, &amp;amp; customer enablement: Align customers and the field on the value of Lakebase by equipping AEs and SAs with the messaging and execution motions needed to confidently own accounts without specialist intervention.
-Market voice and thought leadership – Develop an internal and external presence by contributing to global AMAs and internal forums, and by representing Databricks at key first- and third-party events.
-
-The interview process is designed to evaluate candidates across all four of these dimensions.
-What we look for
-
-7+ years of enterprise SaaS sales experience, consistently exceeding quota in complex, multi-stakeholder deals.
-Proven success selling data platforms, operational databases (e.g., Postgres, MySQL, cloud-native DBaaS), or adjacent data/AI infrastructure to technical buyers and business leaders.
-Strong understanding of modern data and application architectures, including cloud-native services, microservices, event-driven systems, and how operational data underpins AI and analytics strategies.
-Ability to sell to both technical stakeholders (developers, architects, data engineers) and business stakeholders (product leaders, operations, line-of-business owners).
-Demonstrated experience leading specialist or overlay motions, working jointly with core Account Executives to create and progress opportunities.
-Executive presence with the ability to whiteboard architectures, lead C-level conversations, and build trust with senior decision makers.
-Strong value selling skills: adept at discovering pain, building a business case, and tying technical capabilities to clear, quantified outcomes.
-Excellent communication, storytelling, and negotiation skills, with comfort presenting to both large and small audiences.
-Bachelor’s degree or equivalent practical experience.
-
-Preferred qualifications
-
-Experience selling Postgres, operational databases, OLTP workloads, or transactional cloud database services, ideally within large or strategic accounts.
-Familiarity with data platforms, lakehouse architectures, and cloud ecosystems (AWS, Azure, GCP), including how operational databases fit within broader data and AI strategies.
-Understanding of reverse ETL, real-time decisioning, and operational analytics use cases, and how they drive value for customer-facing and internal applications.
-Exposure to AI-native and agent-driven applications that depend on low-latency, highly scalable operational data services.
-Prior experience in a high-growth, category-creating environment, helping shape new plays, messaging, and customer narratives.
-Experience collaborating with partners and ISVs to drive joint pipeline and co-sell motions.
-About Databricks
-Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn, X, YouTube, and Instagram.BenefitsAt Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here.
-Our Commitment to Diversity and Inclusion
-At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.
-Compliance
-If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.
-
-To apply: https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-specialist-manufacturing?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs</description><pubDate>Wed, 25 Nov 2026 18:31:11 +0000</pubDate></item><item><title>Databricks: Lakebase Associate Director, Financial Services</title><link>https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-financial-services?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</link><description>Headquarters: Remote - New York
-
-
-SLSQ327R321
-While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered.
-Databricks is seeking a Lakebase Associate Director to help customers modernize their operational data foundation with Databricks Lakebase, our fully-managed Postgres offering for intelligent applications. This high-impact role sits within the Lakebase Go-To-Market team and partners closely with Industry Account Executives within our Financial Services vertical to drive adoption of Lakebase with platform, application, and data teams.
-Lakebase gives customers a unified, governed foundation for operational workloads and AI-native applications, helping them move away from a fragmented estate of point databases toward a modern, scalable, serverless Postgres service. If you want to be at the forefront of operational databases for AI and intelligent applications at one of the fastest-growing data and AI companies in the world, this is your opportunity.
-The impact you will have
-
-Drive new Lakebase revenue by identifying, qualifying, and driving Lakebase activations and consumption within a defined territory, in partnership with regional Account Executives and the broader account team.
-Lead with outcomes for key Lakebase personas — including platform teams and developers, data teams, and central IT — articulating how Lakebase helps them ship features faster, simplify operational data architectures, and improve governance and cost efficiency.
-Sell the value of fully-managed Postgres for intelligent applications, positioning Lakebase as the optimal choice for operational workloads that power real-time, AI-driven experiences.
-Run complex, multi-threaded sales cycles from discovery and value hypothesis through commercial negotiation and close, navigating executive, technical, and line-of-business stakeholders.
-Orchestrate proof-of-value and POCs that validate Lakebase’s benefits for OLTP-style workloads, reverse ETL, and AI/ML-driven applications, in partnership with solution architects and specialists.
-Compete and win against legacy and cloud-native operational databases by leveraging our compete assets, benchmarks, and customer references.
-Align to measurable business outcomes such as performance, developer productivity, time-to-market for new features, cost reduction, and simplification of the operational data landscape.
-Partner cross-functionally with Product Management, Marketing, Customer Success, and Partner teams to shape territory plans, launch plays, and co-selling motions with key ISVs and GSIs.
-Enable the field by sharing Lakebase best practices, success stories, and sales motions with broader sales teams, helping scale Lakebase proficiency across the organization.
-
-What success looks like in this role
-This role requires the ability to operate across two key motions simultaneously:
-
-Establish top strategic focus accounts by engaging application development teams to create net-new intelligent applications leveraging Lakebase.
-Drive longer-term Postgres standardization and migration within Databricks' most strategic accounts.
-
-Candidates should demonstrate how they can act as a force multiplier across multiple dimensions of the business.
-Success in this role requires strength in four areas:
-
-Business ownership – Operate at a business-unit level by tracking revenue, pipeline, and key observations, and by identifying areas needing additional focus or support.
-Strategic account engagement – Partner with account teams to engage priority accounts across the global DB700, driving strategic opportunities from initial engagement through successful outcomes.
-Field, account, &amp;amp; customer enablement: Align customers and the field on the value of Lakebase by equipping AEs and SAs with the messaging and execution motions needed to confidently own accounts without specialist intervention.
-Market voice and thought leadership – Develop an internal and external presence by contributing to global AMAs and internal forums, and by representing Databricks at key first- and third-party events.
-
-The interview process is designed to evaluate candidates across all four of these dimensions.
-What we look for
-
-7+ years of enterprise SaaS sales experience, consistently exceeding quota in complex, multi-stakeholder deals.
-Proven success selling data platforms, operational databases (e.g., Postgres, MySQL, cloud-native DBaaS), or adjacent data/AI infrastructure to technical buyers and business leaders.
-Strong understanding of modern data and application architectures, including cloud-native services, microservices, event-driven systems, and how operational data underpins AI and analytics strategies.
-Ability to sell to both technical stakeholders (developers, architects, data engineers) and business stakeholders (product leaders, operations, line-of-business owners).
-Demonstrated experience leading specialist or overlay motions, working jointly with core Account Executives to create and progress opportunities.
-Executive presence with the ability to whiteboard architectures, lead C-level conversations, and build trust with senior decision makers.
-Strong value selling skills: adept at discovering pain, building a business case, and tying technical capabilities to clear, quantified outcomes.
-Excellent communication, storytelling, and negotiation skills, with comfort presenting to both large and small audiences.
-Bachelor’s degree or equivalent practical experience.
-
-Preferred qualifications
-
-Experience selling Postgres, operational databases, OLTP workloads, or transactional cloud database services, ideally within large or strategic accounts.
-Familiarity with data platforms, Lakehouse architectures, and cloud ecosystems (AWS, Azure, GCP), including how operational databases fit within broader data and AI strategies.
-Understanding of reverse ETL, real-time decisioning, and operational analytics use cases, and how they drive value for customer-facing and internal applications.
-Exposure to AI-native and agent-driven applications that depend on low-latency, highly scalable operational data services.
-Prior experience in a high-growth, category-creating environment, helping shape new plays, messaging, and customer narratives.
-Experience collaborating with partners and ISVs to drive joint pipeline and co-sell motions.
-&amp;nbsp;
-Pay Range Transparency
-Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.&amp;nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here.
-&amp;nbsp;Zone 1 Pay Range$292,500—$402,150 USDAbout Databricks
-Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn, X, YouTube, and Instagram.BenefitsAt Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here.
-Our Commitment to Diversity and Inclusion
-At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.
-Compliance
-If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.
-
-To apply: https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-financial-services?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-back-end-programming-jobs</description><pubDate>Wed, 25 Nov 2026 18:31:11 +0000</pubDate></item><item><title>Hasbro: Sr. Editor (Contract/Temporary) - D&amp;D Universes Beyond</title><link>https://weworkremotely.com/remote-jobs/hasbro-sr-editor-contract-temporary-d-d-universes-beyond?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Renton, Washington, United States
-    URL: http://www.hasbro.com
-
-
-We&amp;nbsp;take play seriously. We’re looking for curious adventurers ready to find their party, fueled by imagination&amp;nbsp;and drive&amp;nbsp;to build what’s never been built before. At Hasbro and Wizards of the Coast, you’ll collaborate with passionate teams to reimagine our iconic brands and create experiences that spark joy, connection, and community through the magic of play. This is your chance to shape legendary play that lasts a lifetime.
-
-This is a temporary assignment through Workwell supporting Wizards of the Coast.
-Job Overview
-This Contract Senior Editor role offers an outstanding opportunity to help lead the editorial voice and excellence of the world's greatest roleplaying game. Join our ambitious team and contribute to shaping content that inspires, informs, and empowers players around the world. Working closely with designers, producers, and fellow editors, you will take ownership of the editorial process for select products—especially those focused on narrative, setting, or system-neutral content—and help uphold the high standards that define the Dungeons &amp;amp; Dragons experience.
-Location and Work Arrangement
-This is a remote role open to candidates who reside and will work in an eligible U.S. state. Currently, we are unable to employ candidates working from Alaska, Colorado, Idaho, Montana, North Dakota, Vermont, or Washington, D.C.
-What You'll Do
-
-Lead editorial planning and execution on full product releases ensuring clarity, tone, consistency, and structural polish.
-Collaborate with designers, producers, and fellow editors to refine content across the Universes Beyond product line.
-Edit and synthesize multi-author contributions, including outsourced content, into a cohesive player-facing experience.
-Provide feedback to junior editors and freelancers, supporting consistent editorial quality across projects.
-Contribute to maintaining and evolving internal style guides, standard methodologies for editorial work, and documentation for contributors.
-Support editorial quality assurance (QA), integration, and final delivery across formats and platforms, ensuring content readiness for publication or release.
-
-What You'll Bring
-
-5+ years of experience in editing—ideally in games or another technical editing field.
-Outstanding grammar, language, and copyediting skills, with a deep understanding of tone, clarity, pacing, and voice across large-scale content.
-Familiarity with Dungeons &amp;amp; Dragons systems, lore, and stylistic conventions for both print and digital publishing.
-Ability to prioritize clear, player-friendly text, preserve the original author's voice, and recognize the designers' solutions to development problems while editing.
-Experience leading editorial workflows on content with multiple contributors, complex structure, or cross-departmental dependencies.
-Strong cross-functional collaboration skills and confidence managing feedback loops with multiple collaborators.
-
-What Sets You Apart
-
-Experience editing for modular game systems, interactive tools, or platform-native content.
-Familiarity with digital-first content production.
-A background in editorial operations or process design within creative teams.
-
-Employment Details
-This is a temporary assignment supporting Wizards of the Coast. The selected individual will be employed and paid by Workwell as a W-2 employee and will not be an employee of Wizards of the Coast or Hasbro.
-
-Employment Type: Temporary Assignment
-Location: US Remote
-Duration: 12 months
-Hourly Pay Range: $40.00 - $55.00 USD
-
-In compliance with local law, we are disclosing the hourly pay range for this role.
-Benefits through Workwell
-For US: Workwell offers temporary workers in the United States medical, dental, and vision coverage, as well as paid time off, holiday pay, a health savings account, an employee assistance program, a 401(k) retirement plan, and paid sick leave. Paid sick leave may vary by location.
-For Canada: Workwell offers temporary workers in Canada extended health care, dental coverage, employer-sponsored life and AD&amp;amp;D insurance, paid sick leave, paid time off, and holiday pay. Paid-leave benefits may vary by location.
-Who We Are
-We’re a team of creators, storytellers, and innovators united under the Hasbro family and home to beloved brands, AAA digital games studios and immersive experiences that spark imagination across generations.
-Together, we’re committed to a culture rooted in creativity, excellence, curiosity, and inclusion and where every employee is empowered to think boldly, act with integrity, and spark joy for all.
-Hasbro About the Company – Hasbro
-Wizards of the Coast Who We Are – Wizards of the Coast
-Hasbro is committed to equality of opportunity in all aspects of employment. We are committed to making all employment decisions without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, marital status, or any other legally protected status.
-Accommodations
-If you have a disability and need reasonable accommodation during the hiring process, please inform your recruiter anytime throughout the process.
-Please note that benefits listed below are for full time employees only, please refer to the benefits listed above for Contingent Workers payrolled through Workwell.
-
-
-#WizardsThe pay transparency range for this role is listed below. The hiring range will vary based on factors such as experience, skills, location and market conditions. Additionally, employees may be eligible for annual and long-term incentives as part of their overall compensation package.Pay Range$40—$55 USDEmployees may be eligible for annual and long-term incentives as part of their overall compensation package, depending on role, location, and eligibility. Benefits and programs may include:
-
-Health &amp;amp; Wellness
-Time Off to Recharge
-Financial Well-being
-Life &amp;amp; Family Support
-Volunteer and Community Initiatives
-Learning &amp;amp; Development&amp;nbsp;
-Exclusive Perks
-
-
-Please review our Applicant Privacy Notice to learn how we collect, use, and protect your personal information in connection with the application process.&amp;nbsp;
-
-&amp;nbsp;
-
-
-To apply: https://weworkremotely.com/remote-jobs/hasbro-sr-editor-contract-temporary-d-d-universes-beyond?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Wed, 25 Nov 2026 18:20:10 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/maven-clinic-regional-vice-president-taft-hartley-labor?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Thu, 26 Nov 2026 06:02:20 +0000</pubDate></item></channel></rss>
