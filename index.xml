@@ -5,7 +5,198 @@
 
 Shopify developers love to freelance with Storetasker.Endless, quality clients: from well known DTC brands to top agencies.&amp;nbsp;Fully remote, flexible: work as much or as little as you want, wherever you want.&amp;nbsp;A talented and helpful community: it's freelance (with a team).Earn $100-$200 per hour: pick your clients, and send your own quotes or retainers.&amp;nbsp;We've connected our community of Shopify developers to over 32,000 e-commerce brands. From new brands pre-launch, to some of the most successful Shopify Plus sites, to top creative agencies. Clients include: Alpha Industries, Boll &amp;amp; Branch, Superfluid, Jack Henry, Plenaire, and Fulton among many more. Why Storetasker?Endless clients &amp;amp; project opportunities: you’ll see between 5 - 50 new opportunities per day and can pick any lead you want.&amp;nbsp;You’ll earn more: some experts are making $250k+ per year.&amp;nbsp;A high quality community: we carefully select about 5% of those who apply.&amp;nbsp;Remote: work from anywhere, anytime.&amp;nbsp;Flexible: take on as many clients as you want.No external ratings: you’re already a professional. No need to prove it.&amp;nbsp;Great Software: that makes it easy to manage more clients and increase billable hours.Support when you need it: we offer project support 7 days per week.&amp;nbsp;Community (not competition): you pick your clients, projects, and never compete against other Experts in the community.&amp;nbsp;Learn more and join! It’s confidential, and takes less than 5 minutes. Here's who we're looking for:Ambitious part time and full-time freelancers and boutique agencies.Who have 3+ years of Shopify experience, and 5+ years of web development experience.&amp;nbsp;And who have managed projects, deadlines, and communication successfully.&amp;nbsp;Especially people with some of these skills:Front-end or full-stack Shopify developmentHeadless e-commerce developmentConversion rate optimizationE-commerce expertise and strategySEO&amp;nbsp;Site SpeedBuilder and/or ShogunIt takes just a few minutes to join.Here's what a few current members have to say:"Storetasker has changed my life - I'm not only making more, but I'm getting quality leads, a diverse slate of projects, and access to an amazing group of developers. Plus, I love the HQ team!" - Adan, United States, Storetasker Expert since March 2020"Storetasker has connected me with clients that would never have been possible without them. That combined with an incredible support network and community makes joining an amazing opportunity for any developer”" - Mark, England, Storetasker Expert since 2019"Storetasker has allowed me to live out my dreams as an independent developer - to move to Toronto and continue doing what I love: solving interesting problems and helping apparel companies grow." - Siah, Canada, Storetasker Expert since 2017Our Mission: We're a company built by ex-freelancers who know the ins and outs of being an independent entrepreneur. We've experienced first-hand the shortcomings of other freelance platforms and the pain-points of being fully independent. Our mission is to empower e-commerce entrepreneurs by giving them the experts, insights, and resources to succeed.&amp;nbsp; Questions? Reach out at experts@storetasker.com.
 
-To apply: https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Mon, 13 May 2024 03:14:30 +0000</pubDate></item><item><title>Arista Networks: Expert/Principal Software Engineer</title><link>https://weworkremotely.com/remote-jobs/arista-networks-expert-principal-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Vancouver, BC, Canada
+To apply: https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Mon, 13 May 2024 03:14:30 +0000</pubDate></item><item><title>BeyondTrust: Sr Software Development Engineer</title><link>https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote Canada | Remote Unites States 
+
+
+BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio.
+Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.
+
+The Role
+BeyondTrust is seeking a Senior Software Development Engineer to help build NHI Governance. NHI Governance is the Pathfinder Insights module that discovers, assesses, and remediates non-human identities — service principals, IAM users, access keys and secrets, workload identities, and AI agents — across Microsoft Entra ID, AWS, and on-premise environments. The system spans .NET 10 services over PostgreSQL; an inventory pipeline fed from governed Databricks lakehouse views; durable Temporal workflows (Python workers, a .NET gateway, protobuf contracts) that onboard, rotate, reduce access for, and decommission live customer credentials, with custody in BeyondTrust Password Safe and storage adapters for AWS Secrets Manager, Azure Key Vault, and HashiCorp Vault; and Angular micro-frontends in the Insights console. It ships through GitOps to Amazon EKS in commercial and government environments.
+You will own how NHI Governance connects to the systems it governs — Microsoft Entra ID, AWS IAM, and vault and PAM platforms including BeyondTrust Password Safe — end to end: the integration code and workflow activities, the least-privilege permissions customers grant us, the setup experience that explains them, the screens that expose them, and the real test environments that prove it all works.
+What You’ll Do
+
+Build and own integrations with Microsoft Graph (Entra ID), AWS IAM/STS, and vault and PAM platforms — Python workflow activities and .NET services that are idempotent, retry-safe, and compensable.
+Own the per-feature permission matrix: exactly which Graph roles, IAM actions (with resource and condition scoping), and Password Safe permissions each feature needs. Keep it true as the code changes.
+Build the guided setup assets customers run — an Entra setup script, an AWS CloudFormation quick-create, and Password Safe checklists with live verification — and the in-product checks that tell a customer what's missing and how to fix it.
+Own the team's real test environments: Entra test tenants, AWS sandbox accounts, and Password Safe instances, plus the automation that mints, grants, sweeps, and verifies them with least privilege and no standing secrets.
+Own the live end-to-end suites that run governance journeys against real tenants, and debug failures across the API, workflow, vendor API, and permission layers.
+Ship the full stack for what you integrate: .NET APIs over PostgreSQL and the Angular micro-frontend screens for connectors, vault setup, and readiness.
+Be the team's escalation point for opaque vendor failures — the uniform 401s and 403s whose real cause is in an audit log.
+
+What You’ll Bring
+
+Strong backend engineering in Python and C#/.NET — strong in one, working in the other. REST API design. PostgreSQL.
+Hands-on Microsoft Entra ID administration as an engineer: app registrations and service principals, Microsoft Graph application permissions and admin consent, app ownership, managed identities, and federated credentials. You have debugged “why is this 403.”
+AWS IAM in depth: cross-account roles and external ids, policy conditions and resource scoping, STS, Secrets Manager, and SSO/CLI profiles. Comfortable reading and writing Terraform and CloudFormation.
+Experience automating credential lifecycle — creating, rotating, or revoking keys, client secrets, certificates, or vault secrets — with a sound instinct for blast radius.
+Scripting fluency in PowerShell and bash; customers run our setup scripts.
+Working TypeScript and Angular, enough to own a feature's screens in our module-federation micro-frontends.
+Testing against real dependencies, including environment fixtures you set up and tear down yourself.
+Comfortable in an AI-assisted codebase; reviews generated code critically, especially permission and IAM changes.
+
+Nice To Have
+
+PAM or vault platform administration: BeyondTrust Password Safe (managed systems, functional accounts, rotation plugins), HashiCorp Vault, Azure Key Vault.
+Temporal or another durable workflow engine; Kafka.
+Additional identity platforms (GCP service accounts, GitHub Apps, Okta).
+Playwright or other browser end-to-end testing; Docker Compose local stacks.
+GovCloud / FedRAMP experience.
+Daily hands-on practice with agentic coding tools such as Claude Code.
+
+Who You Are
+
+Someone who enjoys making real systems actually work, not just compile.
+Patient with vendor documentation, and good at writing the doc the next person needs.
+Careful by default with privileged access.
+A collaborator who owns problems end to end and shares what they learn.
+
+Better Together
+Diversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected.
+We take care of our employees so they can take care of our customers. Customers who&amp;nbsp;come from all walks of life just like us. We hire incredible people from diverse backgrounds because when we are different together, we are stronger together.
+About Us
+BeyondTrust is the global identity security leader protecting Paths to Privilege™. Our identity-centric approach goes beyond securing privileges and access, empowering organizations with the most effective solution to manage the entire identity attack surface and neutralize threats, whether from external attacks or insiders.
+BeyondTrust is leading the charge in transforming identity security to prevent breaches and limit the blast radius of attacks, while creating a superior customer experience and operational efficiencies. We are trusted by 20,000 customers, including 75 of the Fortune 100, and our global ecosystem of partners.
+Learn more at www.beyondtrust.com.&amp;nbsp;
+&amp;nbsp;
+
+To apply: https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sun, 29 Nov 2026 18:31:47 +0000</pubDate></item><item><title>Clover Health: Senior Data Scientist</title><link>https://weworkremotely.com/remote-jobs/clover-health-senior-data-scientist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote - USA
+
+
+At Counterpart Health, we are transforming healthcare and improving patient care with our innovative tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions.&amp;nbsp;&amp;nbsp;
+The Data Science team is responsible for leveraging our most valuable asset—our data—to generate meaningful value for our members. From building models that assist physicians in treating conditions to identifying members in need of specialized care, Data Science at Clover develops data products and insights that are central to our mission and differentiation as a company.
+Our impact is tremendous—as a Senior Data Scientist, you’ll help build a revolutionary healthcare company by delivering data-driven solutions that directly improve patient outcomes.
+As a Senior Data Scientist you will:
+
+Lead large-scale projects from ideation through enterprise impact.
+Apply a broad problem-solving toolkit to develop both creative and practical solutions.
+Evaluate trade-offs between out-of-the-box and customized solutions, optimizing for speed and effectiveness.
+Implement scalable, bug-free, and well-tested solutions that reduce complexity rather than add to it.
+Understand business challenges and deliver results that meaningfully solve key problems.
+Proactively engage with stakeholders across all levels to align data science efforts with business needs.
+Identify and mitigate risks early, preventing roadblocks that could arise later.
+Serve as a trusted advisor and thought partner, ensuring projects are delivered on time and aligned with business objectives.
+Mentor and collaborate with peers, improving team-wide problem-solving capabilities and technical execution.
+
+Success in this role looks like:
+
+First 90 Days:
+
+By your ability to forecast project impact.
+By leading data driven product performance assessment.
+
+
+Beyond 90 Days:
+
+Proactive identification and implementation of strategic improvements with data driven strategies.&amp;nbsp;
+By leading toward improved team outcomes.
+
+
+
+You should get in touch if:
+
+You have an advanced degree in a quantitative field (Master’s + 3-4 years of experience or Ph.D. + 2+ years of experience).
+You have a strong foundation in probability, statistics, and machine learning tools, including SQL, Python, and relevant ML/statistical packages.
+You have successfully used data science to drive enterprise value in a business function.
+You are comfortable leading projects and have experience taking large-scale initiatives from concept to measurable business impact.
+You improve the work of those around you through mentorship, code review, and leadership by example.
+You can clearly communicate how your work contributes to business goals, ensuring alignment with top-level company objectives.
+
+
+Benefits Overview:&amp;nbsp;
+
+Financial Well-Being: Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program, 401k matching, and regular compensation reviews to recognize and reward exceptional contributions.
+Physical Well-Being: We prioritize the health and well-being of our employees and their families by providing comprehensive medical, dental, and vision coverage. Your health matters to us, and we invest in ensuring you have access to quality healthcare.
+Mental Well-Being: We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, monthly company holidays, access to mental health resources, and a generous flexible time-off policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.&amp;nbsp;
+Professional Development: Developing internal talent is a priority for Clover. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.
+
+Additional Perks:
+
+Employee Stock Purchase Plan (ESPP) offering discounted equity opportunities
+Reimbursement for office setup expenses
+Monthly cell phone &amp;amp; internet stipend
+Remote-first culture, enabling collaboration with global teams
+Paid parental leave for all new parents
+And much more!
+
+
+About Counterpart Health: In 2018, Clover Health set out to do something unprecedented: build a clinically intuitive, AI-enabled solution that fits within physicians' workflows to help support the earlier diagnosis and management of chronic conditions.
+Years later, that vision is a reality, with thousands of practitioners using Counterpart Assistant during patient visits to improve disease management, reduce medical expenses, and drive success in value-based care.
+With an exceptional team of value-based care and technology experts, Counterpart Health is driving value-based care at the speed of software.
+Counterpart Health is a subsidiary of Clover Health. From Clover’s inception, Diversity &amp;amp; Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people's lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone's responsibility.
+
+#LI-REMOTE
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an E-Verify company.Final pay is based on several factors including but not limited to internal equity, market data, and the applicant’s education, work experience, certifications, etc.A reasonable estimate of the base salary range for this role is:$176,900—$230,000 USD
+
+To apply: https://weworkremotely.com/remote-jobs/clover-health-senior-data-scientist?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sun, 29 Nov 2026 18:31:25 +0000</pubDate></item><item><title>Upstart: Senior Applied Scientist</title><link>https://weworkremotely.com/remote-jobs/upstart-senior-applied-scientist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: United States | Remote
+
+
+About Upstart
+At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.
+As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between people and their financial progress.
+We’re proudly digital-first, giving most Upstarters the flexibility to do their best work from wherever they thrive, alongside teammates across 80+ cities in the US and Canada. Digital-first doesn’t mean distant. We’re intentional about in-person connection through team onsites, planning sessions, and moments that spark creativity and trust. And whether you choose to work primarily from home or collaborate in-person from one of our offices in Columbus, Austin, the Bay Area, or New York City, you’ll have the support to work in the way that works best for you.
+If you’re energized by tackling meaningful problems, excited to innovate with purpose, and motivated by work that truly matters, we’d love to hear from you.The Team
+Upstart’s Machine Learning team develops and advances predictive models that help make lending more accessible and efficient. Through applied research, experimentation, and close collaboration with engineering and business partners, the team turns complex data into reliable machine learning solutions.
+As a Senior Applied Scientist at Upstart, you will lead the development of machine learning solutions that improve model performance and business outcomes. You will own complex modeling problems from initial investigation through production implementation, while helping shape technical approaches and scientific best practices.
+How you’ll make an impact
+
+Lead end-to-end development of machine learning models, from problem formulation and experimentation through deployment and performance evaluation.
+Design and evaluate advanced modeling approaches to improve predictive accuracy, robustness, and operational effectiveness.
+Identify opportunities to improve existing models through feature development, experimentation, and rigorous statistical analysis.
+Partner with engineering, product, and business stakeholders to translate complex requirements into measurable machine learning objectives.
+Guide technical decisions, review scientific methodologies, and share expertise to improve the quality and effectiveness of the team's work.
+
+Minimum Qualifications
+
+Bachelor’s degree in Computer Science, Engineering, Mathematics, Statistics, or a related field, or equivalent practical experience.
+3 years of experience developing and evaluating machine learning models or applying statistical methods to production-oriented problems.
+Experience developing machine learning solutions using Python and established machine learning frameworks.
+Experience designing and evaluating experiments using statistical methods and quantitative performance metrics.
+Experience implementing, deploying, or maintaining machine learning models in production environments.
+
+Preferred Qualifications
+
+Advanced degree, ideally a PhD, in mathematics, applied mathematics, statistics, physics, econometrics, operations research, computer science, or a related quantitative field.
+Knowledge of advanced machine learning methods, including ensemble learning, deep learning, or probabilistic modeling.
+Ability to evaluate tradeoffs among model performance, interpretability, reliability, and computational efficiency.
+Experience with large-scale data processing or distributed machine learning systems.
+Skills in communicating complex scientific findings and recommendations across technical and business teams.
+
+Position location
+This role is available in the following locations: Remote
+Travel requirements
+As a digital first company, the majority of your work can be accomplished remotely. The majority of our employees can live and work anywhere in the U.S or Canada (outside of Quebec) but are expected to spend high quality time in-person collaborating via regular onsites and in-person meetings. The onsite cadence varies depending on the team and role; most teams meet once or twice per quarter for 2-4 consecutive days at a time.At Upstart, your base pay is one part of your total compensation package.&amp;nbsp; The anticipated base salary for this position is expected to be within the below range. Your actual base pay will depend on your geographic location–with our “digital first” philosophy, Upstart uses compensation regions that vary depending on location. Individual pay is also determined by job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.
+In addition, Upstart provides employees with target bonuses, equity compensation, and generous benefits packages (including medical, dental, vision, and 401k).United States | Remote -  Anticipated Base Salary Range$167,700—$231,800 USDAt Upstart, your base pay is one part of your total compensation package.&amp;nbsp; The anticipated base salary for this position is expected to be within the below range. Your actual base pay will depend on your geographic location–with our “digital first” philosophy, Upstart uses compensation regions that vary depending on location. Individual pay is also determined by job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.
+In addition, Upstart provides employees with target bonuses, equity compensation, and generous benefits packages (including medical, dental, vision, and 401k).Canada | Remote - Anticipated Base Salary Range$159,000—$193,000 CADWhat you'll love
+At Upstart, our benefits for full-time employees are designed to support your health, financial well-being, family, and personal growth. Here’s what you can expect:
+
+Competitive compensation, including base pay, bonus opportunities, and annual equity grants that vest quarterly&amp;nbsp;
+Retirement benefits to help you plan for the future, including a 401(k) or Group Retirement Savings Plan with a company match of $2 for every $1 contributed, up to $15,000 annually (USD in the US, CAD in Canada)
+Employee Stock Purchase Plan (ESPP) with discounted stock purchase options for eligible employees (US only)
+Comprehensive health coverage designed to support you and your family, including medical, dental, vision, and wellness resources for US and supplemental health coverage for Canada.
+Health Savings Account contributions from Upstart for eligible plans (US only)
+Income protection benefits, including life insurance and disability coverage for added financial security
+Paid time off, sick leave, and company holidays, in line with local requirements
+Paid family and parental leave to support caregiving and major life moments (duration varies by country)
+Family-centered benefits to support fertility, parenthood, and caregiving needs
+Employee Assistance Program (EAP) offering mental health support and life-centered resources
+Financial wellness resources, including access to financial planning tools and a financial concierge service (US Only)
+Annual wellness allowance to support your physical and emotional well-being and personal development, based on what matters most to you
+Annual productivity allowance to invest in relevant tools and resources you need to do your best work, no matter where you work from
+Connection and community through team events, all-company updates, and employee resource groups (ERGs)
+Onsite perks, including catered lunches and fully stocked micro-kitchens when working from one of our offices in the Bay Area, Austin, Columbus, and New York City
+
+For roles based in Canada, please note that we are not currently able to hire in Quebec.
+Upstart is a proud Equal Opportunity Employer. Just as we are dedicated to improving access to affordable credit for all, we are committed to inclusive and fair hiring practices.
+If you require reasonable accommodation in completing an application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please email candidate_accommodations@upstart.com
+https://www.upstart.com/candidate_privacy_policy
+
+To apply: https://weworkremotely.com/remote-jobs/upstart-senior-applied-scientist?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sun, 29 Nov 2026 18:30:56 +0000</pubDate></item><item><title>Arista Networks: BIOS Senior/Lead Software Engineer</title><link>https://weworkremotely.com/remote-jobs/arista-networks-bios-senior-lead-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Vancouver, BC, Canada
+
+
+Company DescriptionArista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innovation. We leverage the latest advancements in cloud computing, artificial intelligence, and software-defined networking to provide our clients with a competitive edge in an increasingly interconnected world. Our solutions are designed to not only meet the current demands of the digital landscape but to also anticipate and adapt to future challenges.At Arista we value the diversity of thought and perspectives that each employee brings to the table. We&amp;nbsp; believe that fostering an inclusive environment, where individuals from various backgrounds and experiences feel welcome, is essential for driving creativity and innovation.Our commitment to excellence has earned us several prestigious awards, such as Best Engineering Team, Best Company for Diversity, Compensation, and Work-Life Balance. At Arista, we take pride in our track record of success and strive to maintain the highest standards of quality and performance in everything we do.Job DescriptionWho You’ll Work WithArista’s BIOS team is responsible for developing and maintaining the CPU firmware, BIOS and Boot Loader software used in all Arista products..&amp;nbsp; This work includes bringing up new CPU boards, getting EOS to boot securely, efficiently and reliably.&amp;nbsp; This work also involves designing and implementing new features in EOS to manage and secure the low level system initialization and booting subsystems, as well as keeping pace with the latest developments in the open source and proprietary BIOS development communities.Arista BIOS software engineers are also responsible for low level software driving the CPU subsystems on all Arista products. You will evaluate new CPUs and work with CPU vendors and BIOS vendors to integrate their low level firmware into Arista products. You will work closely with hardware engineers to bring up, validate and test new CPUs in our hardware products.Arista Software Engineering roles demand a strong and broad software engineering background. While the primary focus area for this role is firmware, BIOS and booting software, your work will cover all aspects of software development spanning the design and development of new features, debugging problems and fine tuning code for reliability and performance. You will own your projects from definition to deployment and customer interactions, and you will be responsible for the quality of everything you deliver.What You’ll DoDesign, develop, integrate and maintain the low-level CPU software in Arista products.Develop automated tests using C, C++ and Python to validate your features.Work with hardware engineers and vendors to qualify new CPUs and related components for use in Arista products.Track ongoing developments in the Linux Kernel and identify features and functionality of interest to Arista for our products and for internal development needs.Work with upstream open source BIOS communities to contribute features back to the mainline.Review and contribute to functional and design specifications written by other engineers.Work with Customer Support Engineers and customers to analyze, mitigate and fix problems in customer networks.Work with the System Test Engineers to analyze problems found in their tests and provide fixes for those problems.Provide technical leadership across features, projects and tools.Mentor new and junior engineers to bring them up to speed in Arista’s software development environment.QualificationsBS Computer Science/Electrical Engineering/Computer Engineering + 8 years experience, or MS Computer Science/Electrical Engineering/Computer Engineering + 6 years experience, or Ph.D. in Computer Science/Electrical Engineering/Computer Engineering + 3 years experience, or equivalent work experienceExpert knowledge of and extensive experience programming in C required. &amp;nbsp;Knowledge of C++ and Python is desirable.Experience designing and developing software in CPU firmware, BIOS and boot loader environments.Experience bringing up new CPU boards.Significant hands-on experience diagnosing problems, troubleshooting issues, and fixing bugs in low-level CPU firmware, BIOS and boot loader software.Familiarity with Linux kernel architecture, design and implementation desirableUnderstanding of IP networking architecture, design and principles desirableApplied understanding of modern software engineering principles and practicesStrong problem solving and troubleshooting skills.Strong software design and implementation skills.Ability to work independently and in small teams.Ability to communicate articulately, and document your designs and implementations clearly, and concisely.Familiarity with and experience working with the x86 and ARM CPU architectures#LI-PA1Additional InformationThe new hire base pay for this role has a pay range of $120,000 to $195,000 across Canada. Arista offers different pay ranges based on work location, so that we can offer consistent and competitive pay appropriate to the market. The actual base pay offered will be based on a wide range of factors, including skills, qualifications, relevant experience, and work location.The pay range provided reflects base pay only and in addition certain roles may also be eligible for discretionary Arista bonuses and equity. Employees in Sales roles are eligible to participate in Arista’s Sales Incentive Plan, which pays commissions calculated as a percentage of eligible sales. Employees are also entitled to benefits including medical, dental, vision, wellbeing, income protection and a Group Retirement Savings Plan. The recruiting team can share more details during the hiring process specific to the role and location.&amp;nbsp;
+
+To apply: https://weworkremotely.com/remote-jobs/arista-networks-bios-senior-lead-software-engineer?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Sun, 29 Nov 2026 12:20:48 +0000</pubDate></item><item><title>Arista Networks: Expert/Principal Software Engineer</title><link>https://weworkremotely.com/remote-jobs/arista-networks-expert-principal-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Vancouver, BC, Canada
 
 
 Company DescriptionArista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innovation. We leverage the latest advancements in cloud computing, artificial intelligence, and software-defined networking to provide our clients with a competitive edge in an increasingly interconnected world. Our solutions are designed to not only meet the current demands of the digital landscape but to also anticipate and adapt to future challenges.At Arista we value the diversity of thought and perspectives that each employee brings to the table. We&amp;nbsp; believe that fostering an inclusive environment, where individuals from various backgrounds and experiences feel welcome, is essential for driving creativity and innovation.Our commitment to excellence has earned us several prestigious awards, such as Best Engineering Team, Best Company for Diversity, Compensation, and Work-Life Balance. At Arista, we take pride in our track record of success and strive to maintain the highest standards of quality and performance in everything we do.Job DescriptionWho You’ll Work WithArista Networks is looking for world-class Senior/Lead system software engineers to join our Extensible Operating System (EOS) software development team. As a core member of the EOS team, you will be part of a fast-paced, high caliber team-building features to run the world's largest data center networks. Your software will be a key component of Arista's EOS and related software, Arista's unique, Linux-based network operating system that runs on all of Arista's data center networking products.The EOS team is responsible for all aspects of the development and delivery of software meant to run on the various Arista switches. You will work with your fellow engineers and members of the marketing team to gather and understand the functional and technical requirements for upcoming projects. You will help write functional specifications, design specifications, test plans, and the code to bring all of these to life. You will also work with customers to triage and fix problems in their networks. Internally, you will develop automated tests for your software, monitor the execution of those tests, and triage and fix problems found by your tests. At Arista, you will own your projects from definition to deployment, and you will be responsible for the quality of everything you deliver.What You’ll DoThis role demands strong and broad software engineering fundamentals, and ideally a good understanding of linux system software including various IPC mechanisms like sockets, shared memory etc and interfacing with hardware via applications, device drivers and APIs. Working with, understanding and modifying existing open source software will be part of the role. An understanding of networking including L2 and L3 and switching ASICs will be helpful but not essential to your role. Your role will not be limited to a single aspect of EOS at Arista, but cover all aspects of EOS.Responsibilities:Write functional specifications and design specifications for drivers and API to manage hardware devices in linux and implement.Independently implement solutions to small-sized problems in our EOS and related software, using the C, C++, and python programming languages.Write test plan specifications and implement automated test programs to execute the cases described in the test plan.Debug problems found by our automated test programs and fix the problems.Work on a team implementing, testing, and debugging solutions for networking infrastructure include AI networking.Worth with Customer Support Engineers to analyze problems in customer installations and provide fixes for those problems when needed in the form of new software releases or software patches.Work with the System Test Engineers to analyze problems found in their tests and provide fixes for those problems.Mentor new and junior engineers to bring them up to speed in Arista’s software development environment.Review and contribute to the specifications and implementations written by other team members.Help to create a schedule for the implementation and debugging tasks, update that schedule weekly, and report it to the project lead.QualificationsBS Computer Science/Electrical Engineering/Computer Engineering + 12 years experience, or MS Computer Science/Electrical Engineering/Computer Engineering + 10 years experience, or Ph.D. in Computer Science/Electrical Engineering/Computer Engineering + 7 years experience or equivalent work experienceKnowledge of C, C++, and python.Hands-on experience working with open source software.Experience writing Linux drivers and APIs for managing hardware or other software resources.Experience programming ASICs and other custom hardware.Ability to utilize, test, and debug open source software libraries and other software used in your development activities.Infrastructure functions related to distributed systems such as messaging, signalling, databases, and command line interface techniques.Applied understanding of software engineering principles.Strong problem solving and software troubleshooting skills.Ability to design a solution to a small-sized problem, and implement that solution without outside help. Able to work on a small team solving a medium-sized problem with limited oversight.#LI-PA1Additional InformationThe new hire base pay for this role has a pay range of $140,000 to $210,000 across Canada. Arista offers different pay ranges based on work location, so that we can offer consistent and competitive pay appropriate to the market. The actual base pay offered will be based on a wide range of factors, including skills, qualifications, relevant experience, and work location.The pay range provided reflects base pay only and in addition certain roles may also be eligible for discretionary Arista bonuses and equity. Employees in Sales roles are eligible to participate in Arista’s Sales Incentive Plan, which pays commissions calculated as a percentage of eligible sales. Employees are also entitled to benefits including medical, dental, vision, wellbeing, income protection and a Group Retirement Savings Plan. The recruiting team can share more details during the hiring process specific to the role and location.&amp;nbsp;
@@ -1278,482 +1469,4 @@ All official OKX vacancies are published on this website. While roles may appear
 
 Information collected and processed as part of the recruitment process of any job application you choose to submit is subject to&amp;nbsp;OKX's Candidate Privacy Notice.
 
-To apply: https://weworkremotely.com/remote-jobs/okx-institutional-relationship-management?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Sat, 28 Nov 2026 06:00:46 +0000</pubDate></item><item><title>BeyondTrust: Sr Director, Engineering</title><link>https://weworkremotely.com/remote-jobs/beyondtrust-sr-director-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote Eastern Canada | Remote Eastern United States
-
-
-BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio.
-Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.
-The Role
-BeyondTrust is looking for a Senior Director of Engineering to lead one of our core enterprise security product portfolios. You will own engineering for the portfolio end to end: technical direction, delivery, quality, and the people and leaders who make it happen.
-Our products protect privileged access for enterprises around the world and are deployed on-premises, as appliances, and as SaaS. We are looking for a leader who can serve a demanding enterprise customer base today while moving the portfolio forward on modern cloud architecture and AI-driven engineering.
-This is a senior, high-autonomy role. You will be expected to set direction, make and own significant technical and business decisions, and represent engineering with executives, product leadership, and customers.
-What You’ll Do
-Lead the Portfolio:
-
-Set the engineering strategy and technical vision for a portfolio of enterprise security products
-Guide cloud architecture for the portfolio's SaaS offerings on AWS, with security, reliability, and scale built in
-Balance investment across deployment models so every customer segment is well served
-Partner with peer engineering leaders on shared services and common architecture
-
-Make Engineering AI-Native:
-
-Lead the adoption of AI-assisted and agentic development across the organization, from design and coding through testing and release
-Set the standards, tooling, and expectations that make AI a normal part of how teams work, and measure the impact
-Bring AI into quality engineering and operational workflows, not just code generation
-
-Deliver with Quality:
-
-Own release quality and predictability across all deployment models
-Champion modern quality engineering: test automation, continuous testing, and quality built into the pipeline
-Ensure reliable, secure delivery of releases and updates to customers
-Partner with Support and customer-facing teams on sustaining engineering and high-impact customer issues
-
-Build Security into Delivery:
-
-Own engineering's side of vulnerability response, from triage through fix to timely patch delivery
-Partner with the security organization on threat modeling, secure code review, and security testing, and make sure findings turn into fixes
-Treat security as a core product quality, held to the same standard as reliability and performance
-
-Build the Organization:
-
-Lead a multi-team organization of software engineers, quality engineers, and managers through directors and senior managers
-Hire, develop, and retain a strong leadership bench
-Establish planning and execution rhythms that give the business clear visibility into progress and risk
-Own the engineering budget, headcount plan, and vendor and tooling decisions for the portfolio
-
-Partner Across the Business:
-
-Serve as the primary engineering counterpart to Product Management, owning feasibility and cost on roadmap commitments
-Communicate clearly and proactively with executive leadership
-
-What You’ll Bring
-
-12+ years in software engineering, with 5+ years leading multi-team organizations through managers and directors
-A track record of delivering enterprise software with a large installed base, ideally spanning on-premises and SaaS
-A background in secure software development: you have built and shipped security-sensitive software, worked closely with security teams on threat modeling, secure code review, and security testing, and led engineering's side of vulnerability response through fix and patch
-Strong AWS fluency: you have led engineering for products running on AWS and can engage credibly on architecture, security, and cost
-Hands-on conviction about AI in software engineering: you use AI tools yourself and have led their adoption across teams with measurable results
-Experience with modern SaaS engineering practice: multi-tenant architecture, CI/CD, infrastructure as code, and observability
-Experience leading quality engineering toward automation and continuous testing
-Sound financial and vendor judgment, including build-vs-buy decisions and budget ownership
-Excellent written and verbal communication with executives, peers, and customers
-
-Nice To Have
-
-Identity or privileged access management domain experience
-Experience leading teams building enterprise applications on .NET (C#)
-Experience with regulated cloud environments (FedRAMP, StateRAMP, or similar)
-Experience delivering AI-powered product capabilities
-Experience leading distributed teams across countries and time zones
-Bachelor's degree in Computer Science, Software Engineering, or equivalent experience; Master's a plus
-
-Better Together
-Diversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected.
-We take care of our employees so they can take care of our customers. Customers who&amp;nbsp;come from all walks of life just like us. We hire incredible people from diverse backgrounds because when we are different together, we are stronger together.
-About Us
-BeyondTrust is the global identity security leader protecting Paths to Privilege™. Our identity-centric approach goes beyond securing privileges and access, empowering organizations with the most effective solution to manage the entire identity attack surface and neutralize threats, whether from external attacks or insiders.
-BeyondTrust is leading the charge in transforming identity security to prevent breaches and limit the blast radius of attacks, while creating a superior customer experience and operational efficiencies. We are trusted by 20,000 customers, including 75 of the Fortune 100, and our global ecosystem of partners.
-Learn more at www.beyondtrust.com.&amp;nbsp;
-#LI-BS1
-
-To apply: https://weworkremotely.com/remote-jobs/beyondtrust-sr-director-engineering?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 27 Nov 2026 18:32:32 +0000</pubDate></item><item><title>OKX: Head of Tax Information Reporting</title><link>https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs</link><description>Headquarters: EMEA; Remote Roles - EMEA
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&amp;nbsp;
-
-
-
-Who We Are
-
-At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.
-&amp;nbsp;
-OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.
-&amp;nbsp;
-Across our multiple offices globally, we are united by our core principles:&amp;nbsp;We Before Me, Do the Right Thing, and Get Things Done. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er. OKX is part of OKG, a group that brings the value of Blockchain to users around the world, through our leading products OKX, OKX Wallet, OKLink and more.
-
-
-
-
-
-About the Opportunity
-
-
-OKX is hiring a Head of Tax Information Reporting to build and run our global tax information reporting function. The function covers the OECD Crypto-Asset Reporting Framework (CARF), the EU's DAC8 directive, the amended Common Reporting Standard (CRS 2.0), FATCA, and US Form 1099-DA across multiple reporting entities and a large global user base, with annual reporting across the EU, Brazil, and other CARF jurisdictions.
-&amp;nbsp;
-Most of the work is data: getting the right user, transaction, and balance data out of our platform, reconciling it, and turning it into accurate filings. You will own the relationship with our reporting vendor, the data specification that feeds it, and the quality checks that decide whether a file goes out.
-&amp;nbsp;
-You will run a central function that owns policy, data, vendor, QA, and submission for every entity in scope. Each reporting entity names an accountable signatory. Local compliance and entity leads are consulted on local requirements and support registration where the law requires a local filer. You will work closely with Product, Data Engineering, Finance Operations, Group Tax, Legal, Data Privacy, and the local entity leads.
-
-
-What You’ll Be Doing 
-
-
-Own the end-to-end CARF, DAC8, CRS 2.0, FATCA, and 1099-DA reporting cycle for every OKX entity in scope: population definition, self-certification coverage, data extraction and reconciliation, file production, QA, filing, corrections, and tax authority queries.
-
-Define and own the data specification that feeds the tax platform vendor: which users, which transactions, which balances, how they are aggregated by user and jurisdiction, and how they reconcile to the ledger. Work with Product and Data Engineering to build and test the pipeline.
-
-
-Build and run the QA framework. Reconcile every file to source, validate it against the OECD XML schema and local variants, sample-test self-certification reasonableness checks, and run cross-entity consistency checks for users who hold accounts with more than one OKX entity. Nothing files without your release.
-
-
-Manage the tax platform vendor: contract scope, delivery calendar, test cycles, output validation, issue resolution, and the annual renewal decision.
-
-
-Set the group reporting policy and interpret the regimes for OKX: reportable crypto-assets, transfers to unhosted wallets, staking and reward income, retail payment thresholds, residency tie-breakers, and TIN rules, exercising independent technical judgment, supported by Legal and external tax advisers.
-
-
-Own the global tax self-certification design in onboarding, including validation rules, refresh triggers, and the backlog remediation program for existing users, working with Compliance and Product.
-
-
-Define the process for restricting undocumented accounts under DAC8 and CARF, including reason codes and customer communications, with restrictions applied automatically in Product and monitored by the central team.
-
-
-Maintain the entity-by-entity readiness tracker covering domestic enactment, registration, self-certification coverage, and deadlines. Report weekly to the CCO and monthly to the CARF steering committee.
-
-
-Hands-on leader. Build a small, senior team, scaled through the reporting vendor and outside advisers. Coordinate with and train local compliance and entity leads.
-
-
-Support independent testing by Compliance Monitoring, Risk, and Internal Audit, and support tax authority examinations with complete, reproducible records.
-
-
-
-What We Look For In You&amp;nbsp;&amp;nbsp;
-
-
-
-7+ years in tax information reporting, tax operations, or regulatory data reporting at a global exchange, broker, bank, fintech, or digital asset platform, including at least 3 years leading a team.
-
-
-Hands-on experience in a global, distributed digital asset business: you have worked with exchange or wallet transaction data, multiple legal entities, and users spread across many jurisdictions. This is required.
-
-
-Strong data skills. You can write SQL, define data specifications for engineers, reconcile large transaction datasets to a ledger, and find the gap when the numbers do not tie. You have built or run data quality controls on reporting output.
-
-
-Working knowledge of CARF, DAC8, CRS, and FATCA, including due diligence rules, self-certification requirements, reportable transaction categories, and the XML schemas used for exchange. Direct CARF or DAC8 implementation experience is strongly preferred given live DAC8 obligations and upcoming CARF reporting.
-
-
-Experience managing a tax reporting vendor or reporting platform, including scoping, testing, and holding the vendor to a delivery calendar. the tax platform vendor experience is a plus.
-
-
-Experience building a function from a small base: writing the policy, designing the controls, hiring the team, and running the first cycle.
-
-
-Ability to explain data and tax issues plainly to executives, engineers, and local compliance officers, and to run a steering committee.
-
-
-Judgment on when to escalate, comfort working across US, EU, and Asia time zones, and a record of meeting hard filing deadlines.
-
-
-
-Nice to Haves
-
-
-
-
-Experience with US Form 1099-DA or 1099-B production, backup withholding, or Qualified Intermediary reporting.
-
-
-Experience with the DAC8 60-day account restriction process or equivalent undocumented account remediation at scale.
-
-
-Familiarity with GDPR requirements for sharing customer data with tax authorities, including data protection impact assessments.
-
-
-Python or similar scripting for data validation, and experience with data warehouse tools such as Databricks.
-
-
-Experience working inside a Three Lines Model, including supporting second-line monitoring and Internal Audit.
-
-
-A CPA, chartered tax adviser, or equivalent; or a degree in data science, computer science, or accounting.
-
-
-
-
-Perks &amp;amp; Benefits 
-
-
-Competitive total compensation package
-
-
-L&amp;amp;D programs and Education subsidy for employees' growth and development
-
-
-Various team building programs and company events
-
-
-More that we love to tell you along the process!
-
-
-&amp;nbsp;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Notice:
-All official OKX vacancies are published on this website. While roles may appear on selected third-party platforms from time to time, information on other sites may be inaccurate or outdated. If in doubt, please apply directly through our official careers website.
-
-Information collected and processed as part of the recruitment process of any job application you choose to submit is subject to&amp;nbsp;OKX's Candidate Privacy Notice.
-
-To apply: https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting-1?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Fri, 27 Nov 2026 18:32:08 +0000</pubDate></item><item><title>OKX: Head of Tax Information Reporting</title><link>https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs</link><description>Headquarters: Remote Roles - EMEA
-
-
-
-
-Who We Are
-
-
-
-
-At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.
-OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.
-Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things Done. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er.
-
-About the Opportunity
-OKX is hiring a Head of Tax Information Reporting to build and run our global tax information reporting function. The function covers the OECD Crypto-Asset Reporting Framework (CARF), the EU's DAC8 directive, the amended Common Reporting Standard (CRS 2.0), FATCA, and US Form 1099-DA across multiple reporting entities and a large global user base, with annual reporting across the EU, Brazil, and other CARF jurisdictions.
-Most of the work is data: getting the right user, transaction, and balance data out of our platform, reconciling it, and turning it into accurate filings. You will own the relationship with our reporting vendor, the data specification that feeds it, and the quality checks that decide whether a file goes out.
-You will run a central function that owns policy, data, vendor, QA, and submission for every entity in scope. Each reporting entity names an accountable signatory. Local compliance and entity leads are consulted on local requirements and support registration where the law requires a local filer. You will work closely with Product, Data Engineering, Finance Operations, Group Tax, Legal, Data Privacy, and the local entity leads.
-Location: remote available, with a strong preference for the US or EU. Some travel to OKX offices.
-
-What You'll Be Doing
-
-
-Own the end-to-end CARF, DAC8, CRS 2.0, FATCA, and 1099-DA reporting cycle for every OKX entity in scope: population definition, self-certification coverage, data extraction and reconciliation, file production, QA, filing, corrections, and tax authority queries.
-
-
-Define and own the data specification that feeds the tax platform vendor: which users, which transactions, which balances, how they are aggregated by user and jurisdiction, and how they reconcile to the ledger. Work with Product and Data Engineering to build and test the pipeline.
-
-
-Build and run the QA framework. Reconcile every file to source, validate it against the OECD XML schema and local variants, sample-test self-certification reasonableness checks, and run cross-entity consistency checks for users who hold accounts with more than one OKX entity. Nothing files without your release.
-
-
-Manage the tax platform vendor: contract scope, delivery calendar, test cycles, output validation, issue resolution, and the annual renewal decision.
-
-
-Set the group reporting policy and interpret the regimes for OKX: reportable crypto-assets, transfers to unhosted wallets, staking and reward income, retail payment thresholds, residency tie-breakers, and TIN rules, exercising independent technical judgment, supported by Legal and external tax advisers.
-
-
-Own the global tax self-certification design in onboarding, including validation rules, refresh triggers, and the backlog remediation program for existing users, working with Compliance and Product.
-
-
-Define the process for restricting undocumented accounts under DAC8 and CARF, including reason codes and customer communications, with restrictions applied automatically in Product and monitored by the central team.
-
-
-Maintain the entity-by-entity readiness tracker covering domestic enactment, registration, self-certification coverage, and deadlines. Report weekly to the CCO and monthly to the CARF steering committee.
-
-
-Hands-on leader. Build a small, senior team, scaled through the reporting vendor and outside advisers. Coordinate with and train local compliance and entity leads.
-
-
-Support independent testing by Compliance Monitoring, Risk, and Internal Audit, and support tax authority examinations with complete, reproducible records.
-
-
-
-What We Look For In You
-
-
-7+ years in tax information reporting, tax operations, or regulatory data reporting at a global exchange, broker, bank, fintech, or digital asset platform, including at least 3 years leading a team.
-
-
-Hands-on experience in a global, distributed digital asset business: you have worked with exchange or wallet transaction data, multiple legal entities, and users spread across many jurisdictions. This is required.
-
-
-Strong data skills. You can write SQL, define data specifications for engineers, reconcile large transaction datasets to a ledger, and find the gap when the numbers do not tie. You have built or run data quality controls on reporting output.
-
-
-Working knowledge of CARF, DAC8, CRS, and FATCA, including due diligence rules, self-certification requirements, reportable transaction categories, and the XML schemas used for exchange. Direct CARF or DAC8 implementation experience is strongly preferred given live DAC8 obligations and upcoming CARF reporting.
-
-
-Experience managing a tax reporting vendor or reporting platform, including scoping, testing, and holding the vendor to a delivery calendar. the tax platform vendor experience is a plus.
-
-
-Experience building a function from a small base: writing the policy, designing the controls, hiring the team, and running the first cycle.
-
-
-Ability to explain data and tax issues plainly to executives, engineers, and local compliance officers, and to run a steering committee.
-
-
-Judgment on when to escalate, comfort working across US, EU, and Asia time zones, and a record of meeting hard filing deadlines.
-
-
-
-Nice to Haves
-
-
-Experience with US Form 1099-DA or 1099-B production, backup withholding, or Qualified Intermediary reporting.
-
-
-Experience with the DAC8 60-day account restriction process or equivalent undocumented account remediation at scale.
-
-
-Familiarity with GDPR requirements for sharing customer data with tax authorities, including data protection impact assessments.
-
-
-Python or similar scripting for data validation, and experience with data warehouse tools such as Databricks.
-
-
-Experience working inside a Three Lines Model, including supporting second-line monitoring and Internal Audit.
-
-
-A CPA, chartered tax adviser, or equivalent; or a degree in data science, computer science, or accounting.
-
-
-Perks &amp;amp; Benefits
-
-
-Competitive total compensation package
-
-
-L&amp;amp;D programs and Education subsidy for employees' growth and development
-
-
-Various team building programs and company events
-
-
-Comprehensive healthcare schemes for employees and dependants
-
-
-More that we love to tell you along the process!
-
-
-OKX Statement:
-OKX is committed to equal employment opportunities regardless of race, color, genetic information, creed, religion, sex, sexual orientation, gender identity, lawful alien status, national origin, age, marital status, and non-job related physical or mental disability, or protected veteran status. Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
-
-
-
-
-
-
-
-Notice:
-All official OKX vacancies are published on this website. While roles may appear on selected third-party platforms from time to time, information on other sites may be inaccurate or outdated. If in doubt, please apply directly through our official careers website.
-
-Information collected and processed as part of the recruitment process of any job application you choose to submit is subject to&amp;nbsp;OKX's Candidate Privacy Notice.
-
-To apply: https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Fri, 27 Nov 2026 18:31:59 +0000</pubDate></item><item><title>Maven Clinic: Senior Client Success Manager</title><link>https://weworkremotely.com/remote-jobs/maven-clinic-senior-client-success-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link><description>Headquarters: Remote
-
-
-Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com
-An award-winning culture working towards an important mission –&amp;nbsp; Maven Clinic is a recipient of over 30 workplace and innovation awards, including:&amp;nbsp;
-
-TIME 100 Most Influential Companies (2023, 2026)
-Fortune Change the World (2024)
-CNBC Disruptor 50 List (2022, 2023, 2024)
-Fortune Best Workplaces for Millennials (2024)
-Fortune Best Workplaces in Health Care (2024)
-Fast Company Most Innovative Companies (2020, 2023)
-Fortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)
-Maven is looking for a commercially-minded and strategic Senior Client Success Manager to join our Client Success team, to own relationships with our highest-value employer accounts. In this role, you will manage relationships with large employer clients introduced through Maven’s health plan channel partnerships, working in close coordination with the health plan team who co-owns the broader strategic relationship.&amp;nbsp;
-The Senior Client Success Manager will be the main point of contact for some of our larger accounts - driving enrollment and engagement while taking direct accountability for net revenue retention, renewal health, and expansion readiness.&amp;nbsp; You’ll translate member outcomes into quantifiable business value for clients, orchestrate cross-functional motions with Sales, Renewals, Product, and Analytics, and build the strategic account plans that protect and grow Maven’s revenue. This is not a reactive support role — it’s a commercial leadership position that requires equal parts relationship depth, analytical rigor, and business acumen.
-As Senior Client Success Manager at Maven, you will:
-
-Own the net revenue retention outcome for your portfolio of large employer clients with direct accountability for renewal rates, expansion pipeline, and risk mitigation Build and maintain strategic account plans, including expansion opportunities, competitive threats (e.g., vendor consolidation, competitor displacement), and renewal milestones
-Forecast renewal health on a defined cadence, proactively monitor client risk on an ongoing basis and establish documented risk mitigation plans as needed, flagging risk&amp;nbsp; and develop Client Success Qualified Leads (CSQLs) by surfacing expansion signals — new populations, benefit line additions, geographic growth — and building the internal business case before handing to Sales
-Partner with Renewals and Sales as the account quarterback: own the quality and completeness of every commercial handoff, ensuring these teams inherit a fully developed narrative with quantified ROI, stakeholder alignment, and a clear path to close
-Own member enrollment and engagement campaigns that deliver measurable client business outcomes, developed in coordination with health plan partners and executed in adherence to channel-specific communication protocols and payer approval requirements.
-Deliver Quarterly Business Reviews and data-driven business cases that translate Maven's clinical outcomes and member engagement into quantifiable ROI, tailoring messaging by stakeholder persona — cost containment and claims data for CFOs, utilization and engagement for Benefits leaders, retention and attraction narratives for CHROs
-Proactively consult clients on program optimization and strategies to better support family building and their working parents, leveraging Maven’s industry expertise, benchmark data, and clinical outcomes to continuously demonstrate measurable business impact
-Maintain high level of client engagement, satisfaction and loyalty, as measured by high client satisfaction scores and revenue retention
-Partner with health plan Account Executives to align on strategy, enrollment goals, and renewal timing while maintaining Maven’s distinct presence and value proposition within the partnership.
-Collaborate with client leadership, broker and consultant partners, and other internal and external stakeholders to unlock additional business opportunities within your portfolio
-Serve as the primary cross-functional point of contact — leading initiatives with Product, Engineering, Data, and Marketing to deliver exceptional client outcomes, and managing escalations in partnership with Member Support, Operations, Analytics, and Sales — with ownership of project timelines and accountability for deliverables
-Convert clients into Maven advocates, leveraging their successes for references, case studies, blogs, etc.
-Provide strategic analysis of member engagement performance and program metrics
-Own communications to meet mutually agreed upon goals including but not limited to quarterly business reviews, external client meetings/events and other project plans
-Serve as the voice of the client internally by bringing insights to enhance product development and program marketing efforts
-Identify and address root causes of challenges, recommending scalable improvements to processes and systems to enhance client outcomes.
-Act as a trusted decision-maker, balancing multiple perspectives and ensuring alignment with company priorities to drive key decisions forward.
-
-We’re looking for you to bring:
-
-7+ years of experience in account management, customer success, or client services role in digital health, healthcare company, benefits or SaaS companies, with demonstrated ownership of commercial outcomes (client retention, expansion, NRR), and a deep understanding of the employee benefits and healthcare landscape.
-Demonstrate a proactive approach to adopting AI tools and technology, applying them to streamline workflows, generate insights, and elevate the client experience — with a mindset of continuous learning as the landscape evolves.
-Experience working with large employer clients (10,000+ employees) is required
-Experience working within or alongside channel partner or payer-distributed model is preferred.&amp;nbsp;
-Proven track record of positioning and executing marketing strategies that drive enrollment to drive to measurable client business outcomes
-Passion for healthcare and influencing organizational change
-Serve as a strategic partner to internal stakeholders, collaborating to deliver a seamless experience for Maven clients and partners, translating insights into product, process, and market improvements.&amp;nbsp; Demonstrated history of contributing directly to net revenue retention through proactive renewal management, risk mitigation, and expansion pipeline development&amp;nbsp;
-Proven ability to broaden and deepen multi-threaded executive relationships (VP, CHRO, CFO, Benefits leaders, consultants), within client relationship, specific experience managing the relationships across both the individual employer group and health plan/channel partner stakeholder simultaneously.&amp;nbsp;
-Track record of partnering with Sales and/or Renewals teams to progress commercial opportunities, including developing CSQLs and building business cases for expansion
-Strong interpersonal and verbal, written, and presentation skills, ability to communicate clearly and persuade, and influence internal and external stakeholders
-Ability to prioritize and manage multiple tasks while holding yourself and others accountable for deadlines and deliverables
-Possess analytical skills and strategic thinking- you’re strong on both IQ and EQ, with the ability to translate data, client performance into market insights and action planning in partnership with clients.
-Experience in working with the full lifecycle of customer success post sales (implementation, adoption, product training, renewals, and account management)
-Willingness to travel 25-30% of the time for key client meetings and participate occasionally in our NYC office for relationship building and key meetings (quarterly basis)
-Comfort operating in high-growth environments with evolving processes — you build the plane while flying it and see ambiguity as opportunity, not friction
-
-Helpful experiences and skills (if you don’t have them, you can learn them with us!):
-
-Experience at a digital health company in the health, wellness, or family health space is preferred
-Experience supporting health benefit programs for employer or payer clients is a bonus
-Salesforce, Looker and/or Microsoft suite experience
-
-The base salary range for this role is $128,000 - 145,000 per year. You will also be entitled to receive equity and benefits. Individual pay decisions are based on qualifications, experience, and skillset.
-New York, NY; Remote, US (Hub cities)&amp;nbsp;Maven embraces a flexible hybrid work model. Our teams primarily operate from the New York Metropolitan area, NY, San Francisco/Bay Area, CA, and&amp;nbsp; Seattle, WA.&amp;nbsp;This role is exclusively open to candidates in these locations.&amp;nbsp;For those in our New York City office, we encourage in-person collaboration by requiring team members to work onsite three days a week&amp;nbsp; (Tuesday, Wednesday, Thursday). For those based in San Francisco/Bay Area, CA or Seattle, WA we encourage in-person collaboration by requiring team members to attend Work Together Days within these cities. This policy aims to balance remote work flexibility with the benefits of face-to-face interaction.Remote Mavens in a commutable distance (~90 minutes driving or on public transit) to our hub cities with more than 20 employees (currently Boston, DC, Chicago, Seattle, and San Francisco) are&amp;nbsp;expected to attend local Maven hosted Work Together Days.
-This role requires active work authorization in the US.At Maven we believe that a diverse set of backgrounds and experiences enrich our teams and allow us to achieve above and beyond our goals. If you do not have experience in all of the areas detailed above, we hope that you will share your unique background with us in your application and how it can be additive to our teams.
-Benefits That Work For You
-Our benefits are designed to support your health, well-being and career development, helping you thrive both personally and professionally. We remain focused on providing a competitive benefits package for our employees. On top of standards such as employer-covered health, dental, and insurance plan options, we offer an inclusive approach to benefits:
-
-Maven for Mavens: access to the full platform and specialists, including care for mental health, reproductive health, family planning and pediatrics.
-Whole-self care through wellness partnerships
-Hybrid work, in office meals, and work together days&amp;nbsp;
-16 weeks 100% paid parental leave and new parent stipend (for Mavens who've been with us for 1 year+)
-Annual professional development stipend and access to a personal career coach through Maven for Mavens
-401K matching for US-based employees, with immediate vesting
-
-These benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.&amp;nbsp;
-Maven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone. If you receive a scam issue or a security issue involving Maven Clinic please notify us at: security@mavenclinic.com. For general and additional inquiries, please contact us at&amp;nbsp;careers@mavenclinic.com.&amp;nbsp;
-
-To apply: https://weworkremotely.com/remote-jobs/maven-clinic-senior-client-success-manager?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-full-stack-programming-jobs</description><pubDate>Fri, 27 Nov 2026 18:31:59 +0000</pubDate></item></channel></rss>
+To apply: https://weworkremotely.com/remote-jobs/okx-institutional-relationship-management?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=remote-front-end-programming-jobs</description><pubDate>Sat, 28 Nov 2026 06:00:46 +0000</pubDate></item></channel></rss>
